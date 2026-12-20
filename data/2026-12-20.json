@@ -2,7 +2,7 @@
   "date": "2026-12-20",
   "label": "Sunday, Dec 20, 2026",
   "short": "Dec 20",
-  "updatedUtc": "2026-12-20T19:51:34Z",
+  "updatedUtc": "2026-12-20T23:12:15Z",
   "headline": "TollyPulse Daily — Dec 20: Telugu movies, new songs, trailers & OTT updates.",
   "bullets": [
     "Bigg Boss Telugu 10 First Runner Up Prize Money: Thrigun Becomes 1st Runner Up; Here's What He Earned",
@@ -120,6 +120,27 @@
       ]
     },
     {
+      "id": "tp-2026-12-20-18",
+      "date": "2026-12-20",
+      "category": "Movies",
+      "title": "Sangeeth Shoban’s Mystery Film Begins Shoot",
+      "summary": "Sangeeth Shoban has officially begun work on his next film as the regular shoot for Shine Screens Production No. 15 commenced. Backed by producer Sahu Garapati under the Shine Screens banner and presented by Smt…",
+      "why": "Tracked across 1 source(s) in Movies today. Tap the source link below for full coverage, video, or song links.",
+      "utcTime": "2026-12-20T21:01:52Z",
+      "readMin": 2,
+      "clusterCount": 1,
+      "url": "https://www.telugubulletin.com/sangeeth-shobans-mystery-film-begins-shoot-239892",
+      "sources": [
+        "Telugu Bulletin"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Telugu Bulletin",
+          "url": "https://www.telugubulletin.com/sangeeth-shobans-mystery-film-begins-shoot-239892"
+        }
+      ]
+    },
+    {
       "id": "tp-2026-12-20-9",
       "date": "2026-12-20",
       "category": "Movies",
@@ -158,27 +179,6 @@
         {
           "name": "123Telugu",
           "url": "https://www.123telugu.com/mnews/buzz-nani-venky-atluri-film-locked-announcement-soon-avd.html"
-        }
-      ]
-    },
-    {
-      "id": "tp-2026-12-20-11",
-      "date": "2026-12-20",
-      "category": "Movies",
-      "title": "Glamorous Pics: Anasuya Bharadwaj",
-      "summary": "Latest movies update reported by 123Telugu. Open the link below for full details.",
-      "why": "Tracked across 1 source(s) in Movies today. Tap the source link below for full coverage, video, or song links.",
-      "utcTime": "2026-12-20T17:48:11Z",
-      "readMin": 2,
-      "clusterCount": 1,
-      "url": "https://gallery.123telugu.com/content/slideshows/2026/12/Anasuya-Bharadwaj20/imgpages/image0.html",
-      "sources": [
-        "123Telugu"
-      ],
-      "sourceLinks": [
-        {
-          "name": "123Telugu",
-          "url": "https://gallery.123telugu.com/content/slideshows/2026/12/Anasuya-Bharadwaj20/imgpages/image0.html"
         }
       ]
     },
@@ -319,10 +319,10 @@
       "category": "Trailers",
       "title": "Dada - Official Trailer",
       "summary": "Latest trailers update reported by The Times of India. Open the link below for full details.",
-      "why": "Tracked across 3 source(s) in Trailers today. Tap the source link below for full coverage, video, or song links.",
+      "why": "Tracked across 4 source(s) in Trailers today. Tap the source link below for full coverage, video, or song links.",
       "utcTime": "2026-12-16T14:28:05Z",
       "readMin": 2,
-      "clusterCount": 3,
+      "clusterCount": 4,
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNkFMb015TkduemtmRGVlMEhtU2NTNWpRWGJJS08ybVRVem5DZjRPWDNiRVFrUHgwNGk3di1XZm8xMHlQalFQMFpaWWJUb0p5cU9JUWFZZ1Vyd2x6YzlsMGU2ZXp4LWhBYnZ0cm9jeHpQYmFyaFZrWlZIQkExNlMwUElwNGw4MkgxSmF5TTZ3OC15V1ZBV0ptb3lWQUJaMU9LQ1Bqczd3ZTljejJNMmVGeGZ4dXg3cnRiWEHSAb8BQVVfeXFMTW1VS2RQald3UGpoSlctbVotTGR2V1BIb09NTC0yZmp4QUtCWFVRbE4xM1RidWw4OXVlNF9MUm5PYXRBMnBmd1hVNFpHaHRGV1ZGcTBmMnV0dXQ5bkUyR3dveDVjWU5fX3hIQmZNZ0E2d29BVDVEel9xaVJrTWp2V1FPUnNJb1g3VnFfMFM2c1ZfUWJieFN6aVBTMjQzenh6OEI5d0dhVlQtUWJINGlFLTFBdWh2azZXNXpYOXpiYVk?oc=5",
       "sources": [
         "The Times of India"
@@ -331,6 +331,10 @@
         {
           "name": "The Times of India",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNkFMb015TkduemtmRGVlMEhtU2NTNWpRWGJJS08ybVRVem5DZjRPWDNiRVFrUHgwNGk3di1XZm8xMHlQalFQMFpaWWJUb0p5cU9JUWFZZ1Vyd2x6YzlsMGU2ZXp4LWhBYnZ0cm9jeHpQYmFyaFZrWlZIQkExNlMwUElwNGw4MkgxSmF5TTZ3OC15V1ZBV0ptb3lWQUJaMU9LQ1Bqczd3ZTljejJNMmVGeGZ4dXg3cnRiWEHSAb8BQVVfeXFMTW1VS2RQald3UGpoSlctbVotTGR2V1BIb09NTC0yZmp4QUtCWFVRbE4xM1RidWw4OXVlNF9MUm5PYXRBMnBmd1hVNFpHaHRGV1ZGcTBmMnV0dXQ5bkUyR3dveDVjWU5fX3hIQmZNZ0E2d29BVDVEel9xaVJrTWp2V1FPUnNJb1g3VnFfMFM2c1ZfUWJieFN6aVBTMjQzenh6OEI5d0dhVlQtUWJINGlFLTFBdWh2azZXNXpYOXpiYVk?oc=5"
+        },
+        {
+          "name": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbUJjeHV0cjZCTjI5VndaVXQ3TjkyWF9NQndENG04UTc0ZzJKS1hSR0djOHJWSEJnRTh5a08yMmVBV3FlNlN0ZHB5VUZ5TUZlaU5DLWd0VDFOaTBsTkhaM05OdC1wVk5ySFhvSG9VTWVJV3NnanJtQklZOE9SQnN4Q0ptVUFBLUYzSzhldlBLcGRXNHlkOTh1TWNjZEZ1c2kwWXVubjZ6QXFjejk0Tk1LRnYybFlFZnVaSmZkRkJXbXZFdUMxZ2fSAcsBQVVfeXFMTWtzNE5aRHIwM0Ztak9EYkpSUjNDV3VPQmFCczdLdURURUtyOUM4R2xhdDFEY2I5SG00Y0ZqQ251aWo0N1hxWVN2Si1NdnNsdUhJMXFMa3g1NWEwdUZ1bmQ5U1dwRWxzcGhoOEhVcEc0NEJGZFo4Z2JEQUoxdmFJcm5BUWhfTUplbzdjYzhHeU8wOVc4UXp5Q09rX1JoVEV1NFdBX2YwUllOeGF2N2tKZ0cxV240b0N3dVhnWURnT0tFTHhTQjh0Ykk2bHM?oc=5"
         },
         {
           "name": "The Times of India",
@@ -368,7 +372,7 @@
       ]
     },
     {
-      "id": "tp-2026-12-20-19",
+      "id": "tp-2026-12-20-18",
       "date": "2026-12-20",
       "category": "Trailers",
       "title": "Dune Part Three Movie Review",
@@ -393,7 +397,7 @@
       ]
     },
     {
-      "id": "tp-2026-12-20-21",
+      "id": "tp-2026-12-20-20",
       "date": "2026-12-20",
       "category": "Trailers",
       "title": "Kaaka Title Glimpse: Chiranjeevi's Action Drama Gets First Look Title Teaser With Release Date",
@@ -440,7 +444,7 @@
       ]
     },
     {
-      "id": "tp-2026-12-20-18",
+      "id": "tp-2026-12-20-17",
       "date": "2026-12-20",
       "category": "Trailers",
       "title": "Avengers: Doomsday Movie Review",
@@ -560,7 +564,7 @@
       ]
     },
     {
-      "id": "tp-2026-12-20-22",
+      "id": "tp-2026-12-20-23",
       "date": "2026-12-20",
       "category": "OTT",
       "title": "New OTT releases this week: Here’s the platform wise-look",
@@ -607,10 +611,10 @@
       "category": "BoxOffice",
       "title": "Tollywood (Telugu) Box Office Collection & Verdicts 2026",
       "summary": "Latest boxoffice update reported by Koimoi. Open the link below for full details.",
-      "why": "Tracked across 8 source(s) in BoxOffice today. Tap the source link below for full coverage, video, or song links.",
+      "why": "Tracked across 9 source(s) in BoxOffice today. Tap the source link below for full coverage, video, or song links.",
       "utcTime": "2026-12-20T11:29:06Z",
       "readMin": 2,
-      "clusterCount": 8,
+      "clusterCount": 9,
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONGNmNVdHRi0tcGNaSUJCNVN3Znl2YlVESEpITDI4YmllamE2QkpOdDhsanBiWC13dmJKdFYzWVVuazR1c0pGUDJpRmJLZUlfdnlmWW5ENGpFOWd5bl91X3ZOOUFjZ3FRSlhmTkwzN1VieU5acUU3OElOeFFab2xtcFFpZzRrTld2Snk2ZnBsZ21xbE4ySGZKcQ?oc=5",
       "sources": [
         "Koimoi",
@@ -647,34 +651,12 @@
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTllxNURSMWtrZTREM3pSVGRNXzRYOGtiRzVtUjd1N045Nko5UEU5ZHpGRnBCampsRmZCRVlwdm5yTlBlcFZPcDhWVmY0NFFYUG5lVnM3RTl5TGdZdVBVNHp3OXdoZFBSZnJtV3h5RWg5QWJjOFRhTkR6V05CclBqUDZZcEpSNGQ5R0t0aFc3M0twSkt2QVpvVG4tRWg2WDNXVzFqWUU0WWFkRDUzVnR6ZWQtR3d5aHlpdzNsMGREOU9ReFlfZ0hGQmtVQTA?oc=5"
         },
         {
-          "name": "Koimoi",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPT01DazJBNDZINzR6SS16R09HYVhnWFJsdG1EcEg3UGdjVndTZzlOQk5wOUtiT284ZFRJWkxhZVU2NWdQdElZdzU4WEd4OUFHZEdzb1JETXlQSG0ybHdkUF83U1Nqd2FpLVEzNzFDMGExUTlHMjRRTG1xcGtaN0lHX1c3SWE3U25ZejFURUhtZDl0OVRUTmFwR19FdGVfTG9jVl9WSWl2OExiYW80WDJlemVqZ3dZXzk4VkwwSjVwM0JwSl9UTzhxeVJEY1Nwdw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "tp-2026-12-20-38",
-      "date": "2026-12-20",
-      "category": "BoxOffice",
-      "title": "Idupu Kayitham Box Office Collection Day 9: Telugu Film Gets Weekend Boost; Check Earnings",
-      "summary": "Latest boxoffice update reported by NDTV Profit. Open the link below for full details.",
-      "why": "Tracked across 2 source(s) in BoxOffice today. Tap the source link below for full coverage, video, or song links.",
-      "utcTime": "2026-12-20T05:12:24Z",
-      "readMin": 2,
-      "clusterCount": 2,
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQN1lWV1N3WWgxNmwtSnNSczZla1Fwa1pORmVRLTVoUVRrcEE4T1FiYk1iTmV0V0thcDdpbWRvZGJLNkplM0h3aEN3UHFmTlhyN2M3YVFQbXFPTXMzZUx5dzBicHI3QVRqNVdtQmluaXlQdXIxcXJ6Y21FbnRYOTloZG5DUVVCdUtsVGhocVBtdGxWTFQxS0lpUjlhVXdwRmRlZ1hIa2ZLUEpEX1Jxd0xaV1RiVGh6S1RRQkFzOXRUUmh1cTBTaXVyZDlOeHphRXBBNnUwMw?oc=5",
-      "sources": [
-        "NDTV Profit",
-        "Sacnilk"
-      ],
-      "sourceLinks": [
-        {
-          "name": "NDTV Profit",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQN1lWV1N3WWgxNmwtSnNSczZla1Fwa1pORmVRLTVoUVRrcEE4T1FiYk1iTmV0V0thcDdpbWRvZGJLNkplM0h3aEN3UHFmTlhyN2M3YVFQbXFPTXMzZUx5dzBicHI3QVRqNVdtQmluaXlQdXIxcXJ6Y21FbnRYOTloZG5DUVVCdUtsVGhocVBtdGxWTFQxS0lpUjlhVXdwRmRlZ1hIa2ZLUEpEX1Jxd0xaV1RiVGh6S1RRQkFzOXRUUmh1cTBTaXVyZDlOeHphRXBBNnUwMw?oc=5"
+          "name": "Sacnilk",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOEFMQ1FxZ0NQVUpTdEh4emNFVTZKZE5fSGJhQ09XS0otbWh1Sm1IOUdzeTFVSjZ3cVAyLUNqRWZHaEtiM1BFWnk2M0xST3hzS1FEbkVBbWw5ellkX0lxSC1CdjhoUUxJMzgzY0x5Z01IdTA2NWNKaWozbzZTNWpVWjJqZ0g?oc=5"
         },
         {
-          "name": "Sacnilk",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcDNVbFdvczZrTzlqcm1WNnhzcllLNk90OTVBajVkWVNrc3hJT3huOXZDazV1S1MxeFpNdmNGbmhSZ3VDdFlJMDNiWVpZbU8xUGFnYUFnNVZBUUhJOUphSHdfLWZGRktwM2x6Wl84QURBS2h1NmFmRGtYbjZTZ3V2N3pJLWkwZHVfdlk1b25RYUktemc?oc=5"
+          "name": "Koimoi",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPT01DazJBNDZINzR6SS16R09HYVhnWFJsdG1EcEg3UGdjVndTZzlOQk5wOUtiT284ZFRJWkxhZVU2NWdQdElZdzU4WEd4OUFHZEdzb1JETXlQSG0ybHdkUF83U1Nqd2FpLVEzNzFDMGExUTlHMjRRTG1xcGtaN0lHX1c3SWE3U25ZejFURUhtZDl0OVRUTmFwR19FdGVfTG9jVl9WSWl2OExiYW80WDJlemVqZ3dZXzk4VkwwSjVwM0JwSl9UTzhxeVJEY1Nwdw?oc=5"
         }
       ]
     },
@@ -759,6 +741,27 @@
         {
           "name": "Track Tollywood",
           "url": "https://tracktollywood.com/triptii-dimri-filmfare-ott-awards-2026/"
+        }
+      ]
+    },
+    {
+      "id": "tp-2026-12-20-29",
+      "date": "2026-12-20",
+      "category": "BoxOffice",
+      "title": "Vrushakarma OTT: Shocking Early Arrival on ZEE5 Just 3 Weeks After Release",
+      "summary": "Vrushakarma OTT release date is out. Naga Chaitanya's film streams on ZEE5 in five languages just 3 weeks after release. The post Vrushakarma OTT: Shocking Early Arrival on ZEE5 Just 3 Weeks After Release appeared first…",
+      "why": "Tracked across 1 source(s) in BoxOffice today. Tap the source link below for full coverage, video, or song links.",
+      "utcTime": "2026-12-20T16:30:00Z",
+      "readMin": 2,
+      "clusterCount": 1,
+      "url": "https://tracktollywood.com/vrushakarma-ott-release-date-zee5/",
+      "sources": [
+        "Track Tollywood"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Track Tollywood",
+          "url": "https://tracktollywood.com/vrushakarma-ott-release-date-zee5/"
         }
       ]
     }
