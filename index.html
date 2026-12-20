@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Movie-News — Daily Telugu Movies, Songs & Tollywood Updates</title>
+  <title>Movie News — All-in-One Tollywood News, Movies, Actors & Box Office</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,600;0,6..72,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,600;6..72,700&display=swap" rel="stylesheet">
   <script>
     tailwind.config = {
       darkMode: 'class',
@@ -34,30 +34,30 @@
 </head>
 <body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 min-h-screen transition-colors">
 
-  <!-- Header -->
+  <!-- Sticky Header -->
   <header class="sticky top-0 z-30 bg-white/95 dark:bg-slate-900/95 backdrop-blur border-b border-slate-200 dark:border-slate-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-16 gap-3">
+        <!-- Brand -->
         <div class="flex items-center gap-3 shrink-0">
           <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-rose-600 to-amber-500 text-white flex items-center justify-center shadow-sm">
             <i data-lucide="clapperboard" class="w-5 h-5"></i>
           </div>
           <div>
-            <h1 class="font-editorial text-2xl font-bold tracking-tight leading-none">Movie-News</h1>
-            <p class="text-[11px] text-slate-500 dark:text-slate-400 hidden sm:block leading-tight mt-0.5">Telugu Movies, Songs &amp; OTT Daily</p>
+            <h1 class="font-editorial text-xl sm:text-2xl font-bold tracking-tight leading-none">Movie News</h1>
+            <p class="text-[11px] text-slate-500 dark:text-slate-400 hidden sm:block leading-tight mt-0.5">All-in-One Tollywood Hub</p>
           </div>
         </div>
 
-        <div class="hidden md:flex items-center flex-1 max-w-md mx-4 relative">
-          <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3 pointer-events-none"></i>
-          <input id="searchInput" type="text" placeholder="Search hero, movie, song, or OTT..." class="w-full pl-9 pr-3 py-2 text-sm rounded-xl bg-slate-100 dark:bg-slate-800 border border-transparent focus:border-rose-500 focus:bg-white dark:focus:bg-slate-900 focus:outline-none transition" />
-        </div>
+        <!-- Primary Section Nav (Desktop) -->
+        <nav id="mainNav" class="hidden md:flex items-center gap-1 bg-slate-100 dark:bg-slate-800 p-1 rounded-xl">
+          <button data-tab="news" class="nav-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold transition">Daily News</button>
+          <button data-tab="movies" class="nav-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold transition">Movies &amp; Box Office</button>
+          <button data-tab="actors" class="nav-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold transition">Heroes &amp; Heroines</button>
+        </nav>
 
+        <!-- Right Actions -->
         <div class="flex items-center gap-2 shrink-0">
-          <span class="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium bg-emerald-50 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300 border border-emerald-200/70 dark:border-emerald-800">
-            <span class="w-2 h-2 rounded-full bg-emerald-500 pulse-dot"></span>
-            <span id="lastUpdatedLabel">Auto-Updated</span>
-          </span>
           <button id="tzToggleBtn" class="px-2.5 py-1.5 rounded-lg text-xs font-semibold border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 transition">IST</button>
           <button id="openSavedBtn" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 transition">
             <i data-lucide="bookmark" class="w-4 h-4"></i>
@@ -70,110 +70,259 @@
         </div>
       </div>
 
-      <div class="pb-3 md:hidden">
-        <div class="relative">
-          <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none"></i>
-          <input id="mobileSearchInput" type="text" placeholder="Search hero, movie, song, or OTT..." class="w-full pl-9 pr-3 py-2 text-sm rounded-xl bg-slate-100 dark:bg-slate-800 focus:outline-none" />
-        </div>
+      <!-- Mobile Tab Bar -->
+      <div class="flex md:hidden items-center gap-1 pb-2.5 overflow-x-auto no-scrollbar">
+        <button data-tab="news" class="nav-tab flex-1 px-3 py-1.5 rounded-lg text-xs font-semibold whitespace-nowrap transition">Daily News</button>
+        <button data-tab="movies" class="nav-tab flex-1 px-3 py-1.5 rounded-lg text-xs font-semibold whitespace-nowrap transition">Movies DB</button>
+        <button data-tab="actors" class="nav-tab flex-1 px-3 py-1.5 rounded-lg text-xs font-semibold whitespace-nowrap transition">Actors</button>
       </div>
     </div>
   </header>
 
   <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
-    <!-- Date Picker Bar -->
-    <section class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-4 mb-6 shadow-sm">
-      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
-        <div class="flex flex-wrap items-center gap-2.5">
-          <button id="prevDateBtn" class="p-2 rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 disabled:opacity-40 transition" aria-label="Previous date">
-            <i data-lucide="chevron-left" class="w-4 h-4"></i>
-          </button>
-          <div class="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
-            <i data-lucide="calendar" class="w-4 h-4 text-rose-600 dark:text-rose-400"></i>
-            <input id="datePicker" type="date" class="bg-transparent text-sm font-semibold focus:outline-none cursor-pointer dark:text-white" />
+
+    <!-- ==================== TAB 1: DAILY NEWS ==================== -->
+    <section id="tab-news" class="space-y-6">
+      <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-4 shadow-sm space-y-4">
+        <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+          <div class="flex flex-wrap items-center gap-2.5">
+            <button id="prevDateBtn" class="p-2 rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 disabled:opacity-40 transition" aria-label="Previous date">
+              <i data-lucide="chevron-left" class="w-4 h-4"></i>
+            </button>
+            <div class="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
+              <i data-lucide="calendar" class="w-4 h-4 text-rose-600 dark:text-rose-400"></i>
+              <input id="datePicker" type="date" class="bg-transparent text-sm font-semibold focus:outline-none cursor-pointer dark:text-white" />
+            </div>
+            <button id="nextDateBtn" class="p-2 rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 disabled:opacity-40 transition" aria-label="Next date">
+              <i data-lucide="chevron-right" class="w-4 h-4"></i>
+            </button>
+            <div class="ml-1">
+              <h2 id="editionTitle" class="font-editorial text-xl font-bold leading-tight">Daily Tollywood Feed</h2>
+              <p id="editionMeta" class="text-xs text-slate-500 dark:text-slate-400 inline-flex items-center gap-1.5">
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 pulse-dot"></span>
+                <span id="lastUpdatedLabel">Connecting to archive…</span>
+              </p>
+            </div>
           </div>
-          <button id="nextDateBtn" class="p-2 rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 disabled:opacity-40 transition" aria-label="Next date">
-            <i data-lucide="chevron-right" class="w-4 h-4"></i>
-          </button>
-          <div class="ml-1">
-            <h2 id="editionTitle" class="font-editorial text-xl sm:text-2xl font-bold leading-tight">Loading…</h2>
-            <p id="editionMeta" class="text-xs text-slate-500 dark:text-slate-400">Fetching Tollywood updates</p>
+          <div id="quickDatePills" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar"></div>
+        </div>
+
+        <div class="pt-3 border-t border-slate-100 dark:border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div id="newsCategoryTabs" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar"></div>
+          <div class="relative w-full sm:w-64">
+            <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+            <input id="newsSearchInput" type="text" placeholder="Search daily news or songs..." class="w-full pl-9 pr-3 py-1.5 text-xs rounded-xl bg-slate-100 dark:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-rose-500/40" />
           </div>
         </div>
-        <div id="quickDatePills" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-1 lg:pb-0"></div>
       </div>
-      <div class="mt-4 pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between gap-3 flex-wrap">
-        <div id="categoryTabs" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar"></div>
-        <span id="resultsCount" class="text-xs font-medium text-slate-500 dark:text-slate-400"></span>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <div class="lg:col-span-8 space-y-6">
+          <div class="rounded-2xl bg-gradient-to-br from-rose-950 via-slate-900 to-amber-950 text-white p-5 sm:p-6 shadow-md">
+            <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/10 text-amber-200 text-[11px] font-semibold uppercase mb-2">
+              <i data-lucide="sparkles" class="w-3.5 h-3.5"></i> Today in Tollywood
+            </div>
+            <h3 id="briefingHeadline" class="font-editorial text-xl sm:text-2xl font-bold leading-snug">Loading daily briefing…</h3>
+            <ul id="briefingBullets" class="mt-3 space-y-2 text-sm text-slate-200 leading-relaxed"></ul>
+          </div>
+
+          <div id="newsGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-4"></div>
+          <div id="newsEmptyState" class="hidden bg-white dark:bg-slate-900 rounded-2xl border border-dashed border-slate-300 dark:border-slate-700 p-10 text-center">
+            <i data-lucide="film" class="w-9 h-9 text-slate-400 mx-auto mb-2"></i>
+            <p class="font-semibold text-sm">No matching news updates</p>
+            <button id="resetNewsBtn" class="mt-3 px-4 py-1.5 rounded-xl text-xs font-semibold bg-rose-600 text-white hover:bg-rose-700 transition">Reset</button>
+          </div>
+        </div>
+
+        <aside class="lg:col-span-4">
+          <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 shadow-sm lg:sticky lg:top-24">
+            <div class="flex items-center gap-2 mb-4">
+              <div class="w-8 h-8 rounded-lg bg-rose-50 dark:bg-rose-950/60 text-rose-600 dark:text-rose-400 flex items-center justify-center">
+                <i data-lucide="flame" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <h3 class="font-semibold text-sm">Viral Buzz &amp; Songs</h3>
+                <p class="text-[11px] text-slate-500 dark:text-slate-400">Trending now</p>
+              </div>
+            </div>
+            <div id="trendsList" class="space-y-3"></div>
+          </div>
+        </aside>
       </div>
     </section>
 
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
-      <div class="lg:col-span-8 space-y-6">
-        <section class="rounded-2xl bg-gradient-to-br from-rose-950 via-slate-900 to-amber-950 text-white p-5 sm:p-6 shadow-md">
-          <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/10 text-amber-200 text-[11px] font-semibold uppercase mb-2">
-            <i data-lucide="sparkles" class="w-3.5 h-3.5"></i> Today in Tollywood
-          </div>
-          <h3 id="briefingHeadline" class="font-editorial text-xl sm:text-2xl font-bold leading-snug"></h3>
-          <ul id="briefingBullets" class="mt-3 space-y-2 text-sm text-slate-200 leading-relaxed"></ul>
-        </section>
+    <!-- ==================== TAB 2: MOVIES & BOX OFFICE ==================== -->
+    <section id="tab-movies" class="hidden space-y-6">
+      <!-- Top Summary Stats -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-4" id="movieStatsRow"></div>
 
-        <section>
-          <div id="storiesGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-4"></div>
-          <div id="emptyState" class="hidden bg-white dark:bg-slate-900 rounded-2xl border border-dashed border-slate-300 dark:border-slate-700 p-10 text-center">
-            <i data-lucide="film" class="w-10 h-10 text-slate-400 mx-auto mb-3"></i>
-            <p class="font-semibold">No updates match this filter</p>
-            <button id="resetFiltersBtn" class="mt-3 px-4 py-2 rounded-xl text-sm font-medium bg-rose-600 text-white hover:bg-rose-700 transition">Reset Filters</button>
+      <!-- Filters Card -->
+      <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-4 shadow-sm space-y-3">
+        <div class="flex flex-col md:flex-row gap-3">
+          <div class="relative flex-1">
+            <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+            <input id="movieSearchInput" type="text" placeholder="Search movie, hero, heroine, director, or music..." class="w-full pl-9 pr-3 py-2 text-sm rounded-xl bg-slate-100 dark:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-rose-500/40" />
           </div>
-        </section>
+          <select id="movieHeroFilter" class="px-3 py-2 text-sm rounded-xl bg-slate-100 dark:bg-slate-800 border border-transparent focus:outline-none cursor-pointer"></select>
+          <select id="movieHeroineFilter" class="px-3 py-2 text-sm rounded-xl bg-slate-100 dark:bg-slate-800 border border-transparent focus:outline-none cursor-pointer"></select>
+          <select id="movieYearFilter" class="px-3 py-2 text-sm rounded-xl bg-slate-100 dark:bg-slate-800 border border-transparent focus:outline-none cursor-pointer"></select>
+          <select id="movieVerdictFilter" class="px-3 py-2 text-sm rounded-xl bg-slate-100 dark:bg-slate-800 border border-transparent focus:outline-none cursor-pointer">
+            <option value="All">All Verdicts</option>
+            <option value="All-Time Blockbuster">All-Time Blockbuster</option>
+            <option value="Blockbuster">Blockbuster</option>
+            <option value="Super Hit">Super Hit</option>
+            <option value="Hit">Hit</option>
+          </select>
+          <select id="movieOttFilter" class="px-3 py-2 text-sm rounded-xl bg-slate-100 dark:bg-slate-800 border border-transparent focus:outline-none cursor-pointer">
+            <option value="All">All OTT</option>
+            <option value="Netflix">Netflix</option>
+            <option value="Prime Video">Prime Video</option>
+            <option value="JioHotstar">JioHotstar</option>
+            <option value="Aha">Aha</option>
+            <option value="ZEE5">ZEE5</option>
+          </select>
+        </div>
+        <div class="flex flex-wrap items-center gap-2.5 pt-1">
+          <div class="flex items-center gap-1.5 text-xs text-slate-500 dark:text-slate-400">
+            <label for="movieFromDate" class="font-medium">Release From:</label>
+            <input id="movieFromDate" type="date" class="px-2.5 py-1.5 text-xs rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-white focus:outline-none cursor-pointer" />
+          </div>
+          <div class="flex items-center gap-1.5 text-xs text-slate-500 dark:text-slate-400">
+            <label for="movieToDate" class="font-medium">To:</label>
+            <input id="movieToDate" type="date" class="px-2.5 py-1.5 text-xs rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-white focus:outline-none cursor-pointer" />
+          </div>
+          <button id="clearMovieFiltersBtn" class="ml-auto px-3 py-1.5 text-xs font-semibold rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 transition">Clear All Filters</button>
+        </div>
+        <div class="flex items-center justify-between flex-wrap gap-2 text-[11px] text-slate-500 dark:text-slate-400">
+          <span>Sample curated Tollywood database. Budget &amp; worldwide gross figures are approximate trade estimates (₹ Crores).</span>
+          <button id="openTmdbBtn" class="inline-flex items-center gap-1 font-semibold text-indigo-600 dark:text-indigo-400 hover:underline">
+            <i data-lucide="plug" class="w-3.5 h-3.5"></i>
+            Connect Free TMDB API (Live Lookup)
+          </button>
+        </div>
       </div>
 
-      <aside class="lg:col-span-4">
-        <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 shadow-sm lg:sticky lg:top-24">
-          <div class="flex items-center gap-2 mb-4">
-            <div class="w-8 h-8 rounded-lg bg-rose-50 dark:bg-rose-950/60 text-rose-600 dark:text-rose-400 flex items-center justify-center">
-              <i data-lucide="flame" class="w-4 h-4"></i>
-            </div>
-            <div>
-              <h3 class="font-semibold text-sm">Viral Buzz &amp; Songs</h3>
-              <p class="text-[11px] text-slate-500 dark:text-slate-400">Trending now in India</p>
-            </div>
-          </div>
-          <div id="trendsList" class="space-y-3"></div>
-          <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800">
-            <h4 class="text-[11px] font-semibold uppercase tracking-wider text-slate-400 mb-2.5">Update Mix</h4>
-            <div id="sourceMixBars" class="space-y-2 text-xs"></div>
-          </div>
+      <!-- Movies Grid -->
+      <div id="moviesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+      <div id="moviesEmptyState" class="hidden bg-white dark:bg-slate-900 rounded-2xl border border-dashed border-slate-300 dark:border-slate-700 p-10 text-center">
+        <p class="font-semibold text-sm">No movies match your filters</p>
+        <button id="resetMoviesBtn" class="mt-3 px-4 py-1.5 rounded-xl text-xs font-semibold bg-rose-600 text-white hover:bg-rose-700 transition">Reset Filters</button>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 3: HEROES & HEROINES ==================== -->
+    <section id="tab-actors" class="hidden space-y-6">
+      <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-4 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="flex items-center gap-1.5 bg-slate-100 dark:bg-slate-800 p-1 rounded-xl w-fit">
+          <button data-role="All" class="actor-role-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold transition">All</button>
+          <button data-role="Hero" class="actor-role-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold transition">Heroes</button>
+          <button data-role="Heroine" class="actor-role-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold transition">Heroines</button>
         </div>
-      </aside>
-    </div>
+        <div class="relative w-full sm:w-72">
+          <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+          <input id="actorSearchInput" type="text" placeholder="Search hero or heroine name..." class="w-full pl-9 pr-3 py-2 text-sm rounded-xl bg-slate-100 dark:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-rose-500/40" />
+        </div>
+      </div>
+
+      <div id="actorsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+    </section>
+
   </main>
 
-  <!-- Reader Modal -->
-  <div id="readerModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 modal-backdrop">
+  <!-- News Reader Modal -->
+  <div id="newsModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 modal-backdrop">
     <div class="bg-white dark:bg-slate-900 w-full max-w-2xl rounded-2xl border border-slate-200 dark:border-slate-800 shadow-2xl overflow-hidden max-h-[90vh] flex flex-col">
-      <div id="readerBanner" class="h-24 relative p-5 flex items-end text-white bg-gradient-to-br from-rose-700 to-slate-900">
-        <span id="readerCategoryBadge" class="px-2.5 py-1 rounded-full bg-black/30 text-[11px] font-semibold uppercase"></span>
-        <button id="closeReaderBtn" class="absolute top-3 right-3 p-2 rounded-full bg-black/30 hover:bg-black/50 text-white"><i data-lucide="x" class="w-4 h-4"></i></button>
+      <div id="newsModalBanner" class="h-24 relative p-5 flex items-end text-white bg-gradient-to-br from-rose-700 to-slate-900">
+        <span id="newsModalBadge" class="px-2.5 py-1 rounded-full bg-black/30 text-[11px] font-semibold uppercase"></span>
+        <button id="closeNewsModalBtn" class="absolute top-3 right-3 p-2 rounded-full bg-black/30 hover:bg-black/50 text-white"><i data-lucide="x" class="w-4 h-4"></i></button>
       </div>
       <div class="p-6 overflow-y-auto space-y-4">
-        <div class="text-xs text-slate-500 dark:text-slate-400 flex flex-wrap gap-2">
-          <span id="readerTime"></span><span>•</span><span id="readerSources" class="font-medium text-rose-600 dark:text-rose-400"></span>
-        </div>
-        <h2 id="readerTitle" class="font-editorial text-2xl font-bold leading-tight"></h2>
-        <p id="readerSummary" class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed"></p>
-        <div class="rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 p-4">
-          <h4 class="text-xs font-semibold uppercase text-slate-500 mb-1">Coverage Details</h4>
-          <p id="readerWhy" class="text-sm text-slate-700 dark:text-slate-200"></p>
-        </div>
-        <div>
-          <h4 class="text-xs font-semibold uppercase text-slate-500 mb-2">Open Original Source</h4>
-          <div id="readerSourceList" class="flex flex-wrap gap-2"></div>
-        </div>
+        <div class="text-xs text-slate-500 dark:text-slate-400" id="newsModalMeta"></div>
+        <h2 id="newsModalTitle" class="font-editorial text-2xl font-bold leading-tight"></h2>
+        <p id="newsModalSummary" class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed"></p>
+        <div id="newsModalSources" class="flex flex-wrap gap-2"></div>
       </div>
       <div class="px-6 py-4 bg-slate-50 dark:bg-slate-800/50 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between gap-2">
-        <button id="readerBookmarkBtn" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-medium border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900"><i data-lucide="bookmark" class="w-4 h-4"></i><span id="readerBookmarkText">Save</span></button>
-        <a id="readerPrimaryLink" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-medium bg-rose-600 text-white hover:bg-rose-700 transition">Open Update <i data-lucide="external-link" class="w-4 h-4"></i></a>
+        <button id="newsModalBookmarkBtn" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-medium border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900">
+          <i data-lucide="bookmark" class="w-4 h-4"></i><span id="newsModalBookmarkText">Save</span>
+        </button>
+        <a id="newsModalLink" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-medium bg-rose-600 text-white hover:bg-rose-700 transition">Open Update <i data-lucide="external-link" class="w-4 h-4"></i></a>
       </div>
+    </div>
+  </div>
+
+  <!-- Movie Detail Modal -->
+  <div id="movieModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 modal-backdrop">
+    <div class="bg-white dark:bg-slate-900 w-full max-w-2xl rounded-2xl border border-slate-200 dark:border-slate-800 shadow-2xl overflow-hidden max-h-[90vh] flex flex-col">
+      <div id="movieModalBanner" class="h-28 relative p-5 flex flex-col justify-end text-white bg-gradient-to-br from-amber-600 to-slate-900">
+        <button id="closeMovieModalBtn" class="absolute top-3 right-3 p-2 rounded-full bg-black/30 hover:bg-black/50 text-white"><i data-lucide="x" class="w-4 h-4"></i></button>
+        <span id="movieModalVerdict" class="w-fit px-2.5 py-0.5 rounded-full bg-black/35 text-[11px] font-semibold uppercase mb-1"></span>
+        <h2 id="movieModalTitle" class="font-editorial text-2xl sm:text-3xl font-bold leading-tight"></h2>
+      </div>
+      <div class="p-6 overflow-y-auto space-y-5">
+        <div class="grid grid-cols-3 gap-3 text-center">
+          <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
+            <div class="text-[11px] text-slate-500">Est. Budget</div>
+            <div id="movieModalBudget" class="text-base font-bold mt-0.5"></div>
+          </div>
+          <div class="p-3 rounded-xl bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-900">
+            <div class="text-[11px] text-emerald-700 dark:text-emerald-300">Est. Worldwide</div>
+            <div id="movieModalGross" class="text-base font-bold text-emerald-700 dark:text-emerald-300 mt-0.5"></div>
+          </div>
+          <div class="p-3 rounded-xl bg-indigo-50 dark:bg-indigo-950/40 border border-indigo-200 dark:border-indigo-900">
+            <div class="text-[11px] text-indigo-700 dark:text-indigo-300">Gross / Budget</div>
+            <div id="movieModalRoi" class="text-base font-bold text-indigo-700 dark:text-indigo-300 mt-0.5"></div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm" id="movieModalDetails"></div>
+
+        <div>
+          <h4 class="text-xs font-semibold uppercase tracking-wider text-slate-500 mb-2">Cast &amp; Crew</h4>
+          <div id="movieModalCast" class="flex flex-wrap gap-2"></div>
+        </div>
+        <p id="movieModalNote" class="text-xs text-slate-500 dark:text-slate-400 italic"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Actor Filmography Modal -->
+  <div id="actorModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 modal-backdrop">
+    <div class="bg-white dark:bg-slate-900 w-full max-w-2xl rounded-2xl border border-slate-200 dark:border-slate-800 shadow-2xl overflow-hidden max-h-[90vh] flex flex-col">
+      <div class="p-5 bg-gradient-to-br from-slate-900 via-indigo-950 to-rose-950 text-white flex items-start justify-between">
+        <div>
+          <span id="actorModalRole" class="px-2 py-0.5 rounded-full bg-white/15 text-[11px] font-semibold uppercase"></span>
+          <h2 id="actorModalName" class="font-editorial text-2xl sm:text-3xl font-bold mt-1"></h2>
+          <p id="actorModalMeta" class="text-xs text-slate-300 mt-1"></p>
+        </div>
+        <button id="closeActorModalBtn" class="p-2 rounded-full bg-white/10 hover:bg-white/20 text-white"><i data-lucide="x" class="w-4 h-4"></i></button>
+      </div>
+      <div class="p-5 overflow-y-auto space-y-3">
+        <h4 class="text-xs font-semibold uppercase tracking-wider text-slate-500">Tracked Filmography</h4>
+        <div id="actorModalFilms" class="space-y-2.5"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TMDB Optional Live API Modal -->
+  <div id="tmdbModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 modal-backdrop">
+    <div class="bg-white dark:bg-slate-900 w-full max-w-xl rounded-2xl border border-slate-200 dark:border-slate-800 shadow-2xl p-6 space-y-4">
+      <div class="flex items-start justify-between">
+        <div>
+          <h3 class="font-editorial text-xl font-bold">Optional: Live TMDB Movie Search</h3>
+          <p class="text-xs text-slate-500 dark:text-slate-400">Paste a free API key from themoviedb.org to look up any Telugu movie or actor live.</p>
+        </div>
+        <button id="closeTmdbModalBtn" class="p-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800"><i data-lucide="x" class="w-4 h-4"></i></button>
+      </div>
+      <div class="flex gap-2">
+        <input id="tmdbKeyInput" type="password" placeholder="Paste TMDB v3 API Key" class="flex-1 px-3 py-2 text-sm rounded-xl bg-slate-100 dark:bg-slate-800 focus:outline-none" />
+        <button id="saveTmdbKeyBtn" class="px-4 py-2 rounded-xl text-sm font-semibold bg-indigo-600 text-white hover:bg-indigo-700 transition">Save</button>
+      </div>
+      <div class="flex gap-2">
+        <input id="tmdbQueryInput" type="text" placeholder="Search any Telugu actor or movie (e.g. Mahesh Babu)" class="flex-1 px-3 py-2 text-sm rounded-xl bg-slate-100 dark:bg-slate-800 focus:outline-none" />
+        <button id="runTmdbSearchBtn" class="px-4 py-2 rounded-xl text-sm font-semibold bg-slate-900 dark:bg-rose-600 text-white transition">Search</button>
+      </div>
+      <div id="tmdbResults" class="max-h-64 overflow-y-auto space-y-2 text-sm"></div>
     </div>
   </div>
 
@@ -181,7 +330,7 @@
   <div id="savedModal" class="hidden fixed inset-0 z-50 flex justify-end modal-backdrop">
     <div class="bg-white dark:bg-slate-900 w-full max-w-md h-full shadow-2xl border-l border-slate-200 dark:border-slate-800 flex flex-col">
       <div class="p-5 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between">
-        <h3 class="font-semibold text-base">Saved Movies &amp; Songs</h3>
+        <h3 class="font-semibold text-base">Saved Updates</h3>
         <button id="closeSavedBtn" class="p-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800"><i data-lucide="x" class="w-4 h-4"></i></button>
       </div>
       <div id="savedList" class="flex-1 overflow-y-auto p-4 space-y-3"></div>
@@ -191,7 +340,56 @@
   <div id="toast" class="hidden fixed bottom-5 left-1/2 -translate-x-1/2 z-50 px-4 py-2 rounded-xl bg-slate-900 dark:bg-white text-white dark:text-slate-900 text-sm font-medium shadow-lg"></div>
 
   <script>
-    const CATEGORIES = ['All', 'Movies', 'Songs', 'Trailers', 'OTT', 'BoxOffice'];
+    // ==================== CURATED TOLLYWOOD STARTER CATALOG ====================
+    // Budget & Worldwide Gross values are approximate trade estimates in ₹ Crores.
+    const MOVIES_DB = [
+      { id: 'm1', title: 'Pushpa 2: The Rule', year: 2024, releaseDate: '2024-12-05', hero: 'Allu Arjun', heroine: 'Rashmika Mandanna', director: 'Sukumar', music: 'Devi Sri Prasad', ott: 'Netflix', genre: 'Action Drama', budgetCr: 400, grossCr: 1700, verdict: 'All-Time Blockbuster', runtime: '3h 20m', grad: 'from-red-700 via-orange-700 to-slate-900', note: 'Sequel broke multiple opening-day and worldwide Telugu box office records.' },
+      { id: 'm2', title: 'Kalki 2898 AD', year: 2024, releaseDate: '2024-06-27', hero: 'Prabhas', heroine: 'Deepika Padukone', director: 'Nag Ashwin', music: 'Santhosh Narayanan', ott: 'Prime Video', genre: 'Sci-Fi Mytho', budgetCr: 600, grossCr: 1050, verdict: 'Blockbuster', runtime: '3h 01m', grad: 'from-amber-700 via-yellow-700 to-slate-900', note: 'Futuristic sci-fi epic blending Indian mythology with large-scale VFX.' },
+      { id: 'm3', title: 'Devara: Part 1', year: 2024, releaseDate: '2024-09-27', hero: 'Jr NTR', heroine: 'Janhvi Kapoor', director: 'Koratala Siva', music: 'Anirudh Ravichander', ott: 'Netflix', genre: 'Action Drama', budgetCr: 300, grossCr: 420, verdict: 'Hit', runtime: '2h 57m', grad: 'from-cyan-800 via-blue-900 to-slate-950', note: 'Coastal action drama featuring a viral soundtrack by Anirudh.' },
+      { id: 'm4', title: 'Hanu-Man', year: 2024, releaseDate: '2024-01-12', hero: 'Teja Sajja', heroine: 'Amritha Aiyer', director: 'Prasanth Varma', music: 'GowraHari', ott: 'ZEE5', genre: 'Superhero', budgetCr: 40, grossCr: 295, verdict: 'All-Time Blockbuster', runtime: '2h 38m', grad: 'from-orange-600 via-rose-700 to-slate-900', note: 'Low-budget Sankranthi release that delivered one of the highest ROI runs in Tollywood.' },
+      { id: 'm5', title: 'Salaar: Part 1 – Ceasefire', year: 2023, releaseDate: '2023-12-22', hero: 'Prabhas', heroine: 'Shruti Haasan', director: 'Prashanth Neel', music: 'Ravi Basrur', ott: 'Netflix', genre: 'Action', budgetCr: 270, grossCr: 615, verdict: 'Blockbuster', runtime: '2h 55m', grad: 'from-slate-700 via-zinc-800 to-black', note: 'High-voltage action drama set in the fictional city of Khansaar.' },
+      { id: 'm6', title: 'Hi Nanna', year: 2023, releaseDate: '2023-12-07', hero: 'Nani', heroine: 'Mrunal Thakur', director: 'Shouryuv', music: 'Hesham Abdul Wahab', ott: 'Netflix', genre: 'Emotional Drama', budgetCr: 65, grossCr: 75, verdict: 'Hit', runtime: '2h 35m', grad: 'from-pink-600 via-rose-600 to-slate-900', note: 'Heartwarming father-daughter story praised for performances and songs.' },
+      { id: 'm7', title: 'RRR', year: 2022, releaseDate: '2022-03-25', hero: 'Ram Charan', heroine: 'Alia Bhatt', director: 'S. S. Rajamouli', music: 'M. M. Keeravani', ott: 'Netflix', genre: 'Action Epic', budgetCr: 550, grossCr: 1230, verdict: 'All-Time Blockbuster', runtime: '3h 07m', grad: 'from-amber-600 via-red-700 to-slate-900', note: 'Starring Ram Charan and Jr NTR; "Naatu Naatu" won the Academy Award for Best Original Song.' },
+      { id: 'm8', title: 'Sita Ramam', year: 2022, releaseDate: '2022-08-05', hero: 'Dulquer Salmaan', heroine: 'Mrunal Thakur', director: 'Hanu Raghavapudi', music: 'Vishal Chandrasekhar', ott: 'Prime Video', genre: 'Romance', budgetCr: 30, grossCr: 98, verdict: 'Super Hit', runtime: '2h 43m', grad: 'from-emerald-700 via-teal-800 to-slate-900', note: 'Classic period romance celebrated for music, cinematography, and word-of-mouth.' },
+      { id: 'm9', title: 'Pushpa: The Rise', year: 2021, releaseDate: '2021-12-17', hero: 'Allu Arjun', heroine: 'Rashmika Mandanna', director: 'Sukumar', music: 'Devi Sri Prasad', ott: 'Prime Video', genre: 'Action Drama', budgetCr: 200, grossCr: 365, verdict: 'Blockbuster', runtime: '2h 59m', grad: 'from-amber-700 via-stone-800 to-slate-950', note: 'Pan-India sensation whose songs and dialogues went viral across languages.' },
+      { id: 'm10', title: 'Ala Vaikunthapurramuloo', year: 2020, releaseDate: '2020-01-12', hero: 'Allu Arjun', heroine: 'Pooja Hegde', director: 'Trivikram Srinivas', music: 'Thaman S', ott: 'Netflix', genre: 'Family Entertainer', budgetCr: 100, grossCr: 262, verdict: 'Blockbuster', runtime: '2h 45m', grad: 'from-violet-700 via-indigo-700 to-slate-900', note: 'Sankranthi family blockbuster powered by chart-topping album from Thaman S.' },
+      { id: 'm11', title: 'Rangasthalam', year: 2018, releaseDate: '2018-03-30', hero: 'Ram Charan', heroine: 'Samantha', director: 'Sukumar', music: 'Devi Sri Prasad', ott: 'Prime Video', genre: 'Period Drama', budgetCr: 60, grossCr: 216, verdict: 'All-Time Blockbuster', runtime: '2h 59m', grad: 'from-yellow-700 via-amber-800 to-slate-900', note: 'Acclaimed rural drama featuring career-defining performances and evergreen songs.' },
+      { id: 'm12', title: 'Baahubali 2: The Conclusion', year: 2017, releaseDate: '2017-04-28', hero: 'Prabhas', heroine: 'Anushka Shetty', director: 'S. S. Rajamouli', music: 'M. M. Keeravani', ott: 'JioHotstar', genre: 'Epic Action', budgetCr: 250, grossCr: 1788, verdict: 'All-Time Blockbuster', runtime: '2h 47m', grad: 'from-amber-600 via-orange-800 to-black', note: 'Landmark Indian epic that redefined global box office scale for Telugu cinema.' }
+    ];
+
+    const ACTORS_DB = [
+      { id: 'a1', name: 'Prabhas', role: 'Hero', debut: 2002, totalFilmsApprox: 24, knownFor: 'Pan-India epics & action' },
+      { id: 'a2', name: 'Allu Arjun', role: 'Hero', debut: 2003, totalFilmsApprox: 22, knownFor: 'Dance, style & pan-India hits' },
+      { id: 'a3', name: 'Ram Charan', role: 'Hero', debut: 2007, totalFilmsApprox: 16, knownFor: 'Mass dramas & global hits' },
+      { id: 'a4', name: 'Jr NTR', role: 'Hero', debut: 2001, totalFilmsApprox: 30, knownFor: 'Powerhouse acting & dance' },
+      { id: 'a5', name: 'Nani', role: 'Hero', debut: 2008, totalFilmsApprox: 32, knownFor: 'Content-driven hits' },
+      { id: 'a6', name: 'Rashmika Mandanna', role: 'Heroine', debut: 2016, totalFilmsApprox: 22, knownFor: 'Blockbuster pan-India pairings' },
+      { id: 'a7', name: 'Mrunal Thakur', role: 'Heroine', debut: 2018, totalFilmsApprox: 15, knownFor: 'Acclaimed romantic dramas' },
+      { id: 'a8', name: 'Samantha', role: 'Heroine', debut: 2010, totalFilmsApprox: 45, knownFor: 'Versatile Telugu & Tamil hits' },
+      { id: 'a9', name: 'Pooja Hegde', role: 'Heroine', debut: 2012, totalFilmsApprox: 20, knownFor: 'Family entertainers & chartbusters' },
+      { id: 'a10', name: 'Anushka Shetty', role: 'Heroine', debut: 2005, totalFilmsApprox: 45, knownFor: 'Iconic female-lead & epic roles' }
+    ];
+
+    const FALLBACK_NEWS = {
+      date: '2026-12-20',
+      label: 'Sunday, Dec 20, 2026',
+      headline: 'Live RSS feed connects automatically when hosted on GitHub Pages / Vercel.',
+      bullets: [
+        'Use the Movies & Box Office tab to filter tracked Telugu films by year, verdict, and OTT platform.',
+        'Open Heroes & Heroines to inspect career highlights, debut year, and linked filmographies.',
+        'In your live Movie-News repo, this Daily News tab reads directly from ./data/index.json.'
+      ],
+      stories: [
+        { id: 'fn1', date: '2026-12-20', category: 'Movies', title: 'Live Tollywood News Connected via GitHub Actions', summary: 'Once uploaded to your Movie-News repo, every 4-hour sync updates data/YYYY-MM-DD.json automatically.', utcTime: '2026-12-20T12:00:00Z', clusterCount: 3, sources: ['Filmibeat Telugu', '123Telugu'], url: 'https://www.123telugu.com/' },
+        { id: 'fn2', date: '2026-12-20', category: 'Songs', title: 'New Songs, Lyricals & Trailers Tracked Daily', summary: 'Switch between Movies, Songs, Trailers, OTT, and Box Office using the category buttons above.', utcTime: '2026-12-20T10:00:00Z', clusterCount: 2, sources: ['Google News Tollywood'], url: 'https://news.google.com/' }
+      ],
+      trends: [
+        { rank: 1, topic: 'Pushpa 2 Worldwide Run', platform: 'Box Office', score: 96, why: 'One of the most searched Telugu box office milestones.' },
+        { rank: 2, topic: 'Upcoming Sankranthi Releases', platform: 'Movies', score: 88, why: 'High fan buzz around trailers, songs, and release dates.' }
+      ]
+    };
+
+    const NEWS_CATS = ['All', 'Movies', 'Songs', 'Trailers', 'OTT', 'BoxOffice'];
     const CAT_LABELS = { All: 'All', Movies: 'Movies', Songs: 'Songs', Trailers: 'Trailers', OTT: 'OTT', BoxOffice: 'Box Office' };
     const CAT_STYLE = {
       Movies: 'from-amber-600 via-orange-600 to-slate-900',
@@ -200,31 +398,33 @@
       OTT: 'from-indigo-700 via-blue-700 to-slate-900',
       BoxOffice: 'from-emerald-700 via-teal-700 to-slate-900'
     };
-    const CAT_ICON = {
-      Movies: 'film',
-      Songs: 'music',
-      Trailers: 'play-circle',
-      OTT: 'tv',
-      BoxOffice: 'trending-up'
-    };
 
     const state = {
+      tab: 'news',
       dates: [],
       selectedDate: null,
-      cache: {},
-      category: 'All',
-      search: '',
+      newsCache: {},
+      newsCat: 'All',
+      newsSearch: '',
+      movieSearch: '',
+      movieHero: 'All',
+      movieHeroine: 'All',
+      movieFromDate: '',
+      movieToDate: '',
+      movieYear: 'All',
+      movieVerdict: 'All',
+      movieOtt: 'All',
+      actorRole: 'All',
+      actorSearch: '',
       timezone: 'IST',
       activeStory: null,
-      saved: loadSaved()
+      saved: loadSaved(),
+      tmdbKey: loadTmdbKey()
     };
 
-    function loadSaved() {
-      try { return JSON.parse(localStorage.getItem('Movie-News_saved') || '[]'); } catch { return []; }
-    }
-    function persistSaved() {
-      try { localStorage.setItem('Movie-News_saved', JSON.stringify(state.saved)); } catch {}
-    }
+    function loadSaved() { try { return JSON.parse(localStorage.getItem('movienews_saved') || '[]'); } catch { return []; } }
+    function persistSaved() { try { localStorage.setItem('movienews_saved', JSON.stringify(state.saved)); } catch {} }
+    function loadTmdbKey() { try { return localStorage.getItem('movienews_tmdb_key') || ''; } catch { return ''; } }
     function showToast(msg) {
       const el = document.getElementById('toast');
       el.textContent = msg;
@@ -238,167 +438,416 @@
           hour: '2-digit', minute: '2-digit', hour12: true,
           timeZone: state.timezone === 'IST' ? 'Asia/Kolkata' : 'UTC'
         }).format(new Date(utcIso)) + ' ' + state.timezone;
-      } catch { return utcIso; }
+      } catch { return ''; }
     }
 
-    async function loadIndex() {
-      const res = await fetch('./data/index.json?t=' + Date.now());
-      if (!res.ok) throw new Error('index.json missing');
-      const idx = await res.json();
-      state.dates = (idx.dates || []).sort();
-      state.selectedDate = idx.latestDate || state.dates[state.dates.length - 1];
-      if (idx.lastUpdatedUtc) {
-        document.getElementById('lastUpdatedLabel').textContent = 'Updated ' + fmtTime(idx.lastUpdatedUtc);
+    // ==================== TAB SWITCHING ====================
+    function setTab(tabName) {
+      state.tab = tabName;
+      ['news', 'movies', 'actors'].forEach(t => {
+        document.getElementById('tab-' + t).classList.toggle('hidden', t !== tabName);
+      });
+      document.querySelectorAll('.nav-tab').forEach(btn => {
+        const active = btn.dataset.tab === tabName;
+        btn.className = `nav-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold whitespace-nowrap transition ${
+          active ? 'bg-white dark:bg-slate-900 text-rose-600 dark:text-rose-400 shadow-sm' : 'text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white'
+        }`;
+      });
+      if (tabName === 'movies') renderMovies();
+      if (tabName === 'actors') renderActors();
+      if (window.lucide) lucide.createIcons();
+    }
+
+    document.querySelectorAll('.nav-tab').forEach(btn => {
+      btn.addEventListener('click', () => setTab(btn.dataset.tab));
+    });
+
+    // ==================== NEWS LOGIC ====================
+    async function initNews() {
+      try {
+        const res = await fetch('./data/index.json?t=' + Date.now());
+        if (!res.ok) throw new Error('No live JSON');
+        const idx = await res.json();
+        state.dates = (idx.dates || []).sort();
+        state.selectedDate = idx.latestDate || state.dates[state.dates.length - 1];
+        if (idx.lastUpdatedUtc) {
+          document.getElementById('lastUpdatedLabel').textContent = 'Updated ' + fmtTime(idx.lastUpdatedUtc);
+        }
+        await loadEdition(state.selectedDate);
+      } catch {
+        state.dates = [FALLBACK_NEWS.date];
+        state.selectedDate = FALLBACK_NEWS.date;
+        state.newsCache[FALLBACK_NEWS.date] = FALLBACK_NEWS;
+        document.getElementById('lastUpdatedLabel').textContent = 'Preview Mode';
+        renderNews();
       }
-      if (state.dates.length) {
-        const dp = document.getElementById('datePicker');
-        dp.min = state.dates[0];
-        dp.max = state.dates[state.dates.length - 1];
-      }
-      await loadEdition(state.selectedDate);
     }
 
     async function loadEdition(dateStr) {
-      if (!state.cache[dateStr]) {
-        const res = await fetch(`./data/${dateStr}.json?t=${Date.now()}`);
-        if (!res.ok) { showToast('No edition for ' + dateStr); return; }
-        state.cache[dateStr] = await res.json();
+      if (!state.newsCache[dateStr]) {
+        try {
+          const res = await fetch(`./data/${dateStr}.json?t=${Date.now()}`);
+          if (!res.ok) { showToast('No edition stored for ' + dateStr); return; }
+          state.newsCache[dateStr] = await res.json();
+        } catch { showToast('Could not load ' + dateStr); return; }
       }
       state.selectedDate = dateStr;
-      render();
+      renderNews();
     }
 
-    function render() {
-      const ed = state.cache[state.selectedDate];
+    function renderNews() {
+      const ed = state.newsCache[state.selectedDate];
       if (!ed) return;
       const idx = state.dates.indexOf(state.selectedDate);
-      document.getElementById('datePicker').value = state.selectedDate;
+      const dp = document.getElementById('datePicker');
+      dp.value = state.selectedDate;
+      if (state.dates.length) { dp.min = state.dates[0]; dp.max = state.dates[state.dates.length - 1]; }
       document.getElementById('prevDateBtn').disabled = idx <= 0;
       document.getElementById('nextDateBtn').disabled = idx >= state.dates.length - 1;
       document.getElementById('editionTitle').textContent = ed.label || state.selectedDate;
-      document.getElementById('editionMeta').textContent = `Tollywood Edition · Timestamps in ${state.timezone}`;
-      document.getElementById('tzToggleBtn').textContent = state.timezone;
       document.getElementById('savedCountBadge').textContent = state.saved.length;
+      document.getElementById('tzToggleBtn').textContent = state.timezone;
 
-      const recent = [...state.dates].reverse().slice(0, 7);
       const pills = document.getElementById('quickDatePills');
-      pills.innerHTML = recent.map(d => `
-        <button data-date="${d}" class="px-3 py-1.5 rounded-xl text-xs font-medium whitespace-nowrap border transition ${d === state.selectedDate ? 'bg-rose-600 text-white border-rose-600' : 'bg-white dark:bg-slate-800 border-slate-200 dark:border-slate-700'}">${d.slice(5)}</button>
+      pills.innerHTML = [...state.dates].reverse().slice(0, 6).map(d => `
+        <button data-date="${d}" class="px-3 py-1 rounded-lg text-xs font-medium whitespace-nowrap border transition ${d === state.selectedDate ? 'bg-rose-600 text-white border-rose-600' : 'bg-white dark:bg-slate-800 border-slate-200 dark:border-slate-700'}">${d.slice(5)}</button>
       `).join('');
       pills.querySelectorAll('button').forEach(b => b.addEventListener('click', () => loadEdition(b.dataset.date)));
 
-      const tabs = document.getElementById('categoryTabs');
-      tabs.innerHTML = CATEGORIES.map(c => `
-        <button data-cat="${c}" class="px-3 py-1.5 rounded-lg text-xs font-semibold whitespace-nowrap transition ${c === state.category ? 'bg-rose-600 text-white' : 'text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800'}">${CAT_LABELS[c]}</button>
+      const cTabs = document.getElementById('newsCategoryTabs');
+      cTabs.innerHTML = NEWS_CATS.map(c => `
+        <button data-ncat="${c}" class="px-3 py-1 rounded-lg text-xs font-semibold whitespace-nowrap transition ${c === state.newsCat ? 'bg-rose-600 text-white' : 'text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800'}">${CAT_LABELS[c]}</button>
       `).join('');
-      tabs.querySelectorAll('button').forEach(b => b.addEventListener('click', () => { state.category = b.dataset.cat; render(); }));
+      cTabs.querySelectorAll('button').forEach(b => b.addEventListener('click', () => { state.newsCat = b.dataset.ncat; renderNews(); }));
 
       document.getElementById('briefingHeadline').textContent = ed.headline || '';
       document.getElementById('briefingBullets').innerHTML = (ed.bullets || []).map(b => `<li class="flex items-start gap-2"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-amber-400 shrink-0"></span><span>${b}</span></li>`).join('');
 
-      const q = state.search.trim().toLowerCase();
-      const filtered = (ed.stories || []).filter(s =>
-        (state.category === 'All' || s.category === state.category) &&
-        (!q || s.title.toLowerCase().includes(q) || s.summary.toLowerCase().includes(q) || (s.sources || []).some(x => x.toLowerCase().includes(q)))
+      const q = state.newsSearch.trim().toLowerCase();
+      const list = (ed.stories || []).filter(s =>
+        (state.newsCat === 'All' || s.category === state.newsCat) &&
+        (!q || s.title.toLowerCase().includes(q) || s.summary.toLowerCase().includes(q))
       );
-      document.getElementById('resultsCount').textContent = `${filtered.length} updates`;
-      const grid = document.getElementById('storiesGrid');
-      const empty = document.getElementById('emptyState');
-      if (!filtered.length) {
+      const grid = document.getElementById('newsGrid');
+      const empty = document.getElementById('newsEmptyState');
+      if (!list.length) {
         grid.innerHTML = '';
         empty.classList.remove('hidden');
       } else {
         empty.classList.add('hidden');
-        grid.innerHTML = filtered.map(s => {
-          const isSaved = state.saved.some(x => x.id === s.id);
-          const icon = CAT_ICON[s.category] || 'film';
+        grid.innerHTML = list.map(s => {
+          const saved = state.saved.some(x => x.id === s.id);
           return `
             <article class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-sm hover:shadow-md transition flex flex-col">
-              <div class="h-20 bg-gradient-to-br ${CAT_STYLE[s.category] || CAT_STYLE.Movies} p-3.5 flex items-start justify-between relative">
+              <div class="h-16 bg-gradient-to-br ${CAT_STYLE[s.category] || CAT_STYLE.Movies} p-3 flex items-start justify-between">
                 <span class="px-2 py-0.5 rounded-full bg-white/20 text-white text-[11px] font-semibold">${CAT_LABELS[s.category] || s.category}</span>
-                <button data-bm="${s.id}" class="p-1.5 rounded-full bg-black/25 text-white relative z-10"><i data-lucide="bookmark" class="w-4 h-4 ${isSaved ? 'fill-white' : ''}"></i></button>
-                <i data-lucide="${icon}" class="w-11 h-11 text-white/15 absolute right-3 bottom-1 pointer-events-none"></i>
+                <button data-nbm="${s.id}" class="p-1 rounded-full bg-black/25 text-white"><i data-lucide="bookmark" class="w-4 h-4 ${saved ? 'fill-white' : ''}"></i></button>
               </div>
               <div class="p-4 flex-1 flex flex-col">
-                <div class="text-[11px] text-slate-500 dark:text-slate-400 mb-1.5">${fmtTime(s.utcTime)} · <span class="text-rose-600 dark:text-rose-400 font-medium">${s.clusterCount} source${s.clusterCount === 1 ? '' : 's'}</span></div>
+                <div class="text-[11px] text-slate-500 mb-1">${fmtTime(s.utcTime)} · ${s.clusterCount || 1} source(s)</div>
                 <h3 class="font-editorial text-lg font-bold leading-snug">${s.title}</h3>
-                <p class="text-xs text-slate-600 dark:text-slate-300 mt-2 flex-1">${s.summary}</p>
-                <div class="mt-4 pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between">
-                  <span class="text-[11px] text-slate-400 truncate max-w-[60%]">${(s.sources || []).join(', ')}</span>
-                  <button data-open="${s.id}" class="text-xs font-semibold text-rose-600 dark:text-rose-400 hover:underline">Read →</button>
+                <p class="text-xs text-slate-600 dark:text-slate-300 mt-1.5 flex-1">${s.summary}</p>
+                <div class="mt-3 pt-2.5 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between">
+                  <span class="text-[11px] text-slate-400 truncate max-w-[65%]">${(s.sources || []).join(', ')}</span>
+                  <button data-nopen="${s.id}" class="text-xs font-semibold text-rose-600 dark:text-rose-400 hover:underline">Read →</button>
                 </div>
               </div>
             </article>`;
         }).join('');
-        grid.querySelectorAll('[data-bm]').forEach(b => b.addEventListener('click', () => toggleSave(ed.stories.find(x => x.id === b.dataset.bm))));
-        grid.querySelectorAll('[data-open]').forEach(b => b.addEventListener('click', () => openReader(ed.stories.find(x => x.id === b.dataset.open))));
+        grid.querySelectorAll('[data-nbm]').forEach(b => b.addEventListener('click', () => toggleSave(ed.stories.find(x => x.id === b.dataset.nbm))));
+        grid.querySelectorAll('[data-nopen]').forEach(b => b.addEventListener('click', () => openNewsModal(ed.stories.find(x => x.id === b.dataset.nopen))));
       }
 
       document.getElementById('trendsList').innerHTML = (ed.trends || []).map(t => `
         <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-100 dark:border-slate-800">
           <div class="flex items-center justify-between gap-2 mb-1">
-            ${t.url ? `<a href="${t.url}" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold truncate hover:text-rose-600">#${t.rank} ${t.topic}</a>` : `<span class="text-sm font-semibold truncate">#${t.rank} ${t.topic}</span>`}
+            <span class="text-sm font-semibold truncate">#${t.rank} ${t.topic}</span>
             <span class="text-[10px] px-2 py-0.5 rounded-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 shrink-0">${t.platform}</span>
           </div>
           <p class="text-xs text-slate-600 dark:text-slate-300">${t.why}</p>
         </div>`).join('');
 
-      document.getElementById('sourceMixBars').innerHTML = (ed.sourceMix || []).map(m => `
-        <div><div class="flex justify-between text-[11px] mb-1"><span>${m.label}</span><span class="font-semibold">${m.pct}%</span></div>
-        <div class="h-1.5 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden"><div class="h-full ${m.color}" style="width:${m.pct}%"></div></div></div>`).join('');
-
       if (window.lucide) lucide.createIcons();
     }
 
+    function openNewsModal(story) {
+      if (!story) return;
+      state.activeStory = story;
+      document.getElementById('newsModalBanner').className = `h-24 relative p-5 flex items-end text-white bg-gradient-to-br ${CAT_STYLE[story.category] || CAT_STYLE.Movies}`;
+      document.getElementById('newsModalBadge').textContent = CAT_LABELS[story.category] || story.category;
+      document.getElementById('newsModalMeta').textContent = `${fmtTime(story.utcTime)} • ${story.clusterCount || 1} source(s)`;
+      document.getElementById('newsModalTitle').textContent = story.title;
+      document.getElementById('newsModalSummary').textContent = story.summary;
+      const links = story.sourceLinks && story.sourceLinks.length ? story.sourceLinks : [{ name: (story.sources || ['Source'])[0], url: story.url }];
+      document.getElementById('newsModalSources').innerHTML = links.filter(l => l.url).map(l =>
+        `<a href="${l.url}" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-rose-500">${l.name} ↗</a>`
+      ).join('');
+      document.getElementById('newsModalLink').href = story.url || '#';
+      document.getElementById('newsModalBookmarkText').textContent = state.saved.some(x => x.id === story.id) ? 'Saved' : 'Save';
+      document.getElementById('newsModal').classList.remove('hidden');
+      if (window.lucide) lucide.createIcons();
+    }
+
+    // ==================== MOVIES & BOX OFFICE ====================
+    function populateYearFilter() {
+      const years = [...new Set(MOVIES_DB.map(m => m.year))].sort((a, b) => b - a);
+      document.getElementById('movieYearFilter').innerHTML =
+        '<option value="All">All Years</option>' + years.map(y => `<option value="${y}">${y}</option>`).join('');
+
+      const heroes = [...new Set(MOVIES_DB.map(m => m.hero))].sort();
+      document.getElementById('movieHeroFilter').innerHTML =
+        '<option value="All">All Heroes</option>' + heroes.map(h => `<option value="${h}">${h}</option>`).join('');
+
+      const heroines = [...new Set(MOVIES_DB.map(m => m.heroine))].sort();
+      document.getElementById('movieHeroineFilter').innerHTML =
+        '<option value="All">All Heroines</option>' + heroines.map(h => `<option value="${h}">${h}</option>`).join('');
+    }
+
+    function verdictBadgeClass(verdict) {
+      if (verdict.includes('All-Time')) return 'bg-amber-100 text-amber-800 dark:bg-amber-950/70 dark:text-amber-300';
+      if (verdict === 'Blockbuster') return 'bg-emerald-100 text-emerald-800 dark:bg-emerald-950/70 dark:text-emerald-300';
+      if (verdict === 'Super Hit') return 'bg-indigo-100 text-indigo-800 dark:bg-indigo-950/70 dark:text-indigo-300';
+      return 'bg-slate-200 text-slate-800 dark:bg-slate-700 dark:text-slate-200';
+    }
+
+    function renderMovies() {
+      const q = state.movieSearch.trim().toLowerCase();
+      const filtered = MOVIES_DB.filter(m => {
+        const matchQ = !q || [m.title, m.hero, m.heroine, m.director, m.music, m.genre].some(v => v.toLowerCase().includes(q));
+        const matchHero = state.movieHero === 'All' || m.hero === state.movieHero;
+        const matchHeroine = state.movieHeroine === 'All' || m.heroine === state.movieHeroine;
+        const matchY = state.movieYear === 'All' || String(m.year) === state.movieYear;
+        const matchFrom = !state.movieFromDate || m.releaseDate >= state.movieFromDate;
+        const matchTo = !state.movieToDate || m.releaseDate <= state.movieToDate;
+        const matchV = state.movieVerdict === 'All' || m.verdict === state.movieVerdict;
+        const matchO = state.movieOtt === 'All' || m.ott === state.movieOtt;
+        return matchQ && matchHero && matchHeroine && matchY && matchFrom && matchTo && matchV && matchO;
+      }).sort((a, b) => b.grossCr - a.grossCr);
+
+      const totalGross = filtered.reduce((acc, m) => acc + m.grossCr, 0);
+      const totalBudget = filtered.reduce((acc, m) => acc + m.budgetCr, 0);
+      const bbCount = filtered.filter(m => m.verdict.includes('Blockbuster')).length;
+
+      document.getElementById('movieStatsRow').innerHTML = [
+        { label: 'Tracked Films', value: filtered.length, sub: 'In current filter' },
+        { label: 'Est. Total Gross', value: `₹${totalGross.toLocaleString()} Cr`, sub: 'Approx. worldwide' },
+        { label: 'Est. Total Budget', value: `₹${totalBudget.toLocaleString()} Cr`, sub: 'Approx. production' },
+        { label: 'Blockbusters', value: bbCount, sub: 'ATB & Blockbuster' }
+      ].map(card => `
+        <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-4 shadow-sm">
+          <div class="text-xs text-slate-500 dark:text-slate-400">${card.label}</div>
+          <div class="font-editorial text-2xl font-bold mt-1">${card.value}</div>
+          <div class="text-[11px] text-slate-400 mt-0.5">${card.sub}</div>
+        </div>
+      `).join('');
+
+      const grid = document.getElementById('moviesGrid');
+      const empty = document.getElementById('moviesEmptyState');
+      if (!filtered.length) {
+        grid.innerHTML = '';
+        empty.classList.remove('hidden');
+        return;
+      }
+      empty.classList.add('hidden');
+
+      grid.innerHTML = filtered.map(m => {
+        const ratio = (m.grossCr / m.budgetCr).toFixed(1);
+        const barPct = Math.min(100, Math.round((m.grossCr / Math.max(m.grossCr, m.budgetCr * 3)) * 100));
+        return `
+          <article data-mid="${m.id}" class="cursor-pointer bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-sm hover:shadow-md hover:border-rose-300 dark:hover:border-rose-800 transition flex flex-col">
+            <div class="h-24 bg-gradient-to-br ${m.grad} p-4 flex flex-col justify-between text-white">
+              <div class="flex items-center justify-between">
+                <span class="px-2 py-0.5 rounded-full bg-black/30 text-[10px] font-semibold">${m.year} · ${m.ott}</span>
+                <span class="px-2 py-0.5 rounded-full text-[10px] font-semibold ${verdictBadgeClass(m.verdict)}">${m.verdict}</span>
+              </div>
+              <h3 class="font-editorial text-xl font-bold leading-tight truncate">${m.title}</h3>
+            </div>
+            <div class="p-4 space-y-3 flex-1 flex flex-col">
+              <div class="text-xs text-slate-600 dark:text-slate-300 space-y-1">
+                <div><span class="text-slate-400">Cast:</span> ${m.hero}, ${m.heroine}</div>
+                <div><span class="text-slate-400">Director:</span> ${m.director} · <span class="text-slate-400">Music:</span> ${m.music}</div>
+              </div>
+              <div class="mt-auto pt-2 border-t border-slate-100 dark:border-slate-800">
+                <div class="flex justify-between text-[11px] mb-1">
+                  <span class="text-slate-500">Budget: <b>₹${m.budgetCr} Cr</b></span>
+                  <span class="text-emerald-600 dark:text-emerald-400">Gross: <b>₹${m.grossCr} Cr</b> (${ratio}×)</span>
+                </div>
+                <div class="h-1.5 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+                  <div class="h-full bg-gradient-to-r from-amber-500 to-emerald-500 rounded-full" style="width:${barPct}%"></div>
+                </div>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      grid.querySelectorAll('[data-mid]').forEach(el => {
+        el.addEventListener('click', () => openMovieModal(el.dataset.mid));
+      });
+    }
+
+    function openMovieModal(id) {
+      const m = MOVIES_DB.find(x => x.id === id);
+      if (!m) return;
+      document.getElementById('movieModalBanner').className = `h-28 relative p-5 flex flex-col justify-end text-white bg-gradient-to-br ${m.grad}`;
+      document.getElementById('movieModalVerdict').textContent = m.verdict;
+      document.getElementById('movieModalTitle').textContent = m.title;
+      document.getElementById('movieModalBudget').textContent = `₹${m.budgetCr} Cr`;
+      document.getElementById('movieModalGross').textContent = `₹${m.grossCr} Cr`;
+      document.getElementById('movieModalRoi').textContent = `${(m.grossCr / m.budgetCr).toFixed(2)}×`;
+      document.getElementById('movieModalDetails').innerHTML = [
+        ['Release Date', m.releaseDate],
+        ['Runtime', m.runtime],
+        ['Genre', m.genre],
+        ['OTT Platform', m.ott],
+        ['Director', m.director],
+        ['Music Director', m.music]
+      ].map(([k, v]) => `<div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/70"><span class="text-xs text-slate-400 block">${k}</span><span class="font-semibold">${v}</span></div>`).join('');
+      document.getElementById('movieModalCast').innerHTML = [m.hero, m.heroine].map(name =>
+        `<button data-jump-actor="${name}" class="px-3 py-1 rounded-full text-xs font-semibold bg-rose-50 dark:bg-rose-950/60 text-rose-700 dark:text-rose-300 border border-rose-200 dark:border-rose-800 hover:bg-rose-100 transition">${name} →</button>`
+      ).join('');
+      document.getElementById('movieModalCast').querySelectorAll('[data-jump-actor]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.getElementById('movieModal').classList.add('hidden');
+          const actor = ACTORS_DB.find(a => a.name === btn.dataset.jumpActor);
+          if (actor) openActorModal(actor.id);
+        });
+      });
+      document.getElementById('movieModalNote').textContent = m.note + ' (Figures are approximate trade estimates.)';
+      document.getElementById('movieModal').classList.remove('hidden');
+      if (window.lucide) lucide.createIcons();
+    }
+
+    // ==================== HEROES & HEROINES ====================
+    function renderActors() {
+      document.querySelectorAll('.actor-role-btn').forEach(btn => {
+        const active = btn.dataset.role === state.actorRole;
+        btn.className = `actor-role-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold transition ${
+          active ? 'bg-white dark:bg-slate-900 text-rose-600 dark:text-rose-400 shadow-sm' : 'text-slate-600 dark:text-slate-300'
+        }`;
+      });
+
+      const q = state.actorSearch.trim().toLowerCase();
+      const list = ACTORS_DB.filter(a =>
+        (state.actorRole === 'All' || a.role === state.actorRole) &&
+        (!q || a.name.toLowerCase().includes(q) || a.knownFor.toLowerCase().includes(q))
+      );
+
+      const grid = document.getElementById('actorsGrid');
+      grid.innerHTML = list.map(a => {
+        const trackedFilms = MOVIES_DB.filter(m => m.hero === a.name || m.heroine === a.name);
+        const totalGross = trackedFilms.reduce((sum, m) => sum + m.grossCr, 0);
+        const initials = a.name.split(' ').map(w => w[0]).join('').slice(0, 2);
+        return `
+          <article data-aid="${a.id}" class="cursor-pointer bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 shadow-sm hover:shadow-md hover:border-rose-300 dark:hover:border-rose-800 transition flex flex-col gap-3">
+            <div class="flex items-center gap-3.5">
+              <div class="w-12 h-12 rounded-2xl ${a.role === 'Hero' ? 'bg-gradient-to-br from-indigo-600 to-slate-900' : 'bg-gradient-to-br from-rose-600 to-amber-500'} text-white font-bold text-lg flex items-center justify-center shrink-0">${initials}</div>
+              <div>
+                <h3 class="font-editorial text-xl font-bold leading-tight">${a.name}</h3>
+                <p class="text-xs text-slate-500 dark:text-slate-400">${a.role} · Debut ${a.debut}</p>
+              </div>
+            </div>
+            <p class="text-xs text-slate-600 dark:text-slate-300">${a.knownFor}</p>
+            <div class="pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs">
+              <span><b>~${a.totalFilmsApprox}+</b> total films</span>
+              <span class="text-rose-600 dark:text-rose-400 font-semibold">${trackedFilms.length} tracked (₹${totalGross} Cr) →</span>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      grid.querySelectorAll('[data-aid]').forEach(el => {
+        el.addEventListener('click', () => openActorModal(el.dataset.aid));
+      });
+    }
+
+    function openActorModal(id) {
+      const a = ACTORS_DB.find(x => x.id === id);
+      if (!a) return;
+      const films = MOVIES_DB.filter(m => m.hero === a.name || m.heroine === a.name).sort((x, y) => y.year - x.year);
+      document.getElementById('actorModalRole').textContent = a.role;
+      document.getElementById('actorModalName').textContent = a.name;
+      document.getElementById('actorModalMeta').textContent = `Debut: ${a.debut} · Approx. ${a.totalFilmsApprox}+ career films · ${films.length} featured in database`;
+      document.getElementById('actorModalFilms').innerHTML = films.length ? films.map(m => `
+        <button data-amovie="${m.id}" class="w-full text-left p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 hover:border-rose-500 transition flex items-center justify-between gap-3">
+          <div>
+            <div class="font-editorial text-base font-bold">${m.title} <span class="text-xs font-sans font-normal text-slate-500">(${m.year})</span></div>
+            <div class="text-xs text-slate-500 dark:text-slate-400">Dir: ${m.director} · Budget: ₹${m.budgetCr} Cr · Gross: ₹${m.grossCr} Cr</div>
+          </div>
+          <span class="px-2 py-0.5 rounded-full text-[10px] font-semibold shrink-0 ${verdictBadgeClass(m.verdict)}">${m.verdict}</span>
+        </button>
+      `).join('') : '<p class="text-sm text-slate-400 py-4 text-center">Connect the free TMDB API in the Movies tab to look up the full filmography.</p>';
+
+      document.getElementById('actorModalFilms').querySelectorAll('[data-amovie]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.getElementById('actorModal').classList.add('hidden');
+          openMovieModal(btn.dataset.amovie);
+        });
+      });
+
+      document.getElementById('actorModal').classList.remove('hidden');
+      if (window.lucide) lucide.createIcons();
+    }
+
+    // ==================== OPTIONAL TMDB LIVE API ====================
+    async function runTmdbSearch() {
+      const key = state.tmdbKey || document.getElementById('tmdbKeyInput').value.trim();
+      const query = document.getElementById('tmdbQueryInput').value.trim();
+      const out = document.getElementById('tmdbResults');
+      if (!key) { out.innerHTML = '<p class="text-rose-500 text-xs">Please save a free TMDB API key first.</p>'; return; }
+      if (!query) { out.innerHTML = '<p class="text-slate-500 text-xs">Type a movie or actor name to search.</p>'; return; }
+      out.innerHTML = '<p class="text-xs text-slate-400">Searching TMDB…</p>';
+      try {
+        const res = await fetch(`https://api.themoviedb.org/3/search/multi?api_key=${encodeURIComponent(key)}&query=${encodeURIComponent(query)}`);
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.status_message || 'TMDB error');
+        const items = (data.results || []).slice(0, 8);
+        if (!items.length) { out.innerHTML = '<p class="text-xs text-slate-500">No results found.</p>'; return; }
+        out.innerHTML = items.map(item => {
+          const title = item.title || item.name;
+          const date = item.release_date || item.first_air_date || '';
+          const type = item.media_type === 'person' ? 'Actor/Crew' : item.media_type === 'movie' ? 'Movie' : 'TV';
+          return `<div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 flex items-center justify-between gap-2">
+            <div><div class="font-semibold text-sm">${title}</div><div class="text-[11px] text-slate-500">${type}${date ? ' · ' + date : ''}</div></div>
+            <a href="https://www.themoviedb.org/${item.media_type}/${item.id}" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-indigo-600 dark:text-indigo-400 hover:underline shrink-0">View ↗</a>
+          </div>`;
+        }).join('');
+      } catch (err) {
+        out.innerHTML = `<p class="text-xs text-rose-500">Error: ${err.message}</p>`;
+      }
+    }
+
+    // ==================== BOOKMARKS ====================
     function toggleSave(story) {
       if (!story) return;
       const idx = state.saved.findIndex(x => x.id === story.id);
       if (idx === -1) { state.saved.push(story); showToast('Saved!'); }
       else { state.saved.splice(idx, 1); showToast('Removed'); }
       persistSaved();
-      render();
+      renderNews();
       if (state.activeStory && state.activeStory.id === story.id) {
-        document.getElementById('readerBookmarkText').textContent = idx === -1 ? 'Saved' : 'Save';
+        document.getElementById('newsModalBookmarkText').textContent = idx === -1 ? 'Saved' : 'Save';
       }
-    }
-
-    function openReader(story) {
-      if (!story) return;
-      state.activeStory = story;
-      document.getElementById('readerBanner').className = `h-24 relative p-5 flex items-end text-white bg-gradient-to-br ${CAT_STYLE[story.category] || CAT_STYLE.Movies}`;
-      document.getElementById('readerCategoryBadge').textContent = CAT_LABELS[story.category] || story.category;
-      document.getElementById('readerTime').textContent = fmtTime(story.utcTime);
-      document.getElementById('readerSources').textContent = `${story.clusterCount} source(s)`;
-      document.getElementById('readerTitle').textContent = story.title;
-      document.getElementById('readerSummary').textContent = story.summary;
-      document.getElementById('readerWhy').textContent = story.why || '';
-      const links = story.sourceLinks && story.sourceLinks.length ? story.sourceLinks : [{ name: (story.sources || ['Source'])[0], url: story.url }];
-      document.getElementById('readerSourceList').innerHTML = links.filter(l => l.url).map(l =>
-        `<a href="${l.url}" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-rose-500 transition">${l.name} ↗</a>`
-      ).join('');
-      document.getElementById('readerPrimaryLink').href = story.url || (links[0] && links[0].url) || '#';
-      document.getElementById('readerBookmarkText').textContent = state.saved.some(x => x.id === story.id) ? 'Saved' : 'Save';
-      document.getElementById('readerModal').classList.remove('hidden');
-      if (window.lucide) lucide.createIcons();
     }
 
     function renderSavedDrawer() {
       const list = document.getElementById('savedList');
       if (!state.saved.length) {
-        list.innerHTML = '<p class="text-sm text-slate-400 text-center py-10">No saved movies or songs yet.</p>';
+        list.innerHTML = '<p class="text-sm text-slate-400 text-center py-10">No saved updates yet.</p>';
         return;
       }
       list.innerHTML = state.saved.map(s => `
         <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 space-y-1.5">
-          <div class="flex justify-between text-[11px] text-slate-500"><span>${CAT_LABELS[s.category] || s.category} · ${s.date}</span><button data-rm="${s.id}" class="text-rose-500 font-medium">Remove</button></div>
+          <div class="flex justify-between text-[11px] text-slate-500"><span>${s.category} · ${s.date}</span><button data-rm="${s.id}" class="text-rose-500 font-medium">Remove</button></div>
           <a href="${s.url || '#'}" target="_blank" rel="noopener noreferrer" class="font-editorial font-bold text-base hover:text-rose-600 block">${s.title}</a>
         </div>`).join('');
       list.querySelectorAll('[data-rm]').forEach(b => b.addEventListener('click', () => {
         state.saved = state.saved.filter(x => x.id !== b.dataset.rm);
-        persistSaved(); renderSavedDrawer(); render();
+        persistSaved(); renderSavedDrawer(); renderNews();
       }));
     }
 
+    // ==================== EVENT WIRING ====================
     document.getElementById('datePicker').addEventListener('change', (e) => loadEdition(e.target.value));
     document.getElementById('prevDateBtn').addEventListener('click', () => {
       const i = state.dates.indexOf(state.selectedDate);
@@ -408,21 +857,64 @@
       const i = state.dates.indexOf(state.selectedDate);
       if (i < state.dates.length - 1) loadEdition(state.dates[i + 1]);
     });
-    const onSearch = (v) => { state.search = v; document.getElementById('searchInput').value = v; document.getElementById('mobileSearchInput').value = v; render(); };
-    document.getElementById('searchInput').addEventListener('input', (e) => onSearch(e.target.value));
-    document.getElementById('mobileSearchInput').addEventListener('input', (e) => onSearch(e.target.value));
-    document.getElementById('resetFiltersBtn').addEventListener('click', () => { state.category = 'All'; onSearch(''); });
-    document.getElementById('tzToggleBtn').addEventListener('click', () => { state.timezone = state.timezone === 'IST' ? 'UTC' : 'IST'; render(); });
+    document.getElementById('newsSearchInput').addEventListener('input', (e) => { state.newsSearch = e.target.value; renderNews(); });
+    document.getElementById('resetNewsBtn').addEventListener('click', () => { state.newsCat = 'All'; state.newsSearch = ''; document.getElementById('newsSearchInput').value = ''; renderNews(); });
+
+    function resetAllMovieFilters() {
+      state.movieSearch = ''; state.movieHero = 'All'; state.movieHeroine = 'All';
+      state.movieYear = 'All'; state.movieFromDate = ''; state.movieToDate = '';
+      state.movieVerdict = 'All'; state.movieOtt = 'All';
+      document.getElementById('movieSearchInput').value = '';
+      document.getElementById('movieHeroFilter').value = 'All';
+      document.getElementById('movieHeroineFilter').value = 'All';
+      document.getElementById('movieYearFilter').value = 'All';
+      document.getElementById('movieFromDate').value = '';
+      document.getElementById('movieToDate').value = '';
+      document.getElementById('movieVerdictFilter').value = 'All';
+      document.getElementById('movieOttFilter').value = 'All';
+      renderMovies();
+    }
+    document.getElementById('movieSearchInput').addEventListener('input', (e) => { state.movieSearch = e.target.value; renderMovies(); });
+    document.getElementById('movieHeroFilter').addEventListener('change', (e) => { state.movieHero = e.target.value; renderMovies(); });
+    document.getElementById('movieHeroineFilter').addEventListener('change', (e) => { state.movieHeroine = e.target.value; renderMovies(); });
+    document.getElementById('movieYearFilter').addEventListener('change', (e) => { state.movieYear = e.target.value; renderMovies(); });
+    document.getElementById('movieFromDate').addEventListener('change', (e) => { state.movieFromDate = e.target.value; renderMovies(); });
+    document.getElementById('movieToDate').addEventListener('change', (e) => { state.movieToDate = e.target.value; renderMovies(); });
+    document.getElementById('movieVerdictFilter').addEventListener('change', (e) => { state.movieVerdict = e.target.value; renderMovies(); });
+    document.getElementById('movieOttFilter').addEventListener('change', (e) => { state.movieOtt = e.target.value; renderMovies(); });
+    document.getElementById('resetMoviesBtn').addEventListener('click', resetAllMovieFilters);
+    document.getElementById('clearMovieFiltersBtn').addEventListener('click', resetAllMovieFilters);
+
+    document.querySelectorAll('.actor-role-btn').forEach(btn => {
+      btn.addEventListener('click', () => { state.actorRole = btn.dataset.role; renderActors(); });
+    });
+    document.getElementById('actorSearchInput').addEventListener('input', (e) => { state.actorSearch = e.target.value; renderActors(); });
+
+    document.getElementById('tzToggleBtn').addEventListener('click', () => { state.timezone = state.timezone === 'IST' ? 'UTC' : 'IST'; renderNews(); });
     document.getElementById('themeToggleBtn').addEventListener('click', () => document.documentElement.classList.toggle('dark'));
-    document.getElementById('closeReaderBtn').addEventListener('click', () => document.getElementById('readerModal').classList.add('hidden'));
-    document.getElementById('readerBookmarkBtn').addEventListener('click', () => toggleSave(state.activeStory));
     document.getElementById('openSavedBtn').addEventListener('click', () => { renderSavedDrawer(); document.getElementById('savedModal').classList.remove('hidden'); });
     document.getElementById('closeSavedBtn').addEventListener('click', () => document.getElementById('savedModal').classList.add('hidden'));
+    document.getElementById('closeNewsModalBtn').addEventListener('click', () => document.getElementById('newsModal').classList.add('hidden'));
+    document.getElementById('newsModalBookmarkBtn').addEventListener('click', () => toggleSave(state.activeStory));
+    document.getElementById('closeMovieModalBtn').addEventListener('click', () => document.getElementById('movieModal').classList.add('hidden'));
+    document.getElementById('closeActorModalBtn').addEventListener('click', () => document.getElementById('actorModal').classList.add('hidden'));
 
-    loadIndex().catch(() => {
-      document.getElementById('editionTitle').textContent = 'Run GitHub Actions once to load Tollywood updates';
-      document.getElementById('editionMeta').textContent = 'Go to Actions → Update Daily News Archive → Run workflow.';
+    document.getElementById('openTmdbBtn').addEventListener('click', () => {
+      document.getElementById('tmdbKeyInput').value = state.tmdbKey;
+      document.getElementById('tmdbModal').classList.remove('hidden');
     });
+    document.getElementById('closeTmdbModalBtn').addEventListener('click', () => document.getElementById('tmdbModal').classList.add('hidden'));
+    document.getElementById('saveTmdbKeyBtn').addEventListener('click', () => {
+      state.tmdbKey = document.getElementById('tmdbKeyInput').value.trim();
+      try { localStorage.setItem('movienews_tmdb_key', state.tmdbKey); } catch {}
+      showToast(state.tmdbKey ? 'TMDB API key saved in browser' : 'Key cleared');
+    });
+    document.getElementById('runTmdbSearchBtn').addEventListener('click', runTmdbSearch);
+
+    // Init
+    populateYearFilter();
+    setTab('news');
+    initNews();
   </script>
 </body>
 </html>
