@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dayline — Daily World News & Trends Archive</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,700;1,6..72,500&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            serif: ['Newsreader', 'Georgia', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { font-family: 'Inter', system-ui, sans-serif; }
+    .font-editorial { font-family: 'Newsreader', Georgia, serif; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .modal-backdrop { background-color: rgba(15, 23, 42, 0.55); backdrop-filter: blur(4px); }
+    @keyframes pulseDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+    .pulse-dot { animation: pulseDot 2s infinite ease-in-out; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 min-h-screen transition-colors">
+
+  <!-- Header -->
+  <header class="sticky top-0 z-30 bg-white/95 dark:bg-slate-900/95 backdrop-blur border-b border-slate-200 dark:border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 gap-3">
+        <div class="flex items-center gap-3 shrink-0">
+          <div class="w-9 h-9 rounded-xl bg-slate-900 dark:bg-indigo-500 text-white flex items-center justify-center shadow-sm">
+            <i data-lucide="globe" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <h1 class="font-editorial text-2xl font-bold tracking-tight leading-none">Dayline</h1>
+            <p class="text-[11px] text-slate-500 dark:text-slate-400 hidden sm:block leading-tight mt-0.5">Daily World News &amp; Trends Archive</p>
+          </div>
+        </div>
+
+        <div class="hidden md:flex items-center flex-1 max-w-md mx-4 relative">
+          <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3 pointer-events-none"></i>
+          <input id="searchInput" type="text" placeholder="Search stories, sources, or topics..." class="w-full pl-9 pr-3 py-2 text-sm rounded-xl bg-slate-100 dark:bg-slate-800 border border-transparent focus:border-indigo-500 focus:bg-white dark:focus:bg-slate-900 focus:outline-none transition" />
+        </div>
+
+        <div class="flex items-center gap-2 shrink-0">
+          <span id="liveBadge" class="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium bg-emerald-50 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300 border border-emerald-200/70 dark:border-emerald-800">
+            <span class="w-2 h-2 rounded-full bg-emerald-500 pulse-dot"></span>
+            <span id="lastUpdatedLabel">Live Archive</span>
+          </span>
+          <button id="tzToggleBtn" class="px-2.5 py-1.5 rounded-lg text-xs font-semibold border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 transition">IST</button>
+          <button id="openSavedBtn" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 transition">
+            <i data-lucide="bookmark" class="w-4 h-4"></i>
+            <span id="savedCountBadge" class="inline-flex items-center justify-center min-w-[18px] h-[18px] px-1 text-[10px] font-bold rounded-full bg-indigo-600 text-white">0</span>
+          </button>
+          <button id="themeToggleBtn" class="p-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 transition" aria-label="Toggle theme">
+            <i data-lucide="moon" class="w-4 h-4 dark:hidden"></i>
+            <i data-lucide="sun" class="w-4 h-4 hidden dark:block"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="pb-3 md:hidden">
+        <div class="relative">
+          <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+          <input id="mobileSearchInput" type="text" placeholder="Search stories or sources..." class="w-full pl-9 pr-3 py-2 text-sm rounded-xl bg-slate-100 dark:bg-slate-800 focus:outline-none" />
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+    <!-- Date Picker Bar -->
+    <section class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-4 mb-6 shadow-sm">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+        <div class="flex flex-wrap items-center gap-2.5">
+          <button id="prevDateBtn" class="p-2 rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 disabled:opacity-40 transition" aria-label="Previous date">
+            <i data-lucide="chevron-left" class="w-4 h-4"></i>
+          </button>
+          <div class="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
+            <i data-lucide="calendar" class="w-4 h-4 text-indigo-600 dark:text-indigo-400"></i>
+            <input id="datePicker" type="date" class="bg-transparent text-sm font-semibold focus:outline-none cursor-pointer dark:text-white" />
+          </div>
+          <button id="nextDateBtn" class="p-2 rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 disabled:opacity-40 transition" aria-label="Next date">
+            <i data-lucide="chevron-right" class="w-4 h-4"></i>
+          </button>
+          <div class="ml-1">
+            <h2 id="editionTitle" class="font-editorial text-xl sm:text-2xl font-bold leading-tight">Loading…</h2>
+            <p id="editionMeta" class="text-xs text-slate-500 dark:text-slate-400">Fetching edition</p>
+          </div>
+        </div>
+        <div id="quickDatePills" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-1 lg:pb-0"></div>
+      </div>
+      <div class="mt-4 pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between gap-3 flex-wrap">
+        <div id="categoryTabs" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar"></div>
+        <span id="resultsCount" class="text-xs font-medium text-slate-500 dark:text-slate-400"></span>
+      </div>
+    </section>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+      <div class="lg:col-span-8 space-y-6">
+        <section class="rounded-2xl bg-gradient-to-br from-slate-900 via-slate-800 to-indigo-950 text-white p-5 sm:p-6 shadow-md">
+          <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/10 text-indigo-200 text-[11px] font-semibold uppercase mb-2">
+            <i data-lucide="sparkles" class="w-3.5 h-3.5"></i> Daily Briefing
+          </div>
+          <h3 id="briefingHeadline" class="font-editorial text-xl sm:text-2xl font-bold leading-snug"></h3>
+          <ul id="briefingBullets" class="mt-3 space-y-2 text-sm text-slate-200 leading-relaxed"></ul>
+        </section>
+
+        <section>
+          <div id="storiesGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-4"></div>
+          <div id="emptyState" class="hidden bg-white dark:bg-slate-900 rounded-2xl border border-dashed border-slate-300 dark:border-slate-700 p-10 text-center">
+            <i data-lucide="newspaper" class="w-10 h-10 text-slate-400 mx-auto mb-3"></i>
+            <p class="font-semibold">No stories match this filter</p>
+            <button id="resetFiltersBtn" class="mt-3 px-4 py-2 rounded-xl text-sm font-medium bg-indigo-600 text-white hover:bg-indigo-700 transition">Reset Filters</button>
+          </div>
+        </section>
+      </div>
+
+      <aside class="lg:col-span-4">
+        <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 shadow-sm lg:sticky lg:top-24">
+          <div class="flex items-center gap-2 mb-4">
+            <div class="w-8 h-8 rounded-lg bg-rose-50 dark:bg-rose-950/60 text-rose-600 dark:text-rose-400 flex items-center justify-center">
+              <i data-lucide="trending-up" class="w-4 h-4"></i>
+            </div>
+            <div>
+              <h3 class="font-semibold text-sm">Social &amp; Search Pulse</h3>
+              <p class="text-[11px] text-slate-500 dark:text-slate-400">Live public trends</p>
+            </div>
+          </div>
+          <div id="trendsList" class="space-y-3"></div>
+          <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800">
+            <h4 class="text-[11px] font-semibold uppercase tracking-wider text-slate-400 mb-2.5">Source Mix</h4>
+            <div id="sourceMixBars" class="space-y-2 text-xs"></div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Reader Modal -->
+  <div id="readerModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 modal-backdrop">
+    <div class="bg-white dark:bg-slate-900 w-full max-w-2xl rounded-2xl border border-slate-200 dark:border-slate-800 shadow-2xl overflow-hidden max-h-[90vh] flex flex-col">
+      <div id="readerBanner" class="h-24 relative p-5 flex items-end text-white bg-gradient-to-br from-indigo-700 to-slate-900">
+        <span id="readerCategoryBadge" class="px-2.5 py-1 rounded-full bg-black/30 text-[11px] font-semibold uppercase"></span>
+        <button id="closeReaderBtn" class="absolute top-3 right-3 p-2 rounded-full bg-black/30 hover:bg-black/50 text-white"><i data-lucide="x" class="w-4 h-4"></i></button>
+      </div>
+      <div class="p-6 overflow-y-auto space-y-4">
+        <div class="text-xs text-slate-500 dark:text-slate-400 flex flex-wrap gap-2">
+          <span id="readerTime"></span><span>•</span><span id="readerSources" class="font-medium text-indigo-600 dark:text-indigo-400"></span>
+        </div>
+        <h2 id="readerTitle" class="font-editorial text-2xl font-bold leading-tight"></h2>
+        <p id="readerSummary" class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed"></p>
+        <div class="rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 p-4">
+          <h4 class="text-xs font-semibold uppercase text-slate-500 mb-1">Context</h4>
+          <p id="readerWhy" class="text-sm text-slate-700 dark:text-slate-200"></p>
+        </div>
+        <div>
+          <h4 class="text-xs font-semibold uppercase text-slate-500 mb-2">Read Original Sources</h4>
+          <div id="readerSourceList" class="flex flex-wrap gap-2"></div>
+        </div>
+      </div>
+      <div class="px-6 py-4 bg-slate-50 dark:bg-slate-800/50 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between gap-2">
+        <button id="readerBookmarkBtn" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-medium border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900"><i data-lucide="bookmark" class="w-4 h-4"></i><span id="readerBookmarkText">Save</span></button>
+        <a id="readerPrimaryLink" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-medium bg-indigo-600 text-white hover:bg-indigo-700 transition">Open Article <i data-lucide="external-link" class="w-4 h-4"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Saved Drawer -->
+  <div id="savedModal" class="hidden fixed inset-0 z-50 flex justify-end modal-backdrop">
+    <div class="bg-white dark:bg-slate-900 w-full max-w-md h-full shadow-2xl border-l border-slate-200 dark:border-slate-800 flex flex-col">
+      <div class="p-5 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between">
+        <h3 class="font-semibold text-base">Saved Stories</h3>
+        <button id="closeSavedBtn" class="p-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800"><i data-lucide="x" class="w-4 h-4"></i></button>
+      </div>
+      <div id="savedList" class="flex-1 overflow-y-auto p-4 space-y-3"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="hidden fixed bottom-5 left-1/2 -translate-x-1/2 z-50 px-4 py-2 rounded-xl bg-slate-900 dark:bg-white text-white dark:text-slate-900 text-sm font-medium shadow-lg"></div>
+
+  <script>
+    const CATEGORIES = ['All', 'World', 'Tech', 'Business', 'Sports', 'Social'];
+    const CAT_STYLE = {
+      World: 'from-blue-700 via-indigo-700 to-slate-900',
+      Tech: 'from-violet-700 via-purple-700 to-slate-900',
+      Business: 'from-emerald-700 via-teal-700 to-slate-900',
+      Sports: 'from-amber-600 via-orange-600 to-slate-900',
+      Social: 'from-rose-600 via-pink-700 to-slate-900'
+    };
+
+    const state = {
+      dates: [],
+      selectedDate: null,
+      cache: {},
+      category: 'All',
+      search: '',
+      timezone: 'IST',
+      activeStory: null,
+      saved: loadSaved()
+    };
+
+    function loadSaved() {
+      try { return JSON.parse(localStorage.getItem('dayline_saved_v2') || '[]'); } catch { return []; }
+    }
+    function persistSaved() {
+      try { localStorage.setItem('dayline_saved_v2', JSON.stringify(state.saved)); } catch {}
+    }
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.remove('hidden');
+      clearTimeout(showToast._t);
+      showToast._t = setTimeout(() => el.classList.add('hidden'), 2200);
+    }
+    function fmtTime(utcIso) {
+      try {
+        return new Intl.DateTimeFormat('en-US', {
+          hour: '2-digit', minute: '2-digit', hour12: true,
+          timeZone: state.timezone === 'IST' ? 'Asia/Kolkata' : 'UTC'
+        }).format(new Date(utcIso)) + ' ' + state.timezone;
+      } catch { return utcIso; }
+    }
+
+    async function loadIndex() {
+      const res = await fetch('./data/index.json?t=' + Date.now());
+      if (!res.ok) throw new Error('index.json missing');
+      const idx = await res.json();
+      state.dates = (idx.dates || []).sort();
+      state.selectedDate = idx.latestDate || state.dates[state.dates.length - 1];
+      if (idx.lastUpdatedUtc) {
+        document.getElementById('lastUpdatedLabel').textContent = 'Updated ' + fmtTime(idx.lastUpdatedUtc);
+      }
+      if (state.dates.length) {
+        const dp = document.getElementById('datePicker');
+        dp.min = state.dates[0];
+        dp.max = state.dates[state.dates.length - 1];
+      }
+      await loadEdition(state.selectedDate);
+    }
+
+    async function loadEdition(dateStr) {
+      if (!state.cache[dateStr]) {
+        const res = await fetch(`./data/${dateStr}.json?t=${Date.now()}`);
+        if (!res.ok) { showToast('No edition stored for ' + dateStr); return; }
+        state.cache[dateStr] = await res.json();
+      }
+      state.selectedDate = dateStr;
+      render();
+    }
+
+    function render() {
+      const ed = state.cache[state.selectedDate];
+      if (!ed) return;
+      const idx = state.dates.indexOf(state.selectedDate);
+      document.getElementById('datePicker').value = state.selectedDate;
+      document.getElementById('prevDateBtn').disabled = idx <= 0;
+      document.getElementById('nextDateBtn').disabled = idx >= state.dates.length - 1;
+      document.getElementById('editionTitle').textContent = ed.label || state.selectedDate;
+      document.getElementById('editionMeta').textContent = `Daily Edition · Timestamps in ${state.timezone}`;
+      document.getElementById('tzToggleBtn').textContent = state.timezone;
+      document.getElementById('savedCountBadge').textContent = state.saved.length;
+
+      // Quick date pills (latest 7 dates)
+      const recent = [...state.dates].reverse().slice(0, 7);
+      const pills = document.getElementById('quickDatePills');
+      pills.innerHTML = recent.map(d => `
+        <button data-date="${d}" class="px-3 py-1.5 rounded-xl text-xs font-medium whitespace-nowrap border transition ${d === state.selectedDate ? 'bg-slate-900 text-white border-slate-900 dark:bg-indigo-600 dark:border-indigo-600' : 'bg-white dark:bg-slate-800 border-slate-200 dark:border-slate-700'}">${d.slice(5)}</button>
+      `).join('');
+      pills.querySelectorAll('button').forEach(b => b.addEventListener('click', () => loadEdition(b.dataset.date)));
+
+      // Category tabs
+      const tabs = document.getElementById('categoryTabs');
+      tabs.innerHTML = CATEGORIES.map(c => `
+        <button data-cat="${c}" class="px-3 py-1.5 rounded-lg text-xs font-semibold transition ${c === state.category ? 'bg-indigo-600 text-white' : 'text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800'}">${c === 'Social' ? 'Viral & Social' : c}</button>
+      `).join('');
+      tabs.querySelectorAll('button').forEach(b => b.addEventListener('click', () => { state.category = b.dataset.cat; render(); }));
+
+      // Briefing
+      document.getElementById('briefingHeadline').textContent = ed.headline || '';
+      document.getElementById('briefingBullets').innerHTML = (ed.bullets || []).map(b => `<li class="flex items-start gap-2"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-indigo-400 shrink-0"></span><span>${b}</span></li>`).join('');
+
+      // Stories
+      const q = state.search.trim().toLowerCase();
+      const filtered = (ed.stories || []).filter(s =>
+        (state.category === 'All' || s.category === state.category) &&
+        (!q || s.title.toLowerCase().includes(q) || s.summary.toLowerCase().includes(q) || (s.sources || []).some(x => x.toLowerCase().includes(q)))
+      );
+      document.getElementById('resultsCount').textContent = `${filtered.length} stories`;
+      const grid = document.getElementById('storiesGrid');
+      const empty = document.getElementById('emptyState');
+      if (!filtered.length) {
+        grid.innerHTML = '';
+        empty.classList.remove('hidden');
+      } else {
+        empty.classList.add('hidden');
+        grid.innerHTML = filtered.map(s => {
+          const isSaved = state.saved.some(x => x.id === s.id);
+          return `
+            <article class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-sm hover:shadow-md transition flex flex-col">
+              <div class="h-20 bg-gradient-to-br ${CAT_STYLE[s.category] || CAT_STYLE.World} p-3.5 flex items-start justify-between">
+                <span class="px-2 py-0.5 rounded-full bg-white/20 text-white text-[11px] font-semibold">${s.category === 'Social' ? 'Viral & Social' : s.category}</span>
+                <button data-bm="${s.id}" class="p-1.5 rounded-full bg-black/25 text-white"><i data-lucide="bookmark" class="w-4 h-4 ${isSaved ? 'fill-white' : ''}"></i></button>
+              </div>
+              <div class="p-4 flex-1 flex flex-col">
+                <div class="text-[11px] text-slate-500 dark:text-slate-400 mb-1.5">${fmtTime(s.utcTime)} · <span class="text-indigo-600 dark:text-indigo-400 font-medium">${s.clusterCount} source${s.clusterCount === 1 ? '' : 's'}</span></div>
+                <h3 class="font-editorial text-lg font-bold leading-snug">${s.title}</h3>
+                <p class="text-xs text-slate-600 dark:text-slate-300 mt-2 flex-1">${s.summary}</p>
+                <div class="mt-4 pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between">
+                  <span class="text-[11px] text-slate-400 truncate max-w-[60%]">${(s.sources || []).join(', ')}</span>
+                  <button data-open="${s.id}" class="text-xs font-semibold text-indigo-600 dark:text-indigo-400 hover:underline">Read →</button>
+                </div>
+              </div>
+            </article>`;
+        }).join('');
+        grid.querySelectorAll('[data-bm]').forEach(b => b.addEventListener('click', () => {
+          const story = ed.stories.find(x => x.id === b.dataset.bm);
+          toggleSave(story);
+        }));
+        grid.querySelectorAll('[data-open]').forEach(b => b.addEventListener('click', () => {
+          const story = ed.stories.find(x => x.id === b.dataset.open);
+          openReader(story);
+        }));
+      }
+
+      // Trends
+      document.getElementById('trendsList').innerHTML = (ed.trends || []).map(t => `
+        <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-100 dark:border-slate-800">
+          <div class="flex items-center justify-between gap-2 mb-1">
+            <span class="text-sm font-semibold truncate">#${t.rank} ${t.topic}</span>
+            <span class="text-[10px] px-2 py-0.5 rounded-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 shrink-0">${t.platform}</span>
+          </div>
+          <p class="text-xs text-slate-600 dark:text-slate-300">${t.why}</p>
+        </div>`).join('');
+
+      document.getElementById('sourceMixBars').innerHTML = (ed.sourceMix || []).map(m => `
+        <div><div class="flex justify-between text-[11px] mb-1"><span>${m.label}</span><span class="font-semibold">${m.pct}%</span></div>
+        <div class="h-1.5 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden"><div class="h-full ${m.color}" style="width:${m.pct}%"></div></div></div>`).join('');
+
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function toggleSave(story) {
+      if (!story) return;
+      const idx = state.saved.findIndex(x => x.id === story.id);
+      if (idx === -1) { state.saved.push(story); showToast('Saved'); }
+      else { state.saved.splice(idx, 1); showToast('Removed'); }
+      persistSaved();
+      render();
+      if (state.activeStory && state.activeStory.id === story.id) {
+        document.getElementById('readerBookmarkText').textContent = idx === -1 ? 'Saved' : 'Save';
+      }
+    }
+
+    function openReader(story) {
+      if (!story) return;
+      state.activeStory = story;
+      document.getElementById('readerBanner').className = `h-24 relative p-5 flex items-end text-white bg-gradient-to-br ${CAT_STYLE[story.category] || CAT_STYLE.World}`;
+      document.getElementById('readerCategoryBadge').textContent = story.category;
+      document.getElementById('readerTime').textContent = fmtTime(story.utcTime);
+      document.getElementById('readerSources').textContent = `${story.clusterCount} source(s)`;
+      document.getElementById('readerTitle').textContent = story.title;
+      document.getElementById('readerSummary').textContent = story.summary;
+      document.getElementById('readerWhy').textContent = story.why || '';
+      const links = story.sourceLinks && story.sourceLinks.length ? story.sourceLinks : [{ name: (story.sources || ['Source'])[0], url: story.url }];
+      document.getElementById('readerSourceList').innerHTML = links.filter(l => l.url).map(l =>
+        `<a href="${l.url}" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-indigo-500 transition">${l.name} ↗</a>`
+      ).join('');
+      const primary = document.getElementById('readerPrimaryLink');
+      primary.href = story.url || (links[0] && links[0].url) || '#';
+      document.getElementById('readerBookmarkText').textContent = state.saved.some(x => x.id === story.id) ? 'Saved' : 'Save';
+      document.getElementById('readerModal').classList.remove('hidden');
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function renderSavedDrawer() {
+      const list = document.getElementById('savedList');
+      if (!state.saved.length) {
+        list.innerHTML = '<p class="text-sm text-slate-400 text-center py-10">No saved stories yet.</p>';
+        return;
+      }
+      list.innerHTML = state.saved.map(s => `
+        <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 space-y-1.5">
+          <div class="flex justify-between text-[11px] text-slate-500"><span>${s.category} · ${s.date}</span><button data-rm="${s.id}" class="text-rose-500 font-medium">Remove</button></div>
+          <a href="${s.url || '#'}" target="_blank" rel="noopener noreferrer" class="font-editorial font-bold text-base hover:text-indigo-600 block">${s.title}</a>
+        </div>`).join('');
+      list.querySelectorAll('[data-rm]').forEach(b => b.addEventListener('click', () => {
+        state.saved = state.saved.filter(x => x.id !== b.dataset.rm);
+        persistSaved(); renderSavedDrawer(); render();
+      }));
+    }
+
+    document.getElementById('datePicker').addEventListener('change', (e) => loadEdition(e.target.value));
+    document.getElementById('prevDateBtn').addEventListener('click', () => {
+      const i = state.dates.indexOf(state.selectedDate);
+      if (i > 0) loadEdition(state.dates[i - 1]);
+    });
+    document.getElementById('nextDateBtn').addEventListener('click', () => {
+      const i = state.dates.indexOf(state.selectedDate);
+      if (i < state.dates.length - 1) loadEdition(state.dates[i + 1]);
+    });
+    const onSearch = (v) => { state.search = v; document.getElementById('searchInput').value = v; document.getElementById('mobileSearchInput').value = v; render(); };
+    document.getElementById('searchInput').addEventListener('input', (e) => onSearch(e.target.value));
+    document.getElementById('mobileSearchInput').addEventListener('input', (e) => onSearch(e.target.value));
+    document.getElementById('resetFiltersBtn').addEventListener('click', () => { state.category = 'All'; onSearch(''); });
+    document.getElementById('tzToggleBtn').addEventListener('click', () => { state.timezone = state.timezone === 'IST' ? 'UTC' : 'IST'; render(); });
+    document.getElementById('themeToggleBtn').addEventListener('click', () => document.documentElement.classList.toggle('dark'));
+    document.getElementById('closeReaderBtn').addEventListener('click', () => document.getElementById('readerModal').classList.add('hidden'));
+    document.getElementById('readerBookmarkBtn').addEventListener('click', () => toggleSave(state.activeStory));
+    document.getElementById('openSavedBtn').addEventListener('click', () => { renderSavedDrawer(); document.getElementById('savedModal').classList.remove('hidden'); });
+    document.getElementById('closeSavedBtn').addEventListener('click', () => document.getElementById('savedModal').classList.add('hidden'));
+
+    loadIndex().catch(() => {
+      document.getElementById('editionTitle').textContent = 'Host on GitHub Pages to load live JSON';
+      document.getElementById('editionMeta').textContent = 'Run via HTTP server or deploy to GitHub Pages / Vercel.';
+    });
+  </script>
+</body>
+</html>
