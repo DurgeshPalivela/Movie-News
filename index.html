@@ -195,9 +195,9 @@
         </div>
         <div class="flex items-center justify-between flex-wrap gap-2 text-[11px] text-slate-500 dark:text-slate-400">
           <span>Sample curated Tollywood database. Budget &amp; worldwide gross figures are approximate trade estimates (₹ Crores).</span>
-          <button id="openTmdbBtn" class="inline-flex items-center gap-1 font-semibold text-indigo-600 dark:text-indigo-400 hover:underline">
-            <i data-lucide="plug" class="w-3.5 h-3.5"></i>
-            Connect Free TMDB API (Live Lookup)
+          <button id="openTmdbBtn" class="inline-flex items-center gap-1 font-semibold text-emerald-600 dark:text-emerald-400 hover:underline">
+            <i data-lucide="database" class="w-3.5 h-3.5"></i>
+            Browse Full 1931–2026 Archive (No API Key)
           </button>
         </div>
       </div>
@@ -304,25 +304,25 @@
     </div>
   </div>
 
-  <!-- TMDB Optional Live API Modal -->
+  <!-- Zero-Key Wikidata Telugu Archive Modal (1931–2026+) -->
   <div id="tmdbModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 modal-backdrop">
-    <div class="bg-white dark:bg-slate-900 w-full max-w-xl rounded-2xl border border-slate-200 dark:border-slate-800 shadow-2xl p-6 space-y-4">
+    <div class="bg-white dark:bg-slate-900 w-full max-w-2xl rounded-2xl border border-slate-200 dark:border-slate-800 shadow-2xl p-6 space-y-4 max-h-[90vh] flex flex-col">
       <div class="flex items-start justify-between">
         <div>
-          <h3 class="font-editorial text-xl font-bold">Optional: Live TMDB Movie Search</h3>
-          <p class="text-xs text-slate-500 dark:text-slate-400">Paste a free API key from themoviedb.org to look up any Telugu movie or actor live.</p>
+          <h3 class="font-editorial text-xl font-bold">Full Telugu Cinema Archive (1931–2026)</h3>
+          <p class="text-xs text-slate-500 dark:text-slate-400">Powered by public Wikidata — <b>no API key, no signup</b>. Filter any year or actor live.</p>
         </div>
         <button id="closeTmdbModalBtn" class="p-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800"><i data-lucide="x" class="w-4 h-4"></i></button>
       </div>
-      <div class="flex gap-2">
-        <input id="tmdbKeyInput" type="password" placeholder="Paste TMDB v3 API Key" class="flex-1 px-3 py-2 text-sm rounded-xl bg-slate-100 dark:bg-slate-800 focus:outline-none" />
-        <button id="saveTmdbKeyBtn" class="px-4 py-2 rounded-xl text-sm font-semibold bg-indigo-600 text-white hover:bg-indigo-700 transition">Save</button>
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
+        <input id="wikiYearInput" type="number" min="1931" max="2027" value="2025" placeholder="Year (1931-2026)" class="px-3 py-2 text-sm rounded-xl bg-slate-100 dark:bg-slate-800 focus:outline-none" />
+        <input id="tmdbQueryInput" type="text" placeholder="Optional actor/movie filter" class="px-3 py-2 text-sm rounded-xl bg-slate-100 dark:bg-slate-800 focus:outline-none" />
+        <button id="runTmdbSearchBtn" class="px-4 py-2 rounded-xl text-sm font-semibold bg-emerald-600 hover:bg-emerald-700 text-white transition">Load Films</button>
       </div>
-      <div class="flex gap-2">
-        <input id="tmdbQueryInput" type="text" placeholder="Search any Telugu actor or movie (e.g. Mahesh Babu)" class="flex-1 px-3 py-2 text-sm rounded-xl bg-slate-100 dark:bg-slate-800 focus:outline-none" />
-        <button id="runTmdbSearchBtn" class="px-4 py-2 rounded-xl text-sm font-semibold bg-slate-900 dark:bg-rose-600 text-white transition">Search</button>
+      <div id="tmdbResults" class="flex-1 overflow-y-auto space-y-2 text-sm">
+        <p class="text-xs text-slate-500">Pick any year from <b>1931</b> to <b>2026</b> (and optionally type a hero/heroine/movie name), then click <b>Load Films</b>.</p>
       </div>
-      <div id="tmdbResults" class="max-h-64 overflow-y-auto space-y-2 text-sm"></div>
+      <p class="text-[11px] text-slate-400">Note: Public Wikidata covers release dates, directors, and links for thousands of Telugu films without an API key; budget/box office appear only when listed on Wikidata.</p>
     </div>
   </div>
 
@@ -789,31 +789,64 @@
       if (window.lucide) lucide.createIcons();
     }
 
-    // ==================== OPTIONAL TMDB LIVE API ====================
+    // ==================== ZERO-KEY WIKIDATA ARCHIVE (1931–2026+) ====================
     async function runTmdbSearch() {
-      const key = state.tmdbKey || document.getElementById('tmdbKeyInput').value.trim();
-      const query = document.getElementById('tmdbQueryInput').value.trim();
+      const year = String(document.getElementById('wikiYearInput').value || '').trim();
+      const query = document.getElementById('tmdbQueryInput').value.trim().replace(/["\\]/g, '');
       const out = document.getElementById('tmdbResults');
-      if (!key) { out.innerHTML = '<p class="text-rose-500 text-xs">Please save a free TMDB API key first.</p>'; return; }
-      if (!query) { out.innerHTML = '<p class="text-slate-500 text-xs">Type a movie or actor name to search.</p>'; return; }
-      out.innerHTML = '<p class="text-xs text-slate-400">Searching TMDB…</p>';
+      if (!year || Number(year) < 1931 || Number(year) > 2027) {
+        out.innerHTML = '<p class="text-xs text-rose-500">Enter a year between 1931 and 2027.</p>';
+        return;
+      }
+      out.innerHTML = '<p class="text-xs text-slate-400">Loading Telugu films from Wikidata for ' + year + '…</p>';
+
+      const filterClause = query
+        ? `FILTER(CONTAINS(LCASE(?filmLabel), LCASE("${query}")) || CONTAINS(LCASE(?dirLabel), LCASE("${query}")) || CONTAINS(LCASE(?castLabel), LCASE("${query}")))`
+        : '';
+
+      const sparql = `
+        SELECT DISTINCT ?film ?filmLabel ?date (SAMPLE(?dirLabel) AS ?director) (GROUP_CONCAT(DISTINCT ?castLabel; separator=", ") AS ?cast) WHERE {
+          ?film wdt:P31 wd:Q11424;
+                wdt:P364 wd:Q8097;
+                wdt:P577 ?date.
+          FILTER(YEAR(?date) = ${Number(year)})
+          OPTIONAL { ?film wdt:P57 ?dir. ?dir rdfs:label ?dirLabel. FILTER(LANG(?dirLabel) = "en") }
+          OPTIONAL { ?film wdt:P161 ?castMember. ?castMember rdfs:label ?castLabel. FILTER(LANG(?castLabel) = "en") }
+          ?film rdfs:label ?filmLabel. FILTER(LANG(?filmLabel) = "en")
+          ${filterClause}
+        }
+        GROUP BY ?film ?filmLabel ?date
+        ORDER BY ?date
+        LIMIT 80
+      `;
+
       try {
-        const res = await fetch(`https://api.themoviedb.org/3/search/multi?api_key=${encodeURIComponent(key)}&query=${encodeURIComponent(query)}`);
+        const url = 'https://query.wikidata.org/sparql?format=json&query=' + encodeURIComponent(sparql);
+        const res = await fetch(url, { headers: { 'Accept': 'application/sparql-results+json' } });
+        if (!res.ok) throw new Error('Wikidata request failed (' + res.status + ')');
         const data = await res.json();
-        if (!res.ok) throw new Error(data.status_message || 'TMDB error');
-        const items = (data.results || []).slice(0, 8);
-        if (!items.length) { out.innerHTML = '<p class="text-xs text-slate-500">No results found.</p>'; return; }
-        out.innerHTML = items.map(item => {
-          const title = item.title || item.name;
-          const date = item.release_date || item.first_air_date || '';
-          const type = item.media_type === 'person' ? 'Actor/Crew' : item.media_type === 'movie' ? 'Movie' : 'TV';
-          return `<div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 flex items-center justify-between gap-2">
-            <div><div class="font-semibold text-sm">${title}</div><div class="text-[11px] text-slate-500">${type}${date ? ' · ' + date : ''}</div></div>
-            <a href="https://www.themoviedb.org/${item.media_type}/${item.id}" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-indigo-600 dark:text-indigo-400 hover:underline shrink-0">View ↗</a>
+        const rows = (data.results && data.results.bindings) ? data.results.bindings : [];
+        if (!rows.length) {
+          out.innerHTML = '<p class="text-xs text-slate-500">No films found for that year/filter. Try clearing the actor/movie box.</p>';
+          return;
+        }
+        out.innerHTML = rows.map(r => {
+          const title = r.filmLabel ? r.filmLabel.value : 'Untitled';
+          const date = r.date ? r.date.value.slice(0, 10) : year;
+          const dir = r.director ? r.director.value : 'N/A';
+          const cast = r.cast && r.cast.value ? r.cast.value.split(', ').slice(0, 4).join(', ') : '';
+          const link = r.film ? r.film.value : '#';
+          return `<div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 flex items-start justify-between gap-2">
+            <div>
+              <div class="font-semibold text-sm">${title}</div>
+              <div class="text-[11px] text-slate-500 dark:text-slate-400">${date} · Dir: ${dir}</div>
+              ${cast ? `<div class="text-[11px] text-slate-600 dark:text-slate-300 mt-0.5">Cast: ${cast}</div>` : ''}
+            </div>
+            <a href="${link}" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-emerald-600 dark:text-emerald-400 hover:underline shrink-0">Details ↗</a>
           </div>`;
         }).join('');
       } catch (err) {
-        out.innerHTML = `<p class="text-xs text-rose-500">Error: ${err.message}</p>`;
+        out.innerHTML = `<p class="text-xs text-rose-500">Could not load archive: ${err.message}</p>`;
       }
     }
 
@@ -900,15 +933,9 @@
     document.getElementById('closeActorModalBtn').addEventListener('click', () => document.getElementById('actorModal').classList.add('hidden'));
 
     document.getElementById('openTmdbBtn').addEventListener('click', () => {
-      document.getElementById('tmdbKeyInput').value = state.tmdbKey;
       document.getElementById('tmdbModal').classList.remove('hidden');
     });
     document.getElementById('closeTmdbModalBtn').addEventListener('click', () => document.getElementById('tmdbModal').classList.add('hidden'));
-    document.getElementById('saveTmdbKeyBtn').addEventListener('click', () => {
-      state.tmdbKey = document.getElementById('tmdbKeyInput').value.trim();
-      try { localStorage.setItem('movienews_tmdb_key', state.tmdbKey); } catch {}
-      showToast(state.tmdbKey ? 'TMDB API key saved in browser' : 'Key cleared');
-    });
     document.getElementById('runTmdbSearchBtn').addEventListener('click', runTmdbSearch);
 
     // Init
