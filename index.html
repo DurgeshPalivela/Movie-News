@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>TollyPulse — Daily Telugu Movies, Songs & Tollywood Updates</title>
+  <title>Movie-News — Daily Telugu Movies, Songs & Tollywood Updates</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -43,7 +43,7 @@
             <i data-lucide="clapperboard" class="w-5 h-5"></i>
           </div>
           <div>
-            <h1 class="font-editorial text-2xl font-bold tracking-tight leading-none">TollyPulse</h1>
+            <h1 class="font-editorial text-2xl font-bold tracking-tight leading-none">Movie-News</h1>
             <p class="text-[11px] text-slate-500 dark:text-slate-400 hidden sm:block leading-tight mt-0.5">Telugu Movies, Songs &amp; OTT Daily</p>
           </div>
         </div>
@@ -220,10 +220,10 @@
     };
 
     function loadSaved() {
-      try { return JSON.parse(localStorage.getItem('tollypulse_saved') || '[]'); } catch { return []; }
+      try { return JSON.parse(localStorage.getItem('Movie-News_saved') || '[]'); } catch { return []; }
     }
     function persistSaved() {
-      try { localStorage.setItem('tollypulse_saved', JSON.stringify(state.saved)); } catch {}
+      try { localStorage.setItem('Movie-News_saved', JSON.stringify(state.saved)); } catch {}
     }
     function showToast(msg) {
       const el = document.getElementById('toast');
