@@ -2,12 +2,12 @@
   "date": "2026-12-22",
   "label": "Tuesday, Dec 22, 2026",
   "short": "Dec 22",
-  "updatedUtc": "2026-12-22T01:59:55Z",
+  "updatedUtc": "2026-12-22T11:10:31Z",
   "headline": "TollyPulse Daily — Dec 22: Telugu movies, new songs, trailers & OTT updates.",
   "bullets": [
-    "Bigg Boss Telugu 10 First Runner Up Prize Money: Thrigun Becomes 1st Runner Up; Here's What He Earned",
     "Vrushakarma OTT Release Date Confirmed: When And Where To Watch Naga Chaitanya And Meenakshi Chaudhary's Film",
-    "Dada Cast Salary: How Much Did Nandamuri Balakrishna, Kajal Aggarwal And Manchu Manoj Charge?"
+    "Bigg Boss Telugu 10 First Runner Up Prize Money: Thrigun Becomes 1st Runner Up; Here's What He Earned",
+    "Christmas 2026 Releases: థియేటర్లు, ఓటీటీలలో తెలుగు ప్రేక్షకులకు ఫుల్ మీల్స్.. ఈ వీకెండ్ ఉన్న బెస్ట్ ఆప్షన్లు ఇవే!"
   ],
   "sourceMix": [
     {
@@ -28,7 +28,37 @@
   ],
   "stories": [
     {
-      "id": "tp-2026-12-22-4",
+      "id": "tp-2026-12-22-5",
+      "date": "2026-12-22",
+      "category": "Movies",
+      "title": "Vrushakarma OTT Release Date Confirmed: When And Where To Watch Naga Chaitanya And Meenakshi Chaudhary's Film",
+      "summary": "Naga Chaitanya's Vrushakarma premieres on ZEE5 on December 25, 2026, in Telugu, Tamil, Kannada, Malayalam and Hindi.",
+      "why": "Tracked across 3 source(s) in Movies today. Tap the source link below for full coverage, video, or song links.",
+      "utcTime": "2026-12-21T12:07:49Z",
+      "readMin": 2,
+      "clusterCount": 3,
+      "url": "https://www.filmibeat.com/telugu/news/2026/vrushakarma-ott-release-date-confirmed-when-where-watch-naga-chaitanya-meenakshi-chaudhary-film-541939.html",
+      "sources": [
+        "Filmibeat Telugu",
+        "Telugu Bulletin"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Filmibeat Telugu",
+          "url": "https://www.filmibeat.com/telugu/news/2026/vrushakarma-ott-release-date-confirmed-when-where-watch-naga-chaitanya-meenakshi-chaudhary-film-541939.html"
+        },
+        {
+          "name": "Filmibeat Telugu",
+          "url": "https://www.filmibeat.com/telugu/news/2026/vrushakarma-ott-release-date-when-where-to-watch-naga-chaitanya-meenakshi-chaudhary-film-online-541841.html"
+        },
+        {
+          "name": "Telugu Bulletin",
+          "url": "https://www.telugubulletin.com/vrushakarma-ott-date-is-out-239948"
+        }
+      ]
+    },
+    {
+      "id": "tp-2026-12-22-8",
       "date": "2026-12-22",
       "category": "Movies",
       "title": "Bigg Boss Telugu 10 First Runner Up Prize Money: Thrigun Becomes 1st Runner Up; Here's What He Earned",
@@ -39,7 +69,8 @@
       "clusterCount": 3,
       "url": "https://www.filmibeat.com/telugu/news/2026/bigg-boss-telugu-10-first-runner-up-prize-money-thrigun-becomes-1st-runner-up-heres-what-he-earne-541867.html",
       "sources": [
-        "Filmibeat Telugu"
+        "Filmibeat Telugu",
+        "Telugu Bulletin"
       ],
       "sourceLinks": [
         {
@@ -51,126 +82,97 @@
           "url": "https://www.filmibeat.com/telugu/news/2026/bigg-boss-telugu-10-winner-prize-money-mukesh-gowda-wins-bb-telugu-10-heres-how-much-he-earned-541865.html"
         },
         {
-          "name": "Filmibeat Telugu",
-          "url": "https://www.filmibeat.com/telugu/news/2026/bigg-boss-telugu-10-winner-prize-money-here-s-what-bb-telugu-10-winner-will-get-meet-top-5-finalists-541831.html"
+          "name": "Telugu Bulletin",
+          "url": "https://www.telugubulletin.com/bigg-boss-telugu-a-look-at-every-winner-and-their-prize-239955"
         }
       ]
     },
     {
-      "id": "tp-2026-12-22-1",
+      "id": "tp-2026-12-22-14",
       "date": "2026-12-22",
       "category": "Movies",
-      "title": "Vrushakarma OTT Release Date Confirmed: When And Where To Watch Naga Chaitanya And Meenakshi Chaudhary's Film",
-      "summary": "Naga Chaitanya's Vrushakarma premieres on ZEE5 on December 25, 2026, in Telugu, Tamil, Kannada, Malayalam and Hindi.",
+      "title": "Christmas 2026 Releases: థియేటర్లు, ఓటీటీలలో తెలుగు ప్రేక్షకులకు ఫుల్ మీల్స్.. ఈ వీకెండ్ ఉన్న బెస్ట్ ఆప్షన్లు ఇవే!",
+      "summary": "Latest movies update reported by 123Telugu. Open the link below for full details.",
       "why": "Tracked across 2 source(s) in Movies today. Tap the source link below for full coverage, video, or song links.",
-      "utcTime": "2026-12-21T12:07:49Z",
+      "utcTime": "2026-12-22T10:48:22Z",
       "readMin": 2,
       "clusterCount": 2,
-      "url": "https://www.filmibeat.com/telugu/news/2026/vrushakarma-ott-release-date-confirmed-when-where-watch-naga-chaitanya-meenakshi-chaudhary-film-541939.html",
+      "url": "https://www.123telugu.com/telugu/news/christmas-2026-telugu-movies-ott-theatrical-releases-dada-reality-aakasamlo-oka-tara-vrushakarma.html",
       "sources": [
-        "Filmibeat Telugu"
+        "123Telugu",
+        "Sacnilk"
       ],
       "sourceLinks": [
-        {
-          "name": "Filmibeat Telugu",
-          "url": "https://www.filmibeat.com/telugu/news/2026/vrushakarma-ott-release-date-confirmed-when-where-watch-naga-chaitanya-meenakshi-chaudhary-film-541939.html"
-        },
-        {
-          "name": "Filmibeat Telugu",
-          "url": "https://www.filmibeat.com/telugu/news/2026/vrushakarma-ott-release-date-when-where-to-watch-naga-chaitanya-meenakshi-chaudhary-film-online-541841.html"
-        }
-      ]
-    },
-    {
-      "id": "tp-2026-12-22-2",
-      "date": "2026-12-22",
-      "category": "Movies",
-      "title": "Dada Cast Salary: How Much Did Nandamuri Balakrishna, Kajal Aggarwal And Manchu Manoj Charge?",
-      "summary": "Nandamuri Balakrishna reportedly received Rs 30 crore for Dada. Check the cast salaries, Gopichand Malineni's remuneration, film budget and pre-release business.",
-      "why": "Tracked across 2 source(s) in Movies today. Tap the source link below for full coverage, video, or song links.",
-      "utcTime": "2026-12-21T09:54:21Z",
-      "readMin": 2,
-      "clusterCount": 2,
-      "url": "https://www.filmibeat.com/telugu/news/2026/dada-cast-salary-how-much-did-nandamuri-balakrishna-kajal-aggarwal-and-manchu-manoj-charge-541931.html",
-      "sources": [
-        "Filmibeat Telugu",
-        "123Telugu"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Filmibeat Telugu",
-          "url": "https://www.filmibeat.com/telugu/news/2026/dada-cast-salary-how-much-did-nandamuri-balakrishna-kajal-aggarwal-and-manchu-manoj-charge-541931.html"
-        },
         {
           "name": "123Telugu",
-          "url": "https://www.123telugu.com/videos/videos/dada-movie-latest-videos.html"
-        }
-      ]
-    },
-    {
-      "id": "tp-2026-12-22-5",
-      "date": "2026-12-22",
-      "category": "Movies",
-      "title": "Bigg Boss Telugu 10 Runner-up: Mukesh Gowda Vs Thrigun- Who Is Winner? Top 2 Finalists NAME Confirmed",
-      "summary": "Latest movies update reported by Filmibeat Telugu. Open the link below for full details.",
-      "why": "Tracked across 2 source(s) in Movies today. Tap the source link below for full coverage, video, or song links.",
-      "utcTime": "2026-12-20T17:38:27Z",
-      "readMin": 2,
-      "clusterCount": 2,
-      "url": "https://www.filmibeat.com/telugu/news/2026/bigg-boss-telugu-10-runner-up-name-mukesh-gowda-bb-telugu-10-winner-thrigun-top-2-finalists-541857.html",
-      "sources": [
-        "Filmibeat Telugu"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Filmibeat Telugu",
-          "url": "https://www.filmibeat.com/telugu/news/2026/bigg-boss-telugu-10-runner-up-name-mukesh-gowda-bb-telugu-10-winner-thrigun-top-2-finalists-541857.html"
+          "url": "https://www.123telugu.com/telugu/news/christmas-2026-telugu-movies-ott-theatrical-releases-dada-reality-aakasamlo-oka-tara-vrushakarma.html"
         },
         {
-          "name": "Filmibeat Telugu",
-          "url": "https://www.filmibeat.com/telugu/news/2026/bigg-boss-telugu-10-top-3-finalists-name-who-will-get-evicted-in-finale-ramakrishna-thrigun-mukesh-n-541839.html"
+          "name": "Sacnilk",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNS1ppNG54bl93NE1pVUw0M1BzaXRLUkFobEc0RXVpdV9HVjRCUG1rQ2lFaHdKNHdKbEw5dmtnTDdOVTJvblNQXy1BTFhnRzROb0pnUjNrODRsUEQyUHZrZGx6NWpPNWR0TlhMOEtZWWdnbThZQ0hTMEFHZGtvMTR0UjR4WElmX0w1RDB5NnpfWHVXdnhxT0ZpR1I5R0dQRkZFb2ktSFVDUG1COTdjZzdOaGg5Q2htTjhtWlZkR1l3QkxoalNwc2JmdHdFbHZjWXEyZ2NTV0VuQnVJMTBHOE9pUmh4b3hNT1VTOV9DWUR2MnY0Z0tiV3oxaE42alE4d0syY2FMZl9naWNKVG0xa1FFRUJn?oc=5"
         }
       ]
     },
     {
-      "id": "tp-2026-12-22-9",
+      "id": "tp-2026-12-22-11",
       "date": "2026-12-22",
       "category": "Movies",
-      "title": "Photos : Alluring Ananya Nagalla",
-      "summary": "Latest movies update reported by 123Telugu. Open the link below for full details.",
+      "title": "Mega Brothers’ Unmatched Swag: Ram Charan and Akira Nandan’s Airport Pics Go Viral",
+      "summary": "Mega Powerstar Ram Charan was spotted at Rajiv Gandhi International Airport today. Sporting long hair, a thick beard, a black cap and… The post Mega Brothers’ Unmatched Swag: Ram Charan and Akira Nandan’s Airport Pics…",
       "why": "Tracked across 1 source(s) in Movies today. Tap the source link below for full coverage, video, or song links.",
-      "utcTime": "2026-12-22T01:48:31Z",
+      "utcTime": "2026-12-22T11:09:59Z",
       "readMin": 2,
       "clusterCount": 1,
-      "url": "https://gallery.123telugu.com/content/slideshows/2026/12/Ananya-Nagalla21/imgpages/image0.html",
+      "url": "https://www.123telugu.com/mnews/ram-charan-akira-nandan-hyderabad-airport-viral-pics-hk.html",
       "sources": [
         "123Telugu"
       ],
       "sourceLinks": [
         {
           "name": "123Telugu",
-          "url": "https://gallery.123telugu.com/content/slideshows/2026/12/Ananya-Nagalla21/imgpages/image0.html"
+          "url": "https://www.123telugu.com/mnews/ram-charan-akira-nandan-hyderabad-airport-viral-pics-hk.html"
         }
       ]
     },
     {
-      "id": "tp-2026-12-22-10",
+      "id": "tp-2026-12-22-12",
       "date": "2026-12-22",
       "category": "Movies",
-      "title": "Glamorous Pics: Alias Rukmini actress Aafiya Syed",
+      "title": "New Photos : Samyuktha",
       "summary": "Latest movies update reported by 123Telugu. Open the link below for full details.",
       "why": "Tracked across 1 source(s) in Movies today. Tap the source link below for full coverage, video, or song links.",
-      "utcTime": "2026-12-22T01:48:11Z",
+      "utcTime": "2026-12-22T10:57:03Z",
       "readMin": 2,
       "clusterCount": 1,
-      "url": "https://gallery.123telugu.com/content/slideshows/2026/12/Aafiya-Syed21/imgpages/image0.html",
+      "url": "https://gallery.123telugu.com/content/slideshows/2026/12/Samyuktha-22/imgpages/image0.html",
       "sources": [
         "123Telugu"
       ],
       "sourceLinks": [
         {
           "name": "123Telugu",
-          "url": "https://gallery.123telugu.com/content/slideshows/2026/12/Aafiya-Syed21/imgpages/image0.html"
+          "url": "https://gallery.123telugu.com/content/slideshows/2026/12/Samyuktha-22/imgpages/image0.html"
+        }
+      ]
+    },
+    {
+      "id": "tp-2026-12-22-13",
+      "date": "2026-12-22",
+      "category": "Movies",
+      "title": "New Photos : Simran Choudhary",
+      "summary": "Latest movies update reported by 123Telugu. Open the link below for full details.",
+      "why": "Tracked across 1 source(s) in Movies today. Tap the source link below for full coverage, video, or song links.",
+      "utcTime": "2026-12-22T10:49:35Z",
+      "readMin": 2,
+      "clusterCount": 1,
+      "url": "https://gallery.123telugu.com/content/slideshows/2026/12/Simran-Choudhary-22/imgpages/image0.html",
+      "sources": [
+        "123Telugu"
+      ],
+      "sourceLinks": [
+        {
+          "name": "123Telugu",
+          "url": "https://gallery.123telugu.com/content/slideshows/2026/12/Simran-Choudhary-22/imgpages/image0.html"
         }
       ]
     },
@@ -306,6 +308,35 @@
       ]
     },
     {
+      "id": "tp-2026-12-22-14",
+      "date": "2026-12-22",
+      "category": "Trailers",
+      "title": "Home Celebrity Gallerys Rajigadu Rajayyadu Movie Teaser Launch",
+      "summary": "Latest trailers update reported by TeluguOne. Open the link below for full details.",
+      "why": "Tracked across 3 source(s) in Trailers today. Tap the source link below for full coverage, video, or song links.",
+      "utcTime": "2026-12-21T15:01:39Z",
+      "readMin": 2,
+      "clusterCount": 3,
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSnRtVnp3dmplTzZjelBONkRaX29DcVJVWHcwX1hvZENMdGRZM2xWRU1ocnRHXzh1MkhldkNRT21tRjE5UEszYmFTSHJUT214QnFvVmVBVnRNNEpwWmtTWktGd2lYczRKNlF4RkxtVjhtUDl3cmlVV0ZqMktVQWJxTmptNVIyejJ2VGNqQjRNdWJ6RWs2Unc?oc=5",
+      "sources": [
+        "TeluguOne"
+      ],
+      "sourceLinks": [
+        {
+          "name": "TeluguOne",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSnRtVnp3dmplTzZjelBONkRaX29DcVJVWHcwX1hvZENMdGRZM2xWRU1ocnRHXzh1MkhldkNRT21tRjE5UEszYmFTSHJUT214QnFvVmVBVnRNNEpwWmtTWktGd2lYczRKNlF4RkxtVjhtUDl3cmlVV0ZqMktVQWJxTmptNVIyejJ2VGNqQjRNdWJ6RWs2Unc?oc=5"
+        },
+        {
+          "name": "TeluguOne",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQLWhYWk5UcG45OGhaSXdyS0txdjdUOXhnUUo2RUJXQkRuaGdDRGNxZzJXVl83N0FhVTNaMTVjd1g4Sm4yeFVUaHJENWhiMHU4TDVuU0JrSjh2R2FVeFZkR0l5b2QtU0UzdzVUd3UtaThobm13NEFWbEFFQTczU2syMnpHcw?oc=5"
+        },
+        {
+          "name": "TeluguOne",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQN1hNQ2tCOWpMWXFqSG5uQTNqY2liMjlvSlRJZm1QNzVYR0tURGxkYlhMSldjVE5vUW5OZkNldm5TZnJhU1JoVGJQbV9yYTFxdUFGSmVZNFNxZ2ZMcGhjNlhaNEhrYjd3VlJaanQ4WjM3dWtlVXM0RExjVGk5RUxtVkJnTTcxUFE?oc=5"
+        }
+      ]
+    },
+    {
       "id": "tp-2026-12-22-13",
       "date": "2026-12-22",
       "category": "Trailers",
@@ -335,32 +366,7 @@
       ]
     },
     {
-      "id": "tp-2026-12-22-14",
-      "date": "2026-12-22",
-      "category": "Trailers",
-      "title": "Home Celebrity Gallerys Haindava Movie Teaser Launch",
-      "summary": "Latest trailers update reported by TeluguOne. Open the link below for full details.",
-      "why": "Tracked across 2 source(s) in Trailers today. Tap the source link below for full coverage, video, or song links.",
-      "utcTime": "2026-12-21T09:44:17Z",
-      "readMin": 2,
-      "clusterCount": 2,
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY29Vd1lCT2ZpeHFBMlczaW0zTWNHbmRzcnFkc2swa1F5YVMwZHJnbjJGa2tPV21aVWdKR2dobXU1T3E3QjNjTWNZb1JMNUNkQmJIaUtveTJXc0NWYlRKd0l2THo3aDVPdHd0MXJIRW4tSUZlbEd0WmoycFQwOVk2QnFINmVYaURJ?oc=5",
-      "sources": [
-        "TeluguOne"
-      ],
-      "sourceLinks": [
-        {
-          "name": "TeluguOne",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY29Vd1lCT2ZpeHFBMlczaW0zTWNHbmRzcnFkc2swa1F5YVMwZHJnbjJGa2tPV21aVWdKR2dobXU1T3E3QjNjTWNZb1JMNUNkQmJIaUtveTJXc0NWYlRKd0l2THo3aDVPdHd0MXJIRW4tSUZlbEd0WmoycFQwOVk2QnFINmVYaURJ?oc=5"
-        },
-        {
-          "name": "TeluguOne",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQN1hNQ2tCOWpMWXFqSG5uQTNqY2liMjlvSlRJZm1QNzVYR0tURGxkYlhMSldjVE5vUW5OZkNldm5TZnJhU1JoVGJQbV9yYTFxdUFGSmVZNFNxZ2ZMcGhjNlhaNEhrYjd3VlJaanQ4WjM3dWtlVXM0RExjVGk5RUxtVkJnTTcxUFE?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "tp-2026-12-22-22",
+      "id": "tp-2026-12-22-21",
       "date": "2026-12-22",
       "category": "Trailers",
       "title": "Kaaka Title Glimpse: Chiranjeevi's Action Drama Gets First Look Title Teaser With Release Date",
@@ -389,6 +395,27 @@
       "id": "tp-2026-12-22-15",
       "date": "2026-12-22",
       "category": "Trailers",
+      "title": "Dada Release Trailer: A Wholesome NBK Entertainer!",
+      "summary": "Latest trailers update reported by Telugu360. Open the link below for full details.",
+      "why": "Tracked across 1 source(s) in Trailers today. Tap the source link below for full coverage, video, or song links.",
+      "utcTime": "2026-12-22T06:02:48Z",
+      "readMin": 2,
+      "clusterCount": 1,
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWkNXMFdHTFc3TUxvdzAzWFBmYlhrZTZPdGkwR1FKakVjbTc3UDRobXhXN05DMFJpUjZlZHFyREtROG5jd1hwTzN5RXdYNFBJOHlpYTZsdlFQWEozR1RlSkQ1bXJTbTFnX19vNjNjcjJaS1Y2QnYzM3Y1TDdRYXVEUg?oc=5",
+      "sources": [
+        "Telugu360"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Telugu360",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWkNXMFdHTFc3TUxvdzAzWFBmYlhrZTZPdGkwR1FKakVjbTc3UDRobXhXN05DMFJpUjZlZHFyREtROG5jd1hwTzN5RXdYNFBJOHlpYTZsdlFQWEozR1RlSkQ1bXJTbTFnX19vNjNjcjJaS1Y2QnYzM3Y1TDdRYXVEUg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "tp-2026-12-22-16",
+      "date": "2026-12-22",
+      "category": "Trailers",
       "title": "Sharwanand’s George Krish teaser promises a fun-filled Sankranthi entertainer",
       "summary": "Latest trailers update reported by Telangana Today. Open the link below for full details.",
       "why": "Tracked across 1 source(s) in Trailers today. Tap the source link below for full coverage, video, or song links.",
@@ -407,137 +434,23 @@
       ]
     },
     {
-      "id": "tp-2026-12-22-16",
+      "id": "tp-2026-12-22-19",
       "date": "2026-12-22",
       "category": "Trailers",
-      "title": "Rashmika Mandanna Arrives For Mysaa Trailer Launch Despite Back Injury, Reveals She Is On Medication",
-      "summary": "Latest trailers update reported by News18. Open the link below for full details.",
-      "why": "Tracked across 1 source(s) in Trailers today. Tap the source link below for full coverage, video, or song links.",
-      "utcTime": "2026-12-21T08:55:01Z",
-      "readMin": 2,
-      "clusterCount": 1,
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPRkFDc042bGFLOTVlcksxUlRzNkZraC1WdFZLZDd2Z2VmMUFkcGYwQnNTbEV4RkdnSEVnMlhyejhzeENNOFNpczcyNVJaTFJNbHZaYU0wbVlaT21rb3lTSWNpWlhOQ1Vva1Jjc0hhbFdmbnotWUI0X0p0TnVUenZORGk5RmtIYWdFVzZJOEp3a1UxZnNtWi1haV9GSmxKRGc4S3pTaFpwVjBhbGxHa0lzZ1ZtTmJSMWhmaGV1M3ZPamdJSkNKQ0RsSG5ycW9fTTNDZnJva0JKV3dpT2liT21iNk5kQ3AwTEVzNGNTQm52Um5HRHZn0gH6AUFVX3lxTE55LVNQVncwLU1vR2pDMmZva0NHLW42U1VVZjh6REFxWEJ6TWcxZVlqMFFTQ2hicmd0a2hSZjVuVUZSNnFFSEwzVGVtLXZCOFYyeDhvSmVWamVyVlVmSHhuRWRCVWtxQ2x0dmg5bjVOdkVURkhGWXdGLVNKMVVGYjZFU2RuOE90Y1pfaXpWbHZoRGMzb3FIQ2ZxU2R2VnRPWl9GY1NLTXhWOUttUnY1cl9ycDFKa0d6WkFVSk9oeGxidWpFdzhkNkYxUmtBLTMtMHVqWVNiRndrVEl0OWI2N2Qycnp6MmF5M09NQTVDczM4T0JCdGRHVlJxMWc?oc=5",
-      "sources": [
-        "News18"
-      ],
-      "sourceLinks": [
-        {
-          "name": "News18",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPRkFDc042bGFLOTVlcksxUlRzNkZraC1WdFZLZDd2Z2VmMUFkcGYwQnNTbEV4RkdnSEVnMlhyejhzeENNOFNpczcyNVJaTFJNbHZaYU0wbVlaT21rb3lTSWNpWlhOQ1Vva1Jjc0hhbFdmbnotWUI0X0p0TnVUenZORGk5RmtIYWdFVzZJOEp3a1UxZnNtWi1haV9GSmxKRGc4S3pTaFpwVjBhbGxHa0lzZ1ZtTmJSMWhmaGV1M3ZPamdJSkNKQ0RsSG5ycW9fTTNDZnJva0JKV3dpT2liT21iNk5kQ3AwTEVzNGNTQm52Um5HRHZn0gH6AUFVX3lxTE55LVNQVncwLU1vR2pDMmZva0NHLW42U1VVZjh6REFxWEJ6TWcxZVlqMFFTQ2hicmd0a2hSZjVuVUZSNnFFSEwzVGVtLXZCOFYyeDhvSmVWamVyVlVmSHhuRWRCVWtxQ2x0dmg5bjVOdkVURkhGWXdGLVNKMVVGYjZFU2RuOE90Y1pfaXpWbHZoRGMzb3FIQ2ZxU2R2VnRPWl9GY1NLTXhWOUttUnY1cl9ycDFKa0d6WkFVSk9oeGxidWpFdzhkNkYxUmtBLTMtMHVqWVNiRndrVEl0OWI2N2Qycnp6MmF5M09NQTVDczM4T0JCdGRHVlJxMWc?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "tp-2026-12-22-18",
-      "date": "2026-12-22",
-      "category": "Trailers",
-      "title": "‘Injuries have become second nature to me’: Rashmika Mandanna talks about her health struggles at ‘Mysaa’",
+      "title": "Rashmika Mandanna's character sets out to find her missing father in action-packed ‘Mysaa’ trailer; film",
       "summary": "Latest trailers update reported by The Times of India. Open the link below for full details.",
       "why": "Tracked across 1 source(s) in Trailers today. Tap the source link below for full coverage, video, or song links.",
-      "utcTime": "2026-12-21T05:25:00Z",
+      "utcTime": "2026-12-21T03:17:00Z",
       "readMin": 2,
       "clusterCount": 1,
-      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxObDlCT3V3cklLal81RFh0czVVUDVxR1pKQmJZV1ZIMG5fdlBRdk02ZktHd3dZLUpZU05rSzRSbXNuOUhpaURlY2NackNPWTBBbDhMV0RhQU16aVcwOFVyajhPb2ZrZXU0Q3MwVWpBTnVzRjFjeXE5X3NZRmV4eEppNEdSRjVrcVZ2R3JkU0UzdmpyR3ZNX25vVWtKdF9FcWlnNXBmQVVhdG1EQjVfdDBHMFk3YUpmaERyVEZfMEFreHJFWkp2cjQ3UFZHWXlZYjZHWWpFUzNXVlF6WC1Iem5DRGJ1eEFVUGlSOGNJSWxkMHBzOXk4a1RpOC1EaldJWTlrT2xmOExDSkF2dXYxTEpSN3pRZS0yTDA3Z05XVkRZb3BKOTFaQTY1Xzc5ZGRjRVdlc3M2cNIBugJBVV95cUxQc01oS0c3WFBtaTczMXpPR21QaTIwRmc2cnFpaVU4aWE4VnZSQnNBNG4wWkRlSW1IMk9lOFhlS1Z5UHBXRDFKMk5QUmE5Sm1WN00zSF9Eb04tNG5UQTM2TV9MSlRyV2ZZYkVLM2xpdUxrV3dodTBDWHdjN054Z25yRllPRTJ2LVRfU1U3bGZ4Z2JHcXBOdjA0UzF2NU5fbk5HSVNBVFRJNWhVN2hqZlVIQl9lYllZdWZPOHpOTnV1cWUwa0IyY2hsa04ydnZoM00wVThCTmtMTEh5RzFFT2pQMHFVYkNCb2NaNXFjYUJTb20yYVZ3UVkxY3BpeTdRZ0xIRG9GbEwyMlJDWjNQSkgwaGt2cHo0VkYwaGhpa2NYWVNhNnBFdlJiQ0Z4V1BzX3dhUUhFbnhTMnFTQQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPVUdNVlotWkt3Qk1PUjlETkE4c1lLQ2pNNXdSZUpBZmE0NFJRQkZFZzIwYzgteHhYM2prYVQzMXliODRFeTV3RjJEbVUyMW9yMm5wSk5fNkZYdGF4ZFNtRld2SDVnRkpkb25vWWMzSU5LbDJnbV9CdnBnekFlMllKRTVRSmhocnF0dE1oREJRTVFMc3dHLWswbi1mZWZXRFVTMENCVGpUSEZjbWo3TmVFeTVQMWkyalBKUVg5anJOVTEzaGhxcUdSRFlrOXJkcVZYMlhsV1VCRTVkaG4yTlIycTBOaWNzVDNqTGxfTkc2V1ZGVzZMYlNFc0RURjUtMlBQN1R0VTl0XzdoSm5HdG11bFBKYzNPRmp0anhaYkhwRV9oa3BJeUFsTXQwcG52ODVxR2xtMnpvZVl2QzUwUG5tQ2NRV0dpbEnSAcwCQVVfeXFMUEJwNW5YVGxMUFIzX01UWUF4YlhCWFhUUmdHbUwzc3hnNVdFVUFWOUk5TkZMUXAxY2xUU01xLUoyMEZSdmJ3b0l2Y2NJb3R5eWF1alYta1hpTllxXy1uU09NbWdxb3VTQ1I4RDUtMnA5TVE0ZmZmLVk0U2JOSC1WUjhuaFZXazZxWUVMeGhUTE1wbjllaFhKQ0RkTkwyUURmWmRxNGFlQVJzQ1pseTJaNU5oaUczUHRWQWFiNjhNRl9TLWtLQjJ0N2JnN3g4QjUxQkNGLTZKMlB2d0xhbVhGMTVyWWRwRS1qTFFwQ0g0ck9ZcUstNDVTY2tUaWl5TmRuQXNfYzBRdnJuOEdZeU9fRGVVNWhOZGs2amRudFp0N2REdTZxdkxkQnhrQVd3TGdKTFFTeVNfVkVrTGFjenZ0OHNCcnd2QkZWYXRXVmQ?oc=5",
       "sources": [
         "The Times of India"
       ],
       "sourceLinks": [
         {
           "name": "The Times of India",
-          "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxObDlCT3V3cklLal81RFh0czVVUDVxR1pKQmJZV1ZIMG5fdlBRdk02ZktHd3dZLUpZU05rSzRSbXNuOUhpaURlY2NackNPWTBBbDhMV0RhQU16aVcwOFVyajhPb2ZrZXU0Q3MwVWpBTnVzRjFjeXE5X3NZRmV4eEppNEdSRjVrcVZ2R3JkU0UzdmpyR3ZNX25vVWtKdF9FcWlnNXBmQVVhdG1EQjVfdDBHMFk3YUpmaERyVEZfMEFreHJFWkp2cjQ3UFZHWXlZYjZHWWpFUzNXVlF6WC1Iem5DRGJ1eEFVUGlSOGNJSWxkMHBzOXk4a1RpOC1EaldJWTlrT2xmOExDSkF2dXYxTEpSN3pRZS0yTDA3Z05XVkRZb3BKOTFaQTY1Xzc5ZGRjRVdlc3M2cNIBugJBVV95cUxQc01oS0c3WFBtaTczMXpPR21QaTIwRmc2cnFpaVU4aWE4VnZSQnNBNG4wWkRlSW1IMk9lOFhlS1Z5UHBXRDFKMk5QUmE5Sm1WN00zSF9Eb04tNG5UQTM2TV9MSlRyV2ZZYkVLM2xpdUxrV3dodTBDWHdjN054Z25yRllPRTJ2LVRfU1U3bGZ4Z2JHcXBOdjA0UzF2NU5fbk5HSVNBVFRJNWhVN2hqZlVIQl9lYllZdWZPOHpOTnV1cWUwa0IyY2hsa04ydnZoM00wVThCTmtMTEh5RzFFT2pQMHFVYkNCb2NaNXFjYUJTb20yYVZ3UVkxY3BpeTdRZ0xIRG9GbEwyMlJDWjNQSkgwaGt2cHo0VkYwaGhpa2NYWVNhNnBFdlJiQ0Z4V1BzX3dhUUhFbnhTMnFTQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "tp-2026-12-22-20",
-      "date": "2026-12-22",
-      "category": "OTT",
-      "title": "South Indian OTT releases this Christmas week: Aakasamlo Oka Tara to Hail Mary, new Malayalam, Tamil, Kann",
-      "summary": "Latest ott update reported by The Economic Times. Open the link below for full details.",
-      "why": "Tracked across 7 source(s) in OTT today. Tap the source link below for full coverage, video, or song links.",
-      "utcTime": "2026-12-22T00:45:49Z",
-      "readMin": 2,
-      "clusterCount": 7,
-      "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxNTjlTTVJtd2hYdWd4b2F5UkpFNUlJZjVPcS1RajMtZThUYlAxMFFrcUo2N2ExNVUxRkFnamp0Q1JINjRjQUZFRjhfQ29NNEltSERfOHAxTlhQV1h5ZTJQenF6dmxIbWRHRjFIZFpsV0dISC1YZzc2cmpiRzNZdXFxa0N5cXFpODZNZFM4eEhmSklDdUJaLXFkWXlDZXFMNjFQRFlwVktHeV90MEZ2ZGFRY1RJSElsYnBKWXRQdU0tVUlmdmo5QUxubmh4ZkY2YjNfcm03TmhvV1QwREl5UmJtbUxLMWpOWURfVml1U1ZQWUJrdFA0aWY5UVlrbmlieTJjNkUxa0NVV0x5UGR0RVMxX3Q0ZEp4RzlNMHdfbW9GRDdZNmNMRFhWamhfSUxoZVpYVks4TFlpT2kzN1R4bHdKMm1uU3NQbDhZN0pHWUVOeEZ3cEEwV0laSm5OcXFhR3BNTkxRRjNMMzV5QTdSaW9zQVphcm1zRVFXa0I2WHpMYk92QkFFSWZYcDFNT1piZGs0QzhyaVNsWUZ4UWlEbFpRVnNUZFRNNWlxMFdiOHdiTm9ZMXFvdjREOGZlbGluZFlsQzU0eWVlQS3SAfACQVVfeXFMTm41Q2t6S2w3Rm9ydkx4WU9lZ1JvVlVSSXNBRWF5Q3Q1QnJqaE51Z2FqRy1BeHA2Xzlta2NVdkFETXdUQkYwYjRHZjg5R2lzMmppWE91UjRYNUg1dGJKamJfQ2tXZmpIMkxGVHJQeEhIU3drZ0NvZGh2cXczXzVXV2doUDRvMFdUS3JyVE1ubzZ2OV9DZmc3N0FVaFVkWWh3V1hhVUlRNXRzalNjZmpSb2J5clJhNU02MjNZSTVuWnB6UmJvMGxFZFpvRXVOdnBLS05XMTFPTTc1UXdtcGltVU81eU1ad2Zmcjd0Y2JNLXVhQ090Q3NsZ3Zpc1hpdWg4aHNxWi1TMVZxQ3Y4WXZISFFrSWFVcjV3N2lYWGRqRTZPUktBS2hWVmpIZzlrcUhVYzliVE5yel9YM2xIZEt4aHJ5RzYzdlktTllielNSNVkzcnAyeXlNM2tHLWdwb2VuZ014Vm9XUkFkMUVJaFZZcVc?oc=5",
-      "sources": [
-        "The Economic Times",
-        "Pinkvilla",
-        "Mathrubhumi English",
-        "Esquire India",
-        "IndulgExpress",
-        "Gulf News",
-        "Pratidin Time"
-      ],
-      "sourceLinks": [
-        {
-          "name": "The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxNTjlTTVJtd2hYdWd4b2F5UkpFNUlJZjVPcS1RajMtZThUYlAxMFFrcUo2N2ExNVUxRkFnamp0Q1JINjRjQUZFRjhfQ29NNEltSERfOHAxTlhQV1h5ZTJQenF6dmxIbWRHRjFIZFpsV0dISC1YZzc2cmpiRzNZdXFxa0N5cXFpODZNZFM4eEhmSklDdUJaLXFkWXlDZXFMNjFQRFlwVktHeV90MEZ2ZGFRY1RJSElsYnBKWXRQdU0tVUlmdmo5QUxubmh4ZkY2YjNfcm03TmhvV1QwREl5UmJtbUxLMWpOWURfVml1U1ZQWUJrdFA0aWY5UVlrbmlieTJjNkUxa0NVV0x5UGR0RVMxX3Q0ZEp4RzlNMHdfbW9GRDdZNmNMRFhWamhfSUxoZVpYVks4TFlpT2kzN1R4bHdKMm1uU3NQbDhZN0pHWUVOeEZ3cEEwV0laSm5OcXFhR3BNTkxRRjNMMzV5QTdSaW9zQVphcm1zRVFXa0I2WHpMYk92QkFFSWZYcDFNT1piZGs0QzhyaVNsWUZ4UWlEbFpRVnNUZFRNNWlxMFdiOHdiTm9ZMXFvdjREOGZlbGluZFlsQzU0eWVlQS3SAfACQVVfeXFMTm41Q2t6S2w3Rm9ydkx4WU9lZ1JvVlVSSXNBRWF5Q3Q1QnJqaE51Z2FqRy1BeHA2Xzlta2NVdkFETXdUQkYwYjRHZjg5R2lzMmppWE91UjRYNUg1dGJKamJfQ2tXZmpIMkxGVHJQeEhIU3drZ0NvZGh2cXczXzVXV2doUDRvMFdUS3JyVE1ubzZ2OV9DZmc3N0FVaFVkWWh3V1hhVUlRNXRzalNjZmpSb2J5clJhNU02MjNZSTVuWnB6UmJvMGxFZFpvRXVOdnBLS05XMTFPTTc1UXdtcGltVU81eU1ad2Zmcjd0Y2JNLXVhQ090Q3NsZ3Zpc1hpdWg4aHNxWi1TMVZxQ3Y4WXZISFFrSWFVcjV3N2lYWGRqRTZPUktBS2hWVmpIZzlrcUhVYzliVE5yel9YM2xIZEt4aHJ5RzYzdlktTllielNSNVkzcnAyeXlNM2tHLWdwb2VuZ014Vm9XUkFkMUVJaFZZcVc?oc=5"
-        },
-        {
-          "name": "Pinkvilla",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPN0hMSENqYmd5Z3g1QnUtaXUtSXlabkhvRmFCNmZ1Ym50T0x6RFRqeHlGazNYZlczdWZObWd1dkE4WmxNYTVZNnJvVEM1OFUtbk4yY2t2d1Bqd2N4eXhUSGhCQlRLVEVDY2Nqb1FFNTYteEhqcS1kcDFZMUdUNkZSdC1MOU8yRTFZRHl6NGpvZXA1ajQxazJSbkVHcGdKeUxUSm5nM1Z3bXoyS0R2WTBkaFpkVkd3RXpxWGEtZFlfSWYtNnUwUkN5OS1VbHBzSkkxaUcxanVIMVBRdDNTQWwzbkN6ODVpdEFoVWs3dllDTUdSZVXSAfgBQVVfeXFMUDBjNjJSQzh2amtadExrTHRFM01QMVhOMUNUMEh5NEp0R29ISGswdTBFdUlCMFN5ZFRKVVFlY2RvVThBZGpmWEdyVlVxTU1kYmRiRHFEb25QUUZZb1g5bTFYQlVUakZsNzIwa0dxZkZBYTZWOWx5Sm45eWY0SDNUbG5wQ0c5UzFLTEhXVHRYY1I0Q0xCWk05ME8xN3hSVFd3akUzN1dYcEtSTDM1ZV9ubk0yWmp6UmxVbnhOTlhSdDBpNV9xdzVsMXU1ajA4MEFBU3hFM05sUDZ1aFc4aDJfcm51Q1JCdDlwMEZycUdSaE5OS05vWkJMbG8?oc=5"
-        },
-        {
-          "name": "Mathrubhumi English",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQb1dsNzlnWWhWY1I5cHZSSDR2cE5YRERWNDdreUphb0dYVnQ2Y2k3UlFZU0J5VzhyQzNyRXRQdWFwOXBMbkp4ZGUtaGQ4Z3gwWnlXMFRDbmNMYUJmd3djak1oYVVTSVBSZXVGVGRVTURBVGVpdktjRHNKWVNrZ3RJMnctR3Z6aUtGNTRSaW02SzJrZkh1Qm5QSE1tcVEtUTBPTllPYU9oejRBbEhLMnFmQmwyb1hxYWNnd1VhaGdudTNtQmF4Sm8tX0ZaMHkyU3VQSm5KdVFRakVQMWfSAeABQVVfeXFMTUFYMm1WWWxVclcyTndtbE94dVZfTXQ2ajd4SkRSa21WNGlRa0Ztb0tqb1pIalJCVVc3Z09rNzBjTEpKeHZZSDBJR0tVTVZJMExaT29vV0NpeGR0aldkcm9iRWJaY0RYeGQ1X0VqeHI3c0pHcjJndjhXQUV4THhVTUNsUHEwSzdIU3ZiTUs4OXduVWVKLU14aGgxT2k5LTlEWXpmVnRQR3RQeFpQNEVHZ2FwaXpraHV4X3dEdFJaWm9xWGdvMXZrMzV3dENvYldKekN3OUVJV0FzR2xLcmUxNHE?oc=5"
-        },
-        {
-          "name": "Esquire India",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOaGpFTFg4NUNXOGl0UDFCeGpDdllxRkpXcUlHMWtHOGFwS0VyeEVMOVR2bjBlR2dVSDY3eGFPVFpUdWVIVzE1ZkRKdWFYS3hEY2g1azBGUW5oYnBrTUpWM2FLcTZFTWVJN1VKS3pJUml5blZ1SFZXdXJFdlpJR3lycDJ0ZHFOZnFXYm1SUmNqM0tuU2tIOC00TlZKYUFxcWtFRUlmd1JpQlVFN3ZMVmFLd0Q5X0RBUHdyUVNfMTJYZmlIVmctMVRsckF3U0VTTTNZcEd1NERB0gHjAUFVX3lxTE1HZG84RmpMRXRGNGNiRU1wMnVuQlpnN0ctLWZMc1AyS3kycG5LaXZWNUEyejFmenN5NzlrMXc1Rk1RQWRDQmdCMjA4NnhNMkZXeEgzY1dyQ3NyQzRLU2YyYV9maHcwZjZCS1UxS0RvTnVXcWNnUzV4V0FIVXNTcUNCNG5TbUVISG96WjBzNGs3R0NoV0RWYkdpQmRXUk4zbThTUkFnb0hqWVRJNXdydzNsNm5MUUM0T2NwUWxIZFZjcjRoX0pyalFscUxSQm92Z2doOFlUaTBwaHRweE4xY0NvbnA4?oc=5"
-        },
-        {
-          "name": "IndulgExpress",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMElWUEx0b3J6ZTNMc1loOEtReVV0VENSSlVPcWp3R0NmMTZuckFlQmY4czg4eEVReVBpYlVuTUVmd01ZYTJiRHFVRWh3Q3FGc0Z6aWFibTlKSWtmb2twVWxLZlZYSHdweHlGU2p1Z3ZDbHNRRGE0WnhNVVlldXRyMDVjV1BBVi1Jd2huOXJjenRCZFVWM09PNEFFSFRVRnRIZ1AzYlp5Wk9ZR0FBSzZUTE1SU2piWjYzVFdTQjJ4LXh1ekdCQkd2UDV4ek1abnN2ZjhYODBqMzZnUXPSAegBQVVfeXFMTWJ5YndKY0laUzA3dG1WOWtJVUpZSjZibHFLRWVqN1NnbmFlN0Q3anJVcjMxcUN6a0RQbjZVaFotWXkwUGtqWWthcFVmS29ubGZ4TV9hWXdJOUI0Qi1xcUg5NjVhQ2VFdERmOTRyazIzeWtWTVVqdWY3NzM2U3pkQ0lvZFA0M1NuTHphT3dLUmhEczBRay1HWlo4d1RPWDBIZHA3ZmpFTDdPMjdjNjQ1Yll0aGhtUHB4bk9WeW5IMllWSk5USERndDA3dUhFVHVfS2dHUXlDWXpYX2FMQW9YeXl2Nm0zVERUNQ?oc=5"
-        },
-        {
-          "name": "Gulf News",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRjlmMHlIMGlybTNKRlQwemw3Y0dWV3JUNWJuaDFLNWtzb2hOM0pld2laQ3I1RVBKcmZvOTh3OG9jcXdVOV82TjNpamx0QjVxRDc1Ym41dkNxM19ma1lvRHBFQVVFUlhQSnFLU0RIVGdQVkg4TVNfMGdLVkdlYWdDUXhxZXlyMlV5U0Zxc3Nub1J3VGhBSkNhRWNVUWtPWWFrREtON2UtM1J0NUsyU0tLcEx6ZGVEUk5MMElRdHNQUXZOTHpicGM1ZnM0Z0FrLVdfZ3U0N0x0U0vSAegBQVVfeXFMTnVhNWZfSmgtZ2ZoanU5dTlzRFhFSWVFSFZEYWVYbWpnd2tyeVN0d3IxSUwzQUMzbmFpVmNNM2d1LUVJb2M4TGo3WXhOR0Y2ZDZ2RVk3V25lR2dTWUNnRDZHenU5bDNHMW93QWlOeFBpSFlWNXNZOW9TSU1TUFhZZUp4VlE2VktUazN2UVFudVp4SlNRb3ZBZkt1MVpXWHRjWnctMW1Fb3BMU2hybDNzbU80Ml83NHpfcTNwN01ZU0lIUnBLajBDTlNKcHFiS29zcDBQTjlnT3ROc2pxd3hDX2xpemVPN3A4bA?oc=5"
-        },
-        {
-          "name": "Pratidin Time",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWTFGZEpGWFJWOUdLQUNjcy15NzYxeWkycmpYYXZ5TE0weWxUYXprQXhoU0dUWFVuRFpITTYtZ0VkWVRocGVtbjZrYUU5cm9wOGhrRDFreFJYb2pmOUhSZ1M0V0FYbHRETHc2MXJHTG1zMTZPUktiTl9hcHZwTjBWMjBIZmt5N2hPQWxmdUFrdmxTZnZFSzZwODNFNEFSTVpERDhicE91c0lrM2ZxRDQ2SjEtSC13R3NDVzdTVWJ1SzhtM2VvTDV0SdIByAFBVV95cUxPWTFGZEpGWFJWOUdLQUNjcy15NzYxeWkycmpYYXZ5TE0weWxUYXprQXhoU0dUWFVuRFpITTYtZ0VkWVRocGVtbjZrYUU5cm9wOGhrRDFreFJYb2pmOUhSZ1M0V0FYbHRETHc2MXJHTG1zMTZPUktiTl9hcHZwTjBWMjBIZmt5N2hPQWxmdUFrdmxTZnZFSzZwODNFNEFSTVpERDhicE91c0lrM2ZxRDQ2SjEtSC13R3NDVzdTVWJ1SzhtM2VvTDV0SQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "tp-2026-12-22-19",
-      "date": "2026-12-22",
-      "category": "OTT",
-      "title": "Latest OTT releases this week (December 21 - December 27): 9 new shows and movies on Netflix, JioHotstar,",
-      "summary": "Latest ott update reported by The Economic Times. Open the link below for full details.",
-      "why": "Tracked across 1 source(s) in OTT today. Tap the source link below for full coverage, video, or song links.",
-      "utcTime": "2026-12-22T01:09:46Z",
-      "readMin": 2,
-      "clusterCount": 1,
-      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQU0tkWHpOOHpYU1Z1d1k2MXNLQzg5UHZpSUJIRmxXRDN3VEFqR3lCSmFjS2ptS0VqY2JMX0d0U0ljQWx4aEZoVjNRU0ZTRXJBVldacXV3ekpNaGJ5TFZsVTlqTlhMa0lyamFTOUpEdWpmcGd3TVJoWFN0ajAtaklHM1Z6VXhid3lHalV5NVBLN3pHTXpwUmlNRkFOWmRXOTNzT3dVZm1hYWlUb19iLXlZWjdMR0JWTUQ1VEF3dDBHVHIzOFBGS2o5enUzSXNrQmtqdVNyNkdSaVJMQWdfb3lEQ0o3ellJOTRWQXg4dkhYOU11QTg2cHBrbW9TYWlJMTVXcnVvalZWaGsxSmlJbVk4bWphTVNzMGtWOUZkMmdzOVJUTEk3THfSAZ8CQVVfeXFMTXNBYUZFbHRlMlZycWRQcG1HNnZPeV9CNURBSm1FcWpiLTdGblRvQXpkcGY2dzFxeGExb2RYOXRDeUQ1bVpYNGxqWm95QkxWbkhlQ2dxbXg2Q0lhcnhwSldoc092YXJtRzgyLUtIT3hfVjlDVEwzS3A4emxVdjVaOWNHWmJPSFd0d3lONklNcnFxRXBHa2JOSzgyMm15b2VWWnhFdkNMVDd4QnFLbTFVTGYtbjFHS3BGMDV5OTJ6c1ZSRWpuNWhkdWxKekFoTndqZXlGLVdrWlJ2eElDbVBoMHdzRWpodUwtR09FZ08zMHNLVGhYYWlrenhCcE5kS0R5Y1VVZnlQOEFaQy04MFlfb1VVVzVHLXdxSjBJNEVRTzQ?oc=5",
-      "sources": [
-        "The Economic Times"
-      ],
-      "sourceLinks": [
-        {
-          "name": "The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQU0tkWHpOOHpYU1Z1d1k2MXNLQzg5UHZpSUJIRmxXRDN3VEFqR3lCSmFjS2ptS0VqY2JMX0d0U0ljQWx4aEZoVjNRU0ZTRXJBVldacXV3ekpNaGJ5TFZsVTlqTlhMa0lyamFTOUpEdWpmcGd3TVJoWFN0ajAtaklHM1Z6VXhid3lHalV5NVBLN3pHTXpwUmlNRkFOWmRXOTNzT3dVZm1hYWlUb19iLXlZWjdMR0JWTUQ1VEF3dDBHVHIzOFBGS2o5enUzSXNrQmtqdVNyNkdSaVJMQWdfb3lEQ0o3ellJOTRWQXg4dkhYOU11QTg2cHBrbW9TYWlJMTVXcnVvalZWaGsxSmlJbVk4bWphTVNzMGtWOUZkMmdzOVJUTEk3THfSAZ8CQVVfeXFMTXNBYUZFbHRlMlZycWRQcG1HNnZPeV9CNURBSm1FcWpiLTdGblRvQXpkcGY2dzFxeGExb2RYOXRDeUQ1bVpYNGxqWm95QkxWbkhlQ2dxbXg2Q0lhcnhwSldoc092YXJtRzgyLUtIT3hfVjlDVEwzS3A4emxVdjVaOWNHWmJPSFd0d3lONklNcnFxRXBHa2JOSzgyMm15b2VWWnhFdkNMVDd4QnFLbTFVTGYtbjFHS3BGMDV5OTJ6c1ZSRWpuNWhkdWxKekFoTndqZXlGLVdrWlJ2eElDbVBoMHdzRWpodUwtR09FZ08zMHNLVGhYYWlrenhCcE5kS0R5Y1VVZnlQOEFaQy04MFlfb1VVVzVHLXdxSjBJNEVRTzQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "tp-2026-12-22-24",
-      "date": "2026-12-22",
-      "category": "OTT",
-      "title": "10 OTT releases this week Dec 21-25: Imran’s return to Emily In Paris",
-      "summary": "Latest ott update reported by The Siasat Daily. Open the link below for full details.",
-      "why": "Tracked across 1 source(s) in OTT today. Tap the source link below for full coverage, video, or song links.",
-      "utcTime": "2026-12-21T12:58:11Z",
-      "readMin": 2,
-      "clusterCount": 1,
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQODkyZ3k2aEQ1akRzS0ZTQXlnbG1Jd3hERldEa3hFcXBPRl9BWEpxU2ZXTHNlRFRNNHhFdjM5NkUwU1lTNkJuTTVqSG9BUHp3T1pmalltcnJ2NHJLQUJkeHFPaGd5cjFONXhoV3VhcDQ3X01acmc0c3pXbnBON2YxZDFnUHNyUzl4NUsxOC1kNi1pTjhrNW9KR1p0emNxSnhM0gGmAUFVX3lxTFBoVkhRenhlek9oamVTbWJlTUN2dUhrYlpHaVRoSzlCMFNhRzZwbEhXSFVBbXNrOTdwU19pWTJmVEJRWGVJRWZrSFAtYnlUdHhEYnNsZUFHNENuNmNQcGZZaGN5ZW1OdG91OFUyY3RGbC16Q08tLVNFR1lsZ3B5N2dLeG9NOVFVUkJvQUtQSzhfMzAzNldoSWNxWVpMeDFYc0JtR1pzRHc?oc=5",
-      "sources": [
-        "The Siasat Daily"
-      ],
-      "sourceLinks": [
-        {
-          "name": "The Siasat Daily",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQODkyZ3k2aEQ1akRzS0ZTQXlnbG1Jd3hERldEa3hFcXBPRl9BWEpxU2ZXTHNlRFRNNHhFdjM5NkUwU1lTNkJuTTVqSG9BUHp3T1pmalltcnJ2NHJLQUJkeHFPaGd5cjFONXhoV3VhcDQ3X01acmc0c3pXbnBON2YxZDFnUHNyUzl4NUsxOC1kNi1pTjhrNW9KR1p0emNxSnhM0gGmAUFVX3lxTFBoVkhRenhlek9oamVTbWJlTUN2dUhrYlpHaVRoSzlCMFNhRzZwbEhXSFVBbXNrOTdwU19pWTJmVEJRWGVJRWZrSFAtYnlUdHhEYnNsZUFHNENuNmNQcGZZaGN5ZW1OdG91OFUyY3RGbC16Q08tLVNFR1lsZ3B5N2dLeG9NOVFVUkJvQUtQSzhfMzAzNldoSWNxWVpMeDFYc0JtR1pzRHc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPVUdNVlotWkt3Qk1PUjlETkE4c1lLQ2pNNXdSZUpBZmE0NFJRQkZFZzIwYzgteHhYM2prYVQzMXliODRFeTV3RjJEbVUyMW9yMm5wSk5fNkZYdGF4ZFNtRld2SDVnRkpkb25vWWMzSU5LbDJnbV9CdnBnekFlMllKRTVRSmhocnF0dE1oREJRTVFMc3dHLWswbi1mZWZXRFVTMENCVGpUSEZjbWo3TmVFeTVQMWkyalBKUVg5anJOVTEzaGhxcUdSRFlrOXJkcVZYMlhsV1VCRTVkaG4yTlIycTBOaWNzVDNqTGxfTkc2V1ZGVzZMYlNFc0RURjUtMlBQN1R0VTl0XzdoSm5HdG11bFBKYzNPRmp0anhaYkhwRV9oa3BJeUFsTXQwcG52ODVxR2xtMnpvZVl2QzUwUG5tQ2NRV0dpbEnSAcwCQVVfeXFMUEJwNW5YVGxMUFIzX01UWUF4YlhCWFhUUmdHbUwzc3hnNVdFVUFWOUk5TkZMUXAxY2xUU01xLUoyMEZSdmJ3b0l2Y2NJb3R5eWF1alYta1hpTllxXy1uU09NbWdxb3VTQ1I4RDUtMnA5TVE0ZmZmLVk0U2JOSC1WUjhuaFZXazZxWUVMeGhUTE1wbjllaFhKQ0RkTkwyUURmWmRxNGFlQVJzQ1pseTJaNU5oaUczUHRWQWFiNjhNRl9TLWtLQjJ0N2JnN3g4QjUxQkNGLTZKMlB2d0xhbVhGMTVyWWRwRS1qTFFwQ0g0ck9ZcUstNDVTY2tUaWl5TmRuQXNfYzBRdnJuOEdZeU9fRGVVNWhOZGs2amRudFp0N2REdTZxdkxkQnhrQVd3TGdKTFFTeVNfVkVrTGFjenZ0OHNCcnd2QkZWYXRXVmQ?oc=5"
         }
       ]
     },
@@ -545,17 +458,68 @@
       "id": "tp-2026-12-22-21",
       "date": "2026-12-22",
       "category": "OTT",
-      "title": "Three Telugu movies to watch on OTT platforms in December 2026",
-      "summary": "Latest ott update reported by Hyderabad Mail. Open the link below for full details.",
-      "why": "Tracked across 1 source(s) in OTT today. Tap the source link below for full coverage, video, or song links.",
-      "utcTime": "2026-12-20T05:48:35Z",
+      "title": "Dulquer Salmaan and Satvika Veeravalli's Aakasamlo Oka Tara gets OTT release date on Netflix after ₹80 crore box office run…",
+      "summary": "Latest ott update reported by Hindustan Times. Open the link below for full details.",
+      "why": "Tracked across 5 source(s) in OTT today. Tap the source link below for full coverage, video, or song links.",
+      "utcTime": "2026-12-22T10:06:49Z",
       "readMin": 2,
-      "clusterCount": 1,
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYzRiTmhIMmVFMUpVM0d1dDNublV6N1R6ekgwUEJIVlY1SUlLWjBoNVBPdGFmZGtZTFcwbm1uVnoxWnBUU1V6ZjkyLU5sbmhGMlBvbDlwdklTQTBRYTA2bHc1aF9SZHFGZzdYcmdZQTk4ek1YT3JNb05LWjQ2NlhzSGh6ZkJXOHl2WjBMOXJzd2F6VXEy?oc=5",
+      "clusterCount": 5,
+      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQcUxFbVI3SmQyWS1uNU9CclZpaGtrWWdSMk1jRXB1QlROSVFPandpXzQwejFQVVR2RTJxNjVJS3FET1ZtRHZHQjVoUlFsenFvWWI0UDhLVFpMNmp6amtnS1dsaVQ2c3BIdUQyb1lEdE8xZTd1RWMwNVpXellDTjZ2eTQzLUZyVEZLdVBVaW9XQW9wTnA2cGdZZmFla3RyMHluVmVXQVlvRDhCVWl0UmlXc1A0UzlXQlNxOExqTzFNUFdvUUx1RGEzV3ZEbjhqY01KRWlQbkVtOVl2cVV6WmVwQVBvUjlObnpGM1M5SXc3dUZkdVRjd1JXTFFQZDY5MjdST05jZU45dURWeTVoZmxFd3MtUzlXa0pGd2lOSUI5MHE2Wml3bUl5dUlDNFdiVUh5ZEdsUnJPVVB4ZDAyMHfSAcMCQVVfeXFMUFJlQ0RGeTVHQ1lZQWR3X3hSakMyOVdVand4Q1NuTWxzY2lrMUtMYUxaZE03aXZuemNoTGRiRWlnMFlXVnhkMlZ0cWFrTG9CYWcxZkEtTjNoNUN4aU9CcnhMT2UwX0NkMVhqMURIYlJIWFcxRWFuaE5QcWhDd3dkNkZEaGxIT25mcXlwUjhJVGdsOTFla2syaS1YQjNKWW5XeGZDMGowMjRrUlFXaHVjX0NpbzBFRlBKbml5VDVfaGNOdDdOaEQwbGxlbERncUFTMFFPQU84bUZzRWk2bHhfSHdvcUlzVnppRDNmOXloUkk2TjRweldYSldFNWFlWkowZ0RhNThfaHFYN0x0TTFyNE9HYS1Wc1BTc0VHcGF1UGlEeHBQN1IycnZET0dRT1dDSHZycE5DTWw4a0VmTkZTUkVETnc?oc=5",
       "sources": [
+        "Hindustan Times",
+        "IndulgExpress",
+        "The Economic Times",
+        "Gulf News",
+        "Mathrubhumi English"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Hindustan Times",
+          "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQcUxFbVI3SmQyWS1uNU9CclZpaGtrWWdSMk1jRXB1QlROSVFPandpXzQwejFQVVR2RTJxNjVJS3FET1ZtRHZHQjVoUlFsenFvWWI0UDhLVFpMNmp6amtnS1dsaVQ2c3BIdUQyb1lEdE8xZTd1RWMwNVpXellDTjZ2eTQzLUZyVEZLdVBVaW9XQW9wTnA2cGdZZmFla3RyMHluVmVXQVlvRDhCVWl0UmlXc1A0UzlXQlNxOExqTzFNUFdvUUx1RGEzV3ZEbjhqY01KRWlQbkVtOVl2cVV6WmVwQVBvUjlObnpGM1M5SXc3dUZkdVRjd1JXTFFQZDY5MjdST05jZU45dURWeTVoZmxFd3MtUzlXa0pGd2lOSUI5MHE2Wml3bUl5dUlDNFdiVUh5ZEdsUnJPVVB4ZDAyMHfSAcMCQVVfeXFMUFJlQ0RGeTVHQ1lZQWR3X3hSakMyOVdVand4Q1NuTWxzY2lrMUtMYUxaZE03aXZuemNoTGRiRWlnMFlXVnhkMlZ0cWFrTG9CYWcxZkEtTjNoNUN4aU9CcnhMT2UwX0NkMVhqMURIYlJIWFcxRWFuaE5QcWhDd3dkNkZEaGxIT25mcXlwUjhJVGdsOTFla2syaS1YQjNKWW5XeGZDMGowMjRrUlFXaHVjX0NpbzBFRlBKbml5VDVfaGNOdDdOaEQwbGxlbERncUFTMFFPQU84bUZzRWk2bHhfSHdvcUlzVnppRDNmOXloUkk2TjRweldYSldFNWFlWkowZ0RhNThfaHFYN0x0TTFyNE9HYS1Wc1BTc0VHcGF1UGlEeHBQN1IycnZET0dRT1dDSHZycE5DTWw4a0VmTkZTUkVETnc?oc=5"
+        },
+        {
+          "name": "IndulgExpress",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMElWUEx0b3J6ZTNMc1loOEtReVV0VENSSlVPcWp3R0NmMTZuckFlQmY4czg4eEVReVBpYlVuTUVmd01ZYTJiRHFVRWh3Q3FGc0Z6aWFibTlKSWtmb2twVWxLZlZYSHdweHlGU2p1Z3ZDbHNRRGE0WnhNVVlldXRyMDVjV1BBVi1Jd2huOXJjenRCZFVWM09PNEFFSFRVRnRIZ1AzYlp5Wk9ZR0FBSzZUTE1SU2piWjYzVFdTQjJ4LXh1ekdCQkd2UDV4ek1abnN2ZjhYODBqMzZnUXPSAegBQVVfeXFMTWJ5YndKY0laUzA3dG1WOWtJVUpZSjZibHFLRWVqN1NnbmFlN0Q3anJVcjMxcUN6a0RQbjZVaFotWXkwUGtqWWthcFVmS29ubGZ4TV9hWXdJOUI0Qi1xcUg5NjVhQ2VFdERmOTRyazIzeWtWTVVqdWY3NzM2U3pkQ0lvZFA0M1NuTHphT3dLUmhEczBRay1HWlo4d1RPWDBIZHA3ZmpFTDdPMjdjNjQ1Yll0aGhtUHB4bk9WeW5IMllWSk5USERndDA3dUhFVHVfS2dHUXlDWXpYX2FMQW9YeXl2Nm0zVERUNQ?oc=5"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPcWE4MHpKa0huT2pydmhiNmdOSllpdnN6bm45Y1ZxaV9UN0ZqczM1WWZMMWFmYmZoemZDX0dTRlhaSlR0SmF5ODBPcXF5V1NCalZRVG5rTnVQYm10RWRLV0laSWJTTUxBX2p3aXNiVW5zcy05YWJXMXVzU1hOYmNyT2FMQ3Z3Uks1aFQzWUc4OTlqNmFQTlVwZmxnanJEQ3pKMW9TdzJpeWVVRFBuSHJidzdaMVZBWlp2bU9kMXVyeDVET1VEZEQ0N3lTc3lSV1d5cnpyLWJ3TklaSThjWkxOSWhuLVBoRExJN3NBdGRVQjF6X19xY2tvRGtmS09Ya3hsZWZLSS1XcGs3aWpSX1dRNVJzTTFLcGJTVHJSUW1GcnprVFFPRFRNeFB2Z1ZybTNfQ3RIY3JNSVVVQUlQUUVjRGxlLXpVN1lXRWc?oc=5"
+        },
+        {
+          "name": "Gulf News",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRjlmMHlIMGlybTNKRlQwemw3Y0dWV3JUNWJuaDFLNWtzb2hOM0pld2laQ3I1RVBKcmZvOTh3OG9jcXdVOV82TjNpamx0QjVxRDc1Ym41dkNxM19ma1lvRHBFQVVFUlhQSnFLU0RIVGdQVkg4TVNfMGdLVkdlYWdDUXhxZXlyMlV5U0Zxc3Nub1J3VGhBSkNhRWNVUWtPWWFrREtON2UtM1J0NUsyU0tLcEx6ZGVEUk5MMElRdHNQUXZOTHpicGM1ZnM0Z0FrLVdfZ3U0N0x0U0vSAegBQVVfeXFMTnVhNWZfSmgtZ2ZoanU5dTlzRFhFSWVFSFZEYWVYbWpnd2tyeVN0d3IxSUwzQUMzbmFpVmNNM2d1LUVJb2M4TGo3WXhOR0Y2ZDZ2RVk3V25lR2dTWUNnRDZHenU5bDNHMW93QWlOeFBpSFlWNXNZOW9TSU1TUFhZZUp4VlE2VktUazN2UVFudVp4SlNRb3ZBZkt1MVpXWHRjWnctMW1Fb3BMU2hybDNzbU80Ml83NHpfcTNwN01ZU0lIUnBLajBDTlNKcHFiS29zcDBQTjlnT3ROc2pxd3hDX2xpemVPN3A4bA?oc=5"
+        },
+        {
+          "name": "Mathrubhumi English",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQb1dsNzlnWWhWY1I5cHZSSDR2cE5YRERWNDdreUphb0dYVnQ2Y2k3UlFZU0J5VzhyQzNyRXRQdWFwOXBMbkp4ZGUtaGQ4Z3gwWnlXMFRDbmNMYUJmd3djak1oYVVTSVBSZXVGVGRVTURBVGVpdktjRHNKWVNrZ3RJMnctR3Z6aUtGNTRSaW02SzJrZkh1Qm5QSE1tcVEtUTBPTllPYU9oejRBbEhLMnFmQmwyb1hxYWNnd1VhaGdudTNtQmF4Sm8tX0ZaMHkyU3VQSm5KdVFRakVQMWfSAeABQVVfeXFMTUFYMm1WWWxVclcyTndtbE94dVZfTXQ2ajd4SkRSa21WNGlRa0Ztb0tqb1pIalJCVVc3Z09rNzBjTEpKeHZZSDBJR0tVTVZJMExaT29vV0NpeGR0aldkcm9iRWJaY0RYeGQ1X0VqeHI3c0pHcjJndjhXQUV4THhVTUNsUHEwSzdIU3ZiTUs4OXduVWVKLU14aGgxT2k5LTlEWXpmVnRQR3RQeFpQNEVHZ2FwaXpraHV4X3dEdFJaWm9xWGdvMXZrMzV3dENvYldKekN3OUVJV0FzR2xLcmUxNHE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "tp-2026-12-22-19",
+      "date": "2026-12-22",
+      "category": "OTT",
+      "title": "South Indian OTT Releases This Week (Dec 21-27, 2026): 12 New Movies And Shows On ZEE5, Netflix, And More",
+      "summary": "Latest ott update reported by Esquire India. Open the link below for full details.",
+      "why": "Tracked across 3 source(s) in OTT today. Tap the source link below for full coverage, video, or song links.",
+      "utcTime": "2026-12-22T05:09:38Z",
+      "readMin": 2,
+      "clusterCount": 3,
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVEpZQmdsTkRBak8xWlZJUV9oUlRQYkppNVJYSEVHYW9QWTk4dVljVDNrYjRoVVFfejBadXJfM0VKSmlpR0ZIeGZRZHJXQ3dleUFMUzdHdFJTM2s5VGRoUUMtUHQtZXhhTnE3U2p5bWVyVjM5RWFUMTl2OHdqdHVFYmcxRmJ3bkxfRmVpbDQtd3NmY3BiMGFQTGlPNzMxRmFkTXBncURsbzBldGJaTzFWRHl3aGY3MWdJQ2FyWmtCdnFCeGRxZjMyc3h1c0FrcWZ1TTB5Wjk5SnlpbXBDUU5zN29Xdm1jTW9wenEtb0JoY3XSAf4BQVVfeXFMTUNFeE5hOXpHOFlpb2xEaXI0VG1WeVJLWWR1S0M1YWNqeVZWY0ZyTi1wbTYwS2poNmh5UmJzZm9JVU10V2RJeHI4WjNGdGhFNVBGSTBaNWhNS1BxbWQ5WmhVQzBqRzN0UTU1N1RzX0p1UVNMODFTaGpTVlh0N1NnVnpfVk5oQTczekMzVFhSLUh6dkl3akJlaGNSZmV2cHdmX09ia3REN1ItV0JjbWphVVptRjBkT2ZGbktKQjVhZ3MzemhoMUNiendhNk9IdjFJQWlrZEY5bVRRVVBaOVE4aXhUeVhfcENzaHNId2c2RmJyS0xuVmFVTVk0bVZ6d1E?oc=5",
+      "sources": [
+        "Esquire India",
+        "The Economic Times",
         "Hyderabad Mail"
       ],
       "sourceLinks": [
+        {
+          "name": "Esquire India",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVEpZQmdsTkRBak8xWlZJUV9oUlRQYkppNVJYSEVHYW9QWTk4dVljVDNrYjRoVVFfejBadXJfM0VKSmlpR0ZIeGZRZHJXQ3dleUFMUzdHdFJTM2s5VGRoUUMtUHQtZXhhTnE3U2p5bWVyVjM5RWFUMTl2OHdqdHVFYmcxRmJ3bkxfRmVpbDQtd3NmY3BiMGFQTGlPNzMxRmFkTXBncURsbzBldGJaTzFWRHl3aGY3MWdJQ2FyWmtCdnFCeGRxZjMyc3h1c0FrcWZ1TTB5Wjk5SnlpbXBDUU5zN29Xdm1jTW9wenEtb0JoY3XSAf4BQVVfeXFMTUNFeE5hOXpHOFlpb2xEaXI0VG1WeVJLWWR1S0M1YWNqeVZWY0ZyTi1wbTYwS2poNmh5UmJzZm9JVU10V2RJeHI4WjNGdGhFNVBGSTBaNWhNS1BxbWQ5WmhVQzBqRzN0UTU1N1RzX0p1UVNMODFTaGpTVlh0N1NnVnpfVk5oQTczekMzVFhSLUh6dkl3akJlaGNSZmV2cHdmX09ia3REN1ItV0JjbWphVVptRjBkT2ZGbktKQjVhZ3MzemhoMUNiendhNk9IdjFJQWlrZEY5bVRRVVBaOVE4aXhUeVhfcENzaHNId2c2RmJyS0xuVmFVTVk0bVZ6d1E?oc=5"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPSUt2V2lVRjVDNGRBakdxZzZjbDlEc3BNbG1yeEViVXB2UkJObDFvU2ZPVGd1djNHeENSN002ckgtdmRDNURFV0pSdWk3TElnREIxUW45ZFlkU3lxMmFwTm1ZTGpuWFhER2RBWDgyUzRRUVRpVTZ0Y1pDUXRCajVJNmlUOWkwd09QSTJ0cHpOMFdsY3RyaHNIZVJVN09nSHFRNzd1SWtoemRicHVpTDM0V2ZhYVFRQjc4bFRuQl9odFU2TTFLODVHSDNYMUFIWXkwaVV0ekN1bEE3OWVGby1FQW5ESGJoM0JiTnAyRDNtaXZGR3BLTE9XS2RqXy1GQ0R6c3RhaDl5aXNoOVpNWEFuM3BYb2lkRmpkLVHSAZ8CQVVfeXFMTXNBYUZFbHRlMlZycWRQcG1HNnZPeV9CNURBSm1FcWpiLTdGblRvQXpkcGY2dzFxeGExb2RYOXRDeUQ1bVpYNGxqWm95QkxWbkhlQ2dxbXg2Q0lhcnhwSldoc092YXJtRzgyLUtIT3hfVjlDVEwzS3A4emxVdjVaOWNHWmJPSFd0d3lONklNcnFxRXBHa2JOSzgyMm15b2VWWnhFdkNMVDd4QnFLbTFVTGYtbjFHS3BGMDV5OTJ6c1ZSRWpuNWhkdWxKekFoTndqZXlGLVdrWlJ2eElDbVBoMHdzRWpodUwtR09FZ08zMHNLVGhYYWlrenhCcE5kS0R5Y1VVZnlQOEFaQy04MFlfb1VVVzVHLXdxSjBJNEVRTzQ?oc=5"
+        },
         {
           "name": "Hyderabad Mail",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYzRiTmhIMmVFMUpVM0d1dDNublV6N1R6ekgwUEJIVlY1SUlLWjBoNVBPdGFmZGtZTFcwbm1uVnoxWnBUU1V6ZjkyLU5sbmhGMlBvbDlwdklTQTBRYTA2bHc1aF9SZHFGZzdYcmdZQTk4ek1YT3JNb05LWjQ2NlhzSGh6ZkJXOHl2WjBMOXJzd2F6VXEy?oc=5"
@@ -563,7 +527,49 @@
       ]
     },
     {
+      "id": "tp-2026-12-22-20",
+      "date": "2026-12-22",
+      "category": "OTT",
+      "title": "New OTT Releases This Week (December 21 to 27, 2026): Adhure Hum Adhure Tum, Pehla Pyaar Doosri Baar, Vrushakarma and More",
+      "summary": "Latest ott update reported by Sacnilk. Open the link below for full details.",
+      "why": "Tracked across 1 source(s) in OTT today. Tap the source link below for full coverage, video, or song links.",
+      "utcTime": "2026-12-22T07:29:14Z",
+      "readMin": 2,
+      "clusterCount": 1,
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQY0s0cXpBZU9yN2g5MU81ZC1DQ1NjQ2VadzJxU3ZMU0RGN0hKUmZ1TU01S3NQX1FGS0hYaXZRUzF3MU1MZGlTSVJ3eHBBbkF0UF9IVnJ5dUVJU2hHTGpGVmgzNHgzNzAxT1NudlhFRHg0M1B0eHFWY3FsazhjeF9YNzIxZEVWLVdHVUROR3VzcnR0MzRuVjBrVE1tWmFfT0VybGFsLU96M3JrbmZOcVVRM25HWG9uQ3E5Y19IZTFPVUhCaWI3ODczWjBBZmE0b0MtMEpFVEJHX3VqWTVpeUE?oc=5",
+      "sources": [
+        "Sacnilk"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Sacnilk",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQY0s0cXpBZU9yN2g5MU81ZC1DQ1NjQ2VadzJxU3ZMU0RGN0hKUmZ1TU01S3NQX1FGS0hYaXZRUzF3MU1MZGlTSVJ3eHBBbkF0UF9IVnJ5dUVJU2hHTGpGVmgzNHgzNzAxT1NudlhFRHg0M1B0eHFWY3FsazhjeF9YNzIxZEVWLVdHVUROR3VzcnR0MzRuVjBrVE1tWmFfT0VybGFsLU96M3JrbmZOcVVRM25HWG9uQ3E5Y19IZTFPVUhCaWI3ODczWjBBZmE0b0MtMEpFVEJHX3VqWTVpeUE?oc=5"
+        }
+      ]
+    },
+    {
       "id": "tp-2026-12-22-22",
+      "date": "2026-12-22",
+      "category": "OTT",
+      "title": "11 South OTT Releases to Watch This Week: Dulquer Salmaan’s Aakasamlo Oka Tara to Naga Chaitanya’s Vrushakarma",
+      "summary": "Latest ott update reported by Pinkvilla. Open the link below for full details.",
+      "why": "Tracked across 1 source(s) in OTT today. Tap the source link below for full coverage, video, or song links.",
+      "utcTime": "2026-12-21T15:44:31Z",
+      "readMin": 2,
+      "clusterCount": 1,
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPN0hMSENqYmd5Z3g1QnUtaXUtSXlabkhvRmFCNmZ1Ym50T0x6RFRqeHlGazNYZlczdWZObWd1dkE4WmxNYTVZNnJvVEM1OFUtbk4yY2t2d1Bqd2N4eXhUSGhCQlRLVEVDY2Nqb1FFNTYteEhqcS1kcDFZMUdUNkZSdC1MOU8yRTFZRHl6NGpvZXA1ajQxazJSbkVHcGdKeUxUSm5nM1Z3bXoyS0R2WTBkaFpkVkd3RXpxWGEtZFlfSWYtNnUwUkN5OS1VbHBzSkkxaUcxanVIMVBRdDNTQWwzbkN6ODVpdEFoVWs3dllDTUdSZVXSAfgBQVVfeXFMUDBjNjJSQzh2amtadExrTHRFM01QMVhOMUNUMEh5NEp0R29ISGswdTBFdUlCMFN5ZFRKVVFlY2RvVThBZGpmWEdyVlVxTU1kYmRiRHFEb25QUUZZb1g5bTFYQlVUakZsNzIwa0dxZkZBYTZWOWx5Sm45eWY0SDNUbG5wQ0c5UzFLTEhXVHRYY1I0Q0xCWk05ME8xN3hSVFd3akUzN1dYcEtSTDM1ZV9ubk0yWmp6UmxVbnhOTlhSdDBpNV9xdzVsMXU1ajA4MEFBU3hFM05sUDZ1aFc4aDJfcm51Q1JCdDlwMEZycUdSaE5OS05vWkJMbG8?oc=5",
+      "sources": [
+        "Pinkvilla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Pinkvilla",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPN0hMSENqYmd5Z3g1QnUtaXUtSXlabkhvRmFCNmZ1Ym50T0x6RFRqeHlGazNYZlczdWZObWd1dkE4WmxNYTVZNnJvVEM1OFUtbk4yY2t2d1Bqd2N4eXhUSGhCQlRLVEVDY2Nqb1FFNTYteEhqcS1kcDFZMUdUNkZSdC1MOU8yRTFZRHl6NGpvZXA1ajQxazJSbkVHcGdKeUxUSm5nM1Z3bXoyS0R2WTBkaFpkVkd3RXpxWGEtZFlfSWYtNnUwUkN5OS1VbHBzSkkxaUcxanVIMVBRdDNTQWwzbkN6ODVpdEFoVWs3dllDTUdSZVXSAfgBQVVfeXFMUDBjNjJSQzh2amtadExrTHRFM01QMVhOMUNUMEh5NEp0R29ISGswdTBFdUlCMFN5ZFRKVVFlY2RvVThBZGpmWEdyVlVxTU1kYmRiRHFEb25QUUZZb1g5bTFYQlVUakZsNzIwa0dxZkZBYTZWOWx5Sm45eWY0SDNUbG5wQ0c5UzFLTEhXVHRYY1I0Q0xCWk05ME8xN3hSVFd3akUzN1dYcEtSTDM1ZV9ubk0yWmp6UmxVbnhOTlhSdDBpNV9xdzVsMXU1ajA4MEFBU3hFM05sUDZ1aFc4aDJfcm51Q1JCdDlwMEZycUdSaE5OS05vWkJMbG8?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "tp-2026-12-22-23",
       "date": "2026-12-22",
       "category": "OTT",
       "title": "New OTT releases this week: Here’s the platform wise-look",
@@ -584,7 +590,7 @@
       ]
     },
     {
-      "id": "tp-2026-12-22-23",
+      "id": "tp-2026-12-22-24",
       "date": "2026-12-22",
       "category": "OTT",
       "title": "South OTT releases this week: Chiranjeevi's Megaverse, O.M: Operation Mole and other fresh releases...",
@@ -610,10 +616,10 @@
       "category": "BoxOffice",
       "title": "Tollywood (Telugu) Box Office Collection & Verdicts 2026",
       "summary": "Latest boxoffice update reported by Koimoi. Open the link below for full details.",
-      "why": "Tracked across 10 source(s) in BoxOffice today. Tap the source link below for full coverage, video, or song links.",
+      "why": "Tracked across 9 source(s) in BoxOffice today. Tap the source link below for full coverage, video, or song links.",
       "utcTime": "2026-12-21T13:34:28Z",
       "readMin": 2,
-      "clusterCount": 10,
+      "clusterCount": 9,
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONGNmNVdHRi0tcGNaSUJCNVN3Znl2YlVESEpITDI4YmllamE2QkpOdDhsanBiWC13dmJKdFYzWVVuazR1c0pGUDJpRmJLZUlfdnlmWW5ENGpFOWd5bl91X3ZOOUFjZ3FRSlhmTkwzN1VieU5acUU3OElOeFFab2xtcFFpZzRrTld2Snk2ZnBsZ21xbE4ySGZKcQ?oc=5",
       "sources": [
         "Koimoi",
@@ -635,7 +641,7 @@
         },
         {
           "name": "Sacnilk",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9Ob3FBenBHc285QXJSeGExWnlBTlgxbERMNnZhNlFMSFVQVlVScjdzeUJsUHEyaUFxYXRXT0hCeDVWQkRSQ2dJMTNSSHVsNENwM1c3bjJaQlp4bE05VWZYd2EzZlZ4TDNwaXNvbU5pSzZjWGdfYXRMTlhR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUUxFUHpiY3hkbUwzcFZyZEdrU0I3bmdWV01aSm95TDBXNGRjTXphNzNfV0FQb09VN3MzYnRfbm16QnR5TjNXQ0c5VlJzYTZENUhhSEtPR242b2pqMkVnZnMtemFUb21oa3NmLS1DVFBUZm1sUXJfWjBZM1otaHdsSGttYVY?oc=5"
         },
         {
           "name": "Koimoi",
@@ -643,7 +649,11 @@
         },
         {
           "name": "Sacnilk",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUUxFUHpiY3hkbUwzcFZyZEdrU0I3bmdWV01aSm95TDBXNGRjTXphNzNfV0FQb09VN3MzYnRfbm16QnR5TjNXQ0c5VlJzYTZENUhhSEtPR242b2pqMkVnZnMtemFUb21oa3NmLS1DVFBUZm1sUXJfWjBZM1otaHdsSGttYVY?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9Ob3FBenBHc285QXJSeGExWnlBTlgxbERMNnZhNlFMSFVQVlVScjdzeUJsUHEyaUFxYXRXT0hCeDVWQkRSQ2dJMTNSSHVsNENwM1c3bjJaQlp4bE05VWZYd2EzZlZ4TDNwaXNvbU5pSzZjWGdfYXRMTlhR?oc=5"
+        },
+        {
+          "name": "Sacnilk",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeWZvSlVfRkR1RmVQZUhUUzh0M0h4cWRUd2RDUEdzR0dYdFlZTWpIOUR3aV90UE9DamdQMm5GUHNwamhlWFc5VTIxV0VOWWRsaWFPTjN0TFBRS3RfcG9XdE53dEJzdzBaS3FYVjJVQXhQYUFKRFJ2T1VrLV9aenZUeU1sYnU?oc=5"
         },
         {
           "name": "Koimoi",
@@ -652,14 +662,6 @@
         {
           "name": "Sacnilk",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOEFMQ1FxZ0NQVUpTdEh4emNFVTZKZE5fSGJhQ09XS0otbWh1Sm1IOUdzeTFVSjZ3cVAyLUNqRWZHaEtiM1BFWnk2M0xST3hzS1FEbkVBbWw5ellkX0lxSC1CdjhoUUxJMzgzY0x5Z01IdTA2NWNKaWozbzZTNWpVWjJqZ0g?oc=5"
-        },
-        {
-          "name": "Koimoi",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPT01DazJBNDZINzR6SS16R09HYVhnWFJsdG1EcEg3UGdjVndTZzlOQk5wOUtiT284ZFRJWkxhZVU2NWdQdElZdzU4WEd4OUFHZEdzb1JETXlQSG0ybHdkUF83U1Nqd2FpLVEzNzFDMGExUTlHMjRRTG1xcGtaN0lHX1c3SWE3U25ZejFURUhtZDl0OVRUTmFwR19FdGVfTG9jVl9WSWl2OExiYW80WDJlemVqZ3dZXzk4VkwwSjVwM0JwSl9UTzhxeVJEY1Nwdw?oc=5"
-        },
-        {
-          "name": "Sacnilk",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMm1KN0Zva2pNMEg5c1lEUmQ1RkE1cmhQM0NFMWNDU3NlN1llX21jei14OFhEVFJCYVRWZnlneTY3T01Cd25yVVJaTGV2LUExU2VSZkZPRHdXZlVPcmVhTXlxRVdROEd4OGR3SkhKMzhqTGsyT1ZKTEJOWjRxa3R6bHJwaTE?oc=5"
         }
       ]
     },
@@ -667,20 +669,20 @@
       "id": "tp-2026-12-22-25",
       "date": "2026-12-22",
       "category": "BoxOffice",
-      "title": "Little Hearts fame Shivani Nagaram",
-      "summary": "Latest boxoffice update reported by Track Tollywood. Open the link below for full details.",
+      "title": "Veteran Actress Sonali Bendre",
+      "summary": "Sonali Bendre continues to charm fans with her timeless beauty and graceful appearance in 2026. The actress remains an absolute stunner. The post Veteran Actress Sonali Bendre appeared first on TrackTollywood .",
       "why": "Tracked across 1 source(s) in BoxOffice today. Tap the source link below for full coverage, video, or song links.",
-      "utcTime": "2026-12-21T21:03:00Z",
+      "utcTime": "2026-12-22T11:01:00Z",
       "readMin": 2,
       "clusterCount": 1,
-      "url": "https://tracktollywood.com/shivani-nagaram-white-lace-top-photos/",
+      "url": "https://tracktollywood.com/sonali-bendre-timeless-beauty-2026/",
       "sources": [
         "Track Tollywood"
       ],
       "sourceLinks": [
         {
           "name": "Track Tollywood",
-          "url": "https://tracktollywood.com/shivani-nagaram-white-lace-top-photos/"
+          "url": "https://tracktollywood.com/sonali-bendre-timeless-beauty-2026/"
         }
       ]
     },
@@ -688,20 +690,20 @@
       "id": "tp-2026-12-22-26",
       "date": "2026-12-22",
       "category": "BoxOffice",
-      "title": "Bhagyashri Borse is Breathtakingly Gorgeous",
-      "summary": "Bhagyaashri Borse looks radiant in a shimmering pink saree with traditional gold jewellery at a public event. The post Bhagyashri Borse is Breathtakingly Gorgeous appeared first on TrackTollywood .",
+      "title": "Ritika Singh Exudes Grace in Saree",
+      "summary": "Ritika Singh exudes elegance in a stunning orange saree and embroidered red blouse, serving beautiful traditional fashion inspiration. The post Ritika Singh Exudes Grace in Saree appeared first on TrackTollywood .",
       "why": "Tracked across 1 source(s) in BoxOffice today. Tap the source link below for full coverage, video, or song links.",
-      "utcTime": "2026-12-21T20:30:00Z",
+      "utcTime": "2026-12-22T10:37:15Z",
       "readMin": 2,
       "clusterCount": 1,
-      "url": "https://tracktollywood.com/bhagyaashri-borse-pink-saree-photos/",
+      "url": "https://tracktollywood.com/ritika-singh-orange-saree-photoshoot/",
       "sources": [
         "Track Tollywood"
       ],
       "sourceLinks": [
         {
           "name": "Track Tollywood",
-          "url": "https://tracktollywood.com/bhagyaashri-borse-pink-saree-photos/"
+          "url": "https://tracktollywood.com/ritika-singh-orange-saree-photoshoot/"
         }
       ]
     },
@@ -709,20 +711,20 @@
       "id": "tp-2026-12-22-27",
       "date": "2026-12-22",
       "category": "BoxOffice",
-      "title": "Alias Rukmini fame Aafiya Sayed",
-      "summary": "Latest boxoffice update reported by Track Tollywood. Open the link below for full details.",
+      "title": "Mamitha Baiju at Irandu Vaanam Press Meet",
+      "summary": "Mamitha Baiju charms at the Irandu Vaanam Kerala press meet in a pastel-yellow outfit with elegant styling. The post Mamitha Baiju at Irandu Vaanam Press Meet appeared first on TrackTollywood .",
       "why": "Tracked across 1 source(s) in BoxOffice today. Tap the source link below for full coverage, video, or song links.",
-      "utcTime": "2026-12-21T19:30:00Z",
+      "utcTime": "2026-12-22T08:30:00Z",
       "readMin": 2,
       "clusterCount": 1,
-      "url": "https://tracktollywood.com/aafiya-sayed-black-outfit-photoshoot/",
+      "url": "https://tracktollywood.com/mamitha-baiju-irandu-vaanam-press-meet-look/",
       "sources": [
         "Track Tollywood"
       ],
       "sourceLinks": [
         {
           "name": "Track Tollywood",
-          "url": "https://tracktollywood.com/aafiya-sayed-black-outfit-photoshoot/"
+          "url": "https://tracktollywood.com/mamitha-baiju-irandu-vaanam-press-meet-look/"
         }
       ]
     },
@@ -730,20 +732,20 @@
       "id": "tp-2026-12-22-28",
       "date": "2026-12-22",
       "category": "BoxOffice",
-      "title": "Chirutha Fame Neha Sharma",
-      "summary": "Latest boxoffice update reported by Track Tollywood. Open the link below for full details.",
+      "title": "Naseeruddin Shah’s Explosive Dhurandhar Remark: “I Would Kick the Guy Out of My House”",
+      "summary": "Veteran actor Naseeruddin Shah has once again stirred up a storm with his comments on Dhurandhar. The actor has said that he would turn away anyone who offered him a film like Aditya Dhar’s Dhurandhar, and his blunt…",
       "why": "Tracked across 1 source(s) in BoxOffice today. Tap the source link below for full coverage, video, or song links.",
-      "utcTime": "2026-12-21T19:00:00Z",
+      "utcTime": "2026-12-22T07:08:34Z",
       "readMin": 2,
       "clusterCount": 1,
-      "url": "https://tracktollywood.com/neha-sharma-european-getaway-photos/",
+      "url": "https://tracktollywood.com/naseeruddin-shah-dhurandhar-remark-kick-out-of-house/",
       "sources": [
         "Track Tollywood"
       ],
       "sourceLinks": [
         {
           "name": "Track Tollywood",
-          "url": "https://tracktollywood.com/neha-sharma-european-getaway-photos/"
+          "url": "https://tracktollywood.com/naseeruddin-shah-dhurandhar-remark-kick-out-of-house/"
         }
       ]
     },
@@ -751,20 +753,20 @@
       "id": "tp-2026-12-22-29",
       "date": "2026-12-22",
       "category": "BoxOffice",
-      "title": "Manushi Chhillar Looks Chic in Red Top and Blue Jeans",
-      "summary": "Manushi Chhillar keeps it effortlessly stylish in a casual airport look. The actress is spotted wearing a vibrant red, short-sleeved knit top layered over a white inner top, paired with classic blue jeans. The…",
+      "title": "Rashmika Mandanna At Mysaa Trailer Launch",
+      "summary": "Rashmika Mandanna attends the Mysaa trailer launch while recovering from a back injury and an earlier hip tendon injury. The post Rashmika Mandanna At Mysaa Trailer Launch appeared first on TrackTollywood .",
       "why": "Tracked across 1 source(s) in BoxOffice today. Tap the source link below for full coverage, video, or song links.",
-      "utcTime": "2026-12-21T18:29:00Z",
+      "utcTime": "2026-12-22T07:00:00Z",
       "readMin": 2,
       "clusterCount": 1,
-      "url": "https://tracktollywood.com/manushi-chhillar-red-top-blue-jeans-airport-look/",
+      "url": "https://tracktollywood.com/rashmika-mandanna-injury-mysaa-trailer-launch/",
       "sources": [
         "Track Tollywood"
       ],
       "sourceLinks": [
         {
           "name": "Track Tollywood",
-          "url": "https://tracktollywood.com/manushi-chhillar-red-top-blue-jeans-airport-look/"
+          "url": "https://tracktollywood.com/rashmika-mandanna-injury-mysaa-trailer-launch/"
         }
       ]
     }
@@ -796,27 +798,27 @@
     },
     {
       "rank": 4,
-      "topic": "Top Re Release Movies Collections RECORDS",
-      "platform": "Tollywood Viral",
-      "score": 80,
-      "why": "Viral Tollywood buzz via T2BLive.",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE43SER6MEhuODZYOE1PS1FQNWVtekNSOHpJeTN1djEzeTFzMU5kS2ExT1M4MHNTZC10OHZsUk5TbW1CSVFVZ3B0RmZjcERjajBZdDlWNlB1N1pUNERMRkhkZHBFczNQd2FjMEdaQWd6bw?oc=5"
-    },
-    {
-      "rank": 5,
       "topic": "Telugu actress Surekha Vani private video viral…",
       "platform": "Tollywood Viral",
-      "score": 74,
+      "score": 80,
       "why": "Viral Tollywood buzz via The Siasat Daily.",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX3d6Q3pGQmpxdnprcVJzUFFTbjltYVFscGVvU0ZOem8wdkU2ZTgydHZzWEFIVHZiU2Zyc3NHX1FWMmdnSnZ2RFA3V3ZQczRCNHRwRGZGaXhRX3U0V3RRRDJpTjE0YjNENUhfaXgzSmNETWdGVlpEYU1abWh3VDVQRWJqLVpZbHFISExEbVNwSmlYbUVqLVJaUlhn0gGfAUFVX3lxTE5faFZicnlSZGlTLWJaSy1iNF9yX2p0VzFsQ1N1dTVTdWdZVEN1RFlBX0JrODZwOWNIc20yUFlsazRXanFzeXJqSEt4UXN1UUx4SGtGQXA5b2F0dElvOUxlU2k1N2YzM1NwYWhSNHR4UmxvV0M1VGc2eHBKcUM2Mk1DRnVLZGlXamszeGV2aDFjdVphMWhyQ0xMQWVWWHgtbw?oc=5"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "topic": "Who is Manasa Sharma ? Why is she Trending ?",
       "platform": "Tollywood Viral",
-      "score": 68,
+      "score": 74,
       "why": "Viral Tollywood buzz via Hyderabad Mail.",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObDNQbW5nR3I3bjB4czlKV0JXWWhSd1dvRnhiYTJsZlVrUGJwajIzWkd4Y05lblVQeWluck9UaEdOVUZiME9KT29TamFxWDN2UDE1M3hZYi04WmtEaENfdkFHbzFDVFlxenlIU2VNVGJoMGFpSVpUd3Q5Z1Q5ZHY2TDM3aw?oc=5"
+    },
+    {
+      "rank": 6,
+      "topic": "Simbu and Nayanthara's meeting at Anirudh's wedding…",
+      "platform": "Tollywood Viral",
+      "score": 68,
+      "why": "Viral Tollywood buzz via Telugu Cinema.",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbkVyU3hqTU5pYUZWZVU5MXR5UGFlcl8ydFdHclA0bnBpWUQ3QmdIMlpJVkl3R1FYTkNVLW5QaXhHWnNiLUtuNUpxVHB3XzBQd25mWFpsd1hSS3g5dEI1UW9jazgwNm1EVy03RjgxNGZpODlQLVc3YkRrUnpVUDFYM1QwOVZQcUdhcUMyX0dkNUNVcFg5U29HUTdkOVFZZ2xWTEHSAacBQVVfeXFMT3BON3hLWnpkaGpiVTQ3bkhmZjYxcnhMZDhtNThUamJHXzR0eFhhUjNINWJqV281anNTaDJFTUlPRzRET1RMbWh5ekJzbDZSVVh6Z3dfR196RXQzeThCb0l2SXMyZGtGZnJZbW1hT1FZS3ZMZ0R2cW90aUhrVFg2TXN0bnR0b3FBbkZTQnVMZzN2Zzh1WTR6Z0k4RU9TZFhHQ2V4Z016elk?oc=5"
     }
   ]
 }
