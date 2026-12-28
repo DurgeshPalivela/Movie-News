@@ -1,0 +1,357 @@
+{
+  "date": "2026-12-28",
+  "label": "Monday, Dec 28, 2026",
+  "short": "Dec 28",
+  "updatedUtc": "2026-12-28T05:28:21Z",
+  "headline": "TollyPulse Daily — Dec 28: Telugu movies, new songs, trailers & OTT updates.",
+  "bullets": [
+    "Dada Box Office Collection Day 4: Nandamuri Balakrishna's Film Crosses ₹35 Crore Worldwide",
+    "Dada Hit Or Flop? Early Audience Verdict On Nandamuri Balakrishna's Action Drama Film",
+    "Aakasamlo Oka Tara Now Streaming On OTT: Where To Watch Dulquer Salmaan And Satvika Veeravalli's Film Online"
+  ],
+  "sourceMix": [
+    {
+      "label": "Movies & Box Office",
+      "pct": 100,
+      "color": "bg-amber-500"
+    },
+    {
+      "label": "Songs & Trailers",
+      "pct": 0,
+      "color": "bg-rose-500"
+    },
+    {
+      "label": "OTT Releases",
+      "pct": 0,
+      "color": "bg-indigo-500"
+    }
+  ],
+  "stories": [
+    {
+      "id": "tp-2026-12-28-1",
+      "date": "2026-12-28",
+      "category": "Movies",
+      "title": "Dada Box Office Collection Day 4: Nandamuri Balakrishna's Film Crosses ₹35 Crore Worldwide",
+      "summary": "Latest movies update reported by Filmibeat Telugu. Open the link below for full details.",
+      "why": "Tracked across 4 source(s) in Movies today. Tap the source link below for full coverage, video, or song links.",
+      "utcTime": "2026-12-28T03:24:07Z",
+      "readMin": 2,
+      "clusterCount": 4,
+      "url": "https://www.filmibeat.com/telugu/news/2026/dada-box-office-collection-day-4-nandamuri-balakrishna-film-crosses-35-crore-worldwide-542477.html",
+      "sources": [
+        "Filmibeat Telugu"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Filmibeat Telugu",
+          "url": "https://www.filmibeat.com/telugu/news/2026/dada-box-office-collection-day-4-nandamuri-balakrishna-film-crosses-35-crore-worldwide-542477.html"
+        },
+        {
+          "name": "Filmibeat Telugu",
+          "url": "https://www.filmibeat.com/telugu/news/2026/reality-box-office-collection-day-2-kiran-abbavaram-film-crosses-25-crore-worldwide-in-two-days-542433.html"
+        },
+        {
+          "name": "Filmibeat Telugu",
+          "url": "https://www.filmibeat.com/telugu/news/2026/dada-box-office-collection-day-3-nandamuri-balakrishna-film-sees-43-percent-drop-crosses-32-crore-ww-542405.html"
+        },
+        {
+          "name": "Filmibeat Telugu",
+          "url": "https://www.filmibeat.com/telugu/news/2026/dada-box-office-collection-day-1-nandamuri-balakrishna-film-nears-22-crore-worldwide-542265.html"
+        }
+      ]
+    },
+    {
+      "id": "tp-2026-12-28-6",
+      "date": "2026-12-28",
+      "category": "Movies",
+      "title": "Dada Hit Or Flop? Early Audience Verdict On Nandamuri Balakrishna's Action Drama Film",
+      "summary": "Dada hit or flop? Read the early audience verdict on Nandamuri Balakrishna's Telugu action drama and the box office factors that will determine its performance.",
+      "why": "Tracked across 3 source(s) in Movies today. Tap the source link below for full coverage, video, or song links.",
+      "utcTime": "2026-12-24T04:01:05Z",
+      "readMin": 2,
+      "clusterCount": 3,
+      "url": "https://www.filmibeat.com/telugu/news/2026/dada-hit-or-flop-early-audience-verdict-on-nandamuri-balakrishna-action-drama-film-542181.html",
+      "sources": [
+        "Filmibeat Telugu"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Filmibeat Telugu",
+          "url": "https://www.filmibeat.com/telugu/news/2026/dada-hit-or-flop-early-audience-verdict-on-nandamuri-balakrishna-action-drama-film-542181.html"
+        },
+        {
+          "name": "Filmibeat Telugu",
+          "url": "https://www.filmibeat.com/telugu/news/2026/dada-x-review-what-audiences-are-saying-about-nandamuri-balakrishna-action-drama-film-542171.html"
+        },
+        {
+          "name": "Filmibeat Telugu",
+          "url": "https://www.filmibeat.com/telugu/news/2026/dada-overseas-review-what-audiences-abroad-are-saying-about-nandamuri-balakrishna-action-drama-542161.html"
+        }
+      ]
+    },
+    {
+      "id": "tp-2026-12-28-4",
+      "date": "2026-12-28",
+      "category": "Movies",
+      "title": "Aakasamlo Oka Tara Now Streaming On OTT: Where To Watch Dulquer Salmaan And Satvika Veeravalli's Film Online",
+      "summary": "Dulquer Salmaan's Aakasamlo Oka Tara is now streaming on Netflix in five languages. Check the OTT release details and cast.",
+      "why": "Tracked across 2 source(s) in Movies today. Tap the source link below for full coverage, video, or song links.",
+      "utcTime": "2026-12-25T10:16:30Z",
+      "readMin": 2,
+      "clusterCount": 2,
+      "url": "https://www.filmibeat.com/telugu/news/2026/aakasamlo-oka-tara-now-streaming-on-ott-where-watch-dulquer-salmaan-satvika-veeravalli-film-online-542303.html",
+      "sources": [
+        "Filmibeat Telugu"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Filmibeat Telugu",
+          "url": "https://www.filmibeat.com/telugu/news/2026/aakasamlo-oka-tara-now-streaming-on-ott-where-watch-dulquer-salmaan-satvika-veeravalli-film-online-542303.html"
+        },
+        {
+          "name": "Filmibeat Telugu",
+          "url": "https://www.filmibeat.com/telugu/news/2026/vrushakarma-now-streaming-on-ott-where-to-watch-naga-chaitanya-meenakshi-chaudhary-film-online-542279.html"
+        }
+      ]
+    },
+    {
+      "id": "tp-2026-12-28-7",
+      "date": "2026-12-28",
+      "category": "Movies",
+      "title": "Latest Photos : Shehnaaz Gill",
+      "summary": "Latest movies update reported by 123Telugu. Open the link below for full details.",
+      "why": "Tracked across 1 source(s) in Movies today. Tap the source link below for full coverage, video, or song links.",
+      "utcTime": "2026-12-28T05:27:03Z",
+      "readMin": 2,
+      "clusterCount": 1,
+      "url": "https://gallery.123telugu.com/content/slideshows/2026/12/Shehnaaz-Gill-28/imgpages/image0.html",
+      "sources": [
+        "123Telugu"
+      ],
+      "sourceLinks": [
+        {
+          "name": "123Telugu",
+          "url": "https://gallery.123telugu.com/content/slideshows/2026/12/Shehnaaz-Gill-28/imgpages/image0.html"
+        }
+      ]
+    },
+    {
+      "id": "tp-2026-12-28-8",
+      "date": "2026-12-28",
+      "category": "Movies",
+      "title": "New Photos : Nabha Natesh",
+      "summary": "Latest movies update reported by 123Telugu. Open the link below for full details.",
+      "why": "Tracked across 1 source(s) in Movies today. Tap the source link below for full coverage, video, or song links.",
+      "utcTime": "2026-12-28T05:08:32Z",
+      "readMin": 2,
+      "clusterCount": 1,
+      "url": "https://gallery.123telugu.com/content/slideshows/2026/12/Nabha-Natesh-28/imgpages/image0.html",
+      "sources": [
+        "123Telugu"
+      ],
+      "sourceLinks": [
+        {
+          "name": "123Telugu",
+          "url": "https://gallery.123telugu.com/content/slideshows/2026/12/Nabha-Natesh-28/imgpages/image0.html"
+        }
+      ]
+    },
+    {
+      "id": "tp-2026-12-28-9",
+      "date": "2026-12-28",
+      "category": "Movies",
+      "title": "Latest Photos : Anasuya Bharadwaj",
+      "summary": "Latest movies update reported by 123Telugu. Open the link below for full details.",
+      "why": "Tracked across 1 source(s) in Movies today. Tap the source link below for full coverage, video, or song links.",
+      "utcTime": "2026-12-28T04:59:36Z",
+      "readMin": 2,
+      "clusterCount": 1,
+      "url": "https://gallery.123telugu.com/content/slideshows/2026/12/Anasuya-Bharadwaj-28/imgpages/image0.html",
+      "sources": [
+        "123Telugu"
+      ],
+      "sourceLinks": [
+        {
+          "name": "123Telugu",
+          "url": "https://gallery.123telugu.com/content/slideshows/2026/12/Anasuya-Bharadwaj-28/imgpages/image0.html"
+        }
+      ]
+    },
+    {
+      "id": "tp-2026-12-28-7",
+      "date": "2026-12-28",
+      "category": "BoxOffice",
+      "title": "Dada Box Office Opening Weekend: Balakrishna’s Film Can’t Even Match Veera Simha Reddy’s Day 1",
+      "summary": "Dada’s box office run has hit a new low. Balakrishna’s film has wrapped up its four-day opening weekend with a worldwide gross that is lower than what his last film with the same director collected on its very first…",
+      "why": "Tracked across 1 source(s) in BoxOffice today. Tap the source link below for full coverage, video, or song links.",
+      "utcTime": "2026-12-28T04:47:54Z",
+      "readMin": 2,
+      "clusterCount": 1,
+      "url": "https://tracktollywood.com/dada-box-office-opening-weekend-less-than-veera-simha-reddy-day-1/",
+      "sources": [
+        "Track Tollywood"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Track Tollywood",
+          "url": "https://tracktollywood.com/dada-box-office-opening-weekend-less-than-veera-simha-reddy-day-1/"
+        }
+      ]
+    },
+    {
+      "id": "tp-2026-12-28-8",
+      "date": "2026-12-28",
+      "category": "BoxOffice",
+      "title": "Reality 1st Weekend Box Office Collection: Kiran Abbavaram’s Film Turns Into a Huge Profit Venture",
+      "summary": "Kiran Abbavaram’s Reality has wrapped up an extraordinary first weekend at the box office. The film has collected ₹28.05 Cr gross worldwide in three days and is set to cross its breakeven mark today itself. Reality 1st…",
+      "why": "Tracked across 1 source(s) in BoxOffice today. Tap the source link below for full coverage, video, or song links.",
+      "utcTime": "2026-12-28T04:35:32Z",
+      "readMin": 2,
+      "clusterCount": 1,
+      "url": "https://tracktollywood.com/reality-1st-weekend-box-office-collection/",
+      "sources": [
+        "Track Tollywood"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Track Tollywood",
+          "url": "https://tracktollywood.com/reality-1st-weekend-box-office-collection/"
+        }
+      ]
+    },
+    {
+      "id": "tp-2026-12-28-9",
+      "date": "2026-12-28",
+      "category": "BoxOffice",
+      "title": "Sreeleela is Sleek, Slim & Stylish [HD Pics]",
+      "summary": "Sreeleela looks sleek, slim and stylish in her latest pictures. Check her out in a black T-shirt and trousers against a racing backdrop. The post Sreeleela is Sleek, Slim & Stylish [HD Pics] appeared first on…",
+      "why": "Tracked across 1 source(s) in BoxOffice today. Tap the source link below for full coverage, video, or song links.",
+      "utcTime": "2026-12-28T04:30:00Z",
+      "readMin": 2,
+      "clusterCount": 1,
+      "url": "https://tracktollywood.com/sreeleela-latest-photos-sleek-slim-stylish/",
+      "sources": [
+        "Track Tollywood"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Track Tollywood",
+          "url": "https://tracktollywood.com/sreeleela-latest-photos-sleek-slim-stylish/"
+        }
+      ]
+    },
+    {
+      "id": "tp-2026-12-28-10",
+      "date": "2026-12-28",
+      "category": "BoxOffice",
+      "title": "“I Can’t Change My Face, Can I?” Satvika Veeravalli Opens Up About Being Trolled for Her Looks",
+      "summary": "Aakasam Lo Oka Tara actress Satvika Veeravalli opens up about appearance-based trolling. “I can't change my face, can I?” she asks trolls. The post “I Can’t Change My Face, Can I?” Satvika Veeravalli Opens Up About…",
+      "why": "Tracked across 1 source(s) in BoxOffice today. Tap the source link below for full coverage, video, or song links.",
+      "utcTime": "2026-12-27T21:00:00Z",
+      "readMin": 2,
+      "clusterCount": 1,
+      "url": "https://tracktollywood.com/satvika-veeravalli-trolling-aakasam-lo-oka-tara-actress/",
+      "sources": [
+        "Track Tollywood"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Track Tollywood",
+          "url": "https://tracktollywood.com/satvika-veeravalli-trolling-aakasam-lo-oka-tara-actress/"
+        }
+      ]
+    },
+    {
+      "id": "tp-2026-12-28-11",
+      "date": "2026-12-28",
+      "category": "BoxOffice",
+      "title": "Mahesh Babu Launds Idupu Kayitham – Superstar’s Special Message Goes Viral",
+      "summary": "Mahesh Babu congratulates Idupu Kayitham producers after Ram Charan and Allu Arjun praise the Priyadarshi-starrer. The post Mahesh Babu Launds Idupu Kayitham – Superstar’s Special Message Goes Viral appeared first on…",
+      "why": "Tracked across 1 source(s) in BoxOffice today. Tap the source link below for full coverage, video, or song links.",
+      "utcTime": "2026-12-27T20:00:00Z",
+      "readMin": 2,
+      "clusterCount": 1,
+      "url": "https://tracktollywood.com/mahesh-babu-praises-idupu-kayitham-ram-charan-allu-arjun/",
+      "sources": [
+        "Track Tollywood"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Track Tollywood",
+          "url": "https://tracktollywood.com/mahesh-babu-praises-idupu-kayitham-ram-charan-allu-arjun/"
+        }
+      ]
+    },
+    {
+      "id": "tp-2026-12-28-12",
+      "date": "2026-12-28",
+      "category": "BoxOffice",
+      "title": "‘People Regretted Missing Ranabaali in Theatres!’ Ranabaali Director Rahul Sankrityan Blames Fake Reviews",
+      "summary": "Ranabaali director Rahul Sankrityan claims hundreds regretted skipping theatres due to negative reviews; raises concerns about paid reviews. The post ‘People Regretted Missing Ranabaali in Theatres!’ Ranabaali Director…",
+      "why": "Tracked across 1 source(s) in BoxOffice today. Tap the source link below for full coverage, video, or song links.",
+      "utcTime": "2026-12-27T19:00:00Z",
+      "readMin": 2,
+      "clusterCount": 1,
+      "url": "https://tracktollywood.com/rahul-sankrityan-ranabaali-fake-reviews-theatrical-regret/",
+      "sources": [
+        "Track Tollywood"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Track Tollywood",
+          "url": "https://tracktollywood.com/rahul-sankrityan-ranabaali-fake-reviews-theatrical-regret/"
+        }
+      ]
+    }
+  ],
+  "trends": [
+    {
+      "rank": 1,
+      "topic": "glenn phillips",
+      "platform": "Google Trends India",
+      "score": 98,
+      "why": "Trending search spike in India (1000+ searches).",
+      "url": "https://trends.google.com/trending/rss?geo=IN"
+    },
+    {
+      "rank": 2,
+      "topic": "indian gold rates december 28",
+      "platform": "Google Trends India",
+      "score": 92,
+      "why": "Trending search spike in India (500+ searches).",
+      "url": "https://trends.google.com/trending/rss?geo=IN"
+    },
+    {
+      "rank": 3,
+      "topic": "విజయవాడ అంతర్జాతీయ విమానాశ్రయం",
+      "platform": "Google Trends India",
+      "score": 86,
+      "why": "Trending search spike in India (200+ searches).",
+      "url": "https://trends.google.com/trending/rss?geo=IN"
+    },
+    {
+      "rank": 4,
+      "topic": "oswal cables ipo",
+      "platform": "Google Trends India",
+      "score": 80,
+      "why": "Trending search spike in India (200+ searches).",
+      "url": "https://trends.google.com/trending/rss?geo=IN"
+    },
+    {
+      "rank": 5,
+      "topic": "divyabhaskar",
+      "platform": "Google Trends India",
+      "score": 74,
+      "why": "Trending search spike in India (100+ searches).",
+      "url": "https://trends.google.com/trending/rss?geo=IN"
+    },
+    {
+      "rank": 6,
+      "topic": "सारा अली खान",
+      "platform": "Google Trends India",
+      "score": 68,
+      "why": "Trending search spike in India (500+ searches).",
+      "url": "https://trends.google.com/trending/rss?geo=IN"
+    }
+  ]
+}
